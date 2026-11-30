@@ -1,1 +1,2 @@
 source,ticker,since_utc,last_utc,error,told_utc
+twse,^TWII,1796018916,1796018916,"TAIEX 20261127: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=30)",
