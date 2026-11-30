@@ -378,6 +378,7 @@ twelvedata:EMB,1789581600,close,real,tiingo,yahoo,,-0.004075,-0.004075,179111409
 twelvedata:EMB,1790168400,close,real,tiingo,yahoo,,-0.004016,-0.004229,1791114096
 twelvedata:EMB,1790859600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004275,"-0.002722,-0.002722,-0.002722,-0.002722",1791580037
 twelvedata:EMB,1792504800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.003506,"0.003560,0.003560,0.003560,0.003560",1793217987
+twelvedata:EMB,1796047200,close,uncertain,tiingo,"yahoo,sina,marketwatch",yahoo,-0.004495,"-0.002689,-0.002029,-0.000934",1796051196
 twelvedata:EMLC,1789581600,close,real,alpaca,yahoo,,-0.005363,-0.005363,1791114096
 twelvedata:EMLC,1790168400,close,real,alpaca,yahoo,,-0.004172,-0.004172,1791114096
 twelvedata:EUR/USD,1357099200,close,not_real,sifting,dukascopy,,0.005729,-0.001929,1791362566
