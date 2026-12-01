@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796159228
+    "last_run_utc": 1796162815
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796159229,
+            "now_utc": 1796162816,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796159229,
+          "seen": 1796162816,
           "shown": [
             "noticeable",
             5.9,
@@ -82,7 +82,7 @@
           "kept": false,
           "members": {
             "jump:yahoo:CT=F:hour:1796133600": [
-              0.01542092862484626,
+              0.015420928624846262,
               0.003356226574691409
             ]
           },
@@ -102,9 +102,9 @@
             "gap_kind": null,
             "held": 1.0073517471271345,
             "hour_utc": 1796133600,
-            "now_utc": 1796159229,
+            "now_utc": 1796162816,
             "overnight": false,
-            "r": 0.01542092862484626,
+            "r": 0.015420928624846262,
             "reading": "hour",
             "reading_id": "jump:yahoo:CT=F:hour:1796133600",
             "record_start": 1514858400,
@@ -120,7 +120,7 @@
             "young": false,
             "z": 4.5947221624225865
           },
-          "seen": 1796159229,
+          "seen": 1796162816,
           "shown": [
             "noticeable",
             4.6,
@@ -152,7 +152,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1796159229,
+      "ran_at": 1796162816,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -165,7 +165,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796159229
+    "saved_at": 1796162816
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-01",
