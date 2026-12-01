@@ -378,6 +378,7 @@ twelvedata:EMB,1790168400,close,real,tiingo,yahoo,,-0.004016,-0.004229,179111409
 twelvedata:EMB,1790859600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004275,"-0.002722,-0.002722,-0.002722,-0.002722",1791580037
 twelvedata:EMB,1792504800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.003506,"0.003560,0.003560,0.003560,0.003560",1793217987
 twelvedata:EMB,1796047200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004495,"-0.002689,-0.002689,-0.002689,-0.002689",1796072799
+twelvedata:EMB,1796133600,open,real,tiingo,"yahoo,sina,marketwatch","yahoo,sina,marketwatch",-0.009170,"-0.009170,-0.009060,-0.008782",1796137583
 twelvedata:EMLC,1789581600,close,real,alpaca,yahoo,,-0.005363,-0.005363,1791114096
 twelvedata:EMLC,1790168400,close,real,alpaca,yahoo,,-0.004172,-0.004172,1791114096
 twelvedata:EUR/USD,1357099200,close,not_real,sifting,dukascopy,,0.005729,-0.001929,1791362566
@@ -646,6 +647,7 @@ twelvedata:TIP,1790949600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:TIP,1791295200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.002593,"0.002593,0.002593,0.002593,0.002593",1792008375
 twelvedata:TIP,1792069200,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.006940,"0.006940,0.006940,0.005992,0.006940",1792785976
 twelvedata:TIP,1794492000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",-0.002998,"-0.002284,-0.002094,0.000762,-0.002094",1795208782
+twelvedata:TIP,1796133600,open,real,tiingo,"yahoo,sina,marketwatch","yahoo,sina,marketwatch",-0.009176,"-0.009414,-0.009414,-0.009653",1796137583
 twelvedata:TLH,1458565200,close,overnight,tiingo,alpaca,,-0.007149,-0.002430,1791362492
 twelvedata:TLH,1582812000,close,overnight,tiingo,alpaca,,0.009516,0.010970,1791362492
 twelvedata:TLH,1583758800,close,overnight,tiingo,alpaca,,0.037691,0.046599,1791362492

@@ -1,24 +1,91 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796134021
+    "last_run_utc": 1796137604
   },
   "floor_pending_replies": [],
   "jump_delivery": {
     "week": {
       "detector": "a4f636895fc6",
-      "events": {},
-      "messages": {},
+      "events": {
+        "twelvedata:TIP|1796137200": {
+          "asset": "twelvedata:TIP",
+          "body": "\u2b1c <b>Inflation-protected Treasuries</b> \u00b7 TIP -0.92% \u00b7 5.9\u00d7\u03c3",
+          "context": "",
+          "ever": [
+            "jump:twelvedata:TIP:night:1796133600"
+          ],
+          "form": "row",
+          "hour": 1796133600,
+          "members": {
+            "jump:twelvedata:TIP:night:1796133600": [
+              -0.009175902924841092,
+              0.0015625136168290364
+            ]
+          },
+          "message": 213,
+          "peak": "jump:twelvedata:TIP:night:1796133600",
+          "ping_at": 1796137606,
+          "placed_at": 1796137606,
+          "row": {
+            "asset_id": "twelvedata:TIP",
+            "basis": "jump",
+            "block": "rates",
+            "channel": "digest",
+            "check_utc": 1796158800,
+            "day_r": -0.009175902924841092,
+            "event_start": 1796137200,
+            "found_utc": 1796137200,
+            "gap_kind": "night",
+            "held": null,
+            "hour_utc": 1796133600,
+            "now_utc": 1796137606,
+            "overnight": true,
+            "r": -0.009175902924841092,
+            "reading": "night",
+            "reading_id": "jump:twelvedata:TIP:night:1796133600",
+            "record_start": 1070632800,
+            "sigma": 0.0015625136168290364,
+            "sigma_day": 0.002432918373164154,
+            "sigma_lt": 0.0015625136168290364,
+            "since_utc": 1080914400,
+            "since_z": -5.588065154543848,
+            "template": "us_equity",
+            "ticker": "TIP",
+            "tier": "noticeable",
+            "word": "noticeable",
+            "young": false,
+            "z": -5.8725266941754155
+          },
+          "seen": 1796137606,
+          "shown": [
+            "noticeable",
+            5.9,
+            1796133600,
+            -0.92
+          ],
+          "size": 5.8725266941754155,
+          "start": 1796137200,
+          "tier": "noticeable",
+          "was": null
+        }
+      },
+      "messages": {
+        "213": {
+          "first": "\u2b1c <b>Inflation-protected Treasuries</b> \u00b7 TIP -0.92% \u00b7 5.9\u00d7\u03c3",
+          "hash": "569a2e62c29f435c"
+        }
+      },
       "note": {
         "hashes": [
-          "0b7eb74556e2ab59"
+          "ba1b96153b070999"
         ],
         "ids": [
           212
         ]
       },
       "orphans": [],
-      "ran_at": 1796134022,
+      "ran_at": 1796137606,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -26,12 +93,13 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      212
+      212,
+      213
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796134022
+    "saved_at": 1796137606
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-01",
