@@ -291,7 +291,6 @@ sina:AHD,1795532400,close,real,sina,wallstreetcn,wallstreetcn,-0.015339,-0.01552
 sina:AHD,1795626000,close,real,sina,wallstreetcn,wallstreetcn,0.013567,0.013567,1796065587
 sina:AHD,1795694400,close,real,sina,wallstreetcn,wallstreetcn,0.014273,0.014190,1796065587
 sina:AHD,1795741200,close,real,sina,wallstreetcn,wallstreetcn,0.016137,0.016783,1796065587
-sina:CAD,1788346800,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009388,"0.010861,0.009292",1795115188
 sina:CAD,1789034400,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",-0.035095,"-0.041411,-0.035220",1795806382
 sina:CAD,1791421200,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.010761,"0.014238,0.010586",1796065587
 sina:CAD,1791507600,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009480,"0.009393,0.009642",1796065587
@@ -1021,7 +1020,6 @@ yahoo:511090.SS,1794376800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tence
 yahoo:511090.SS,1794805200,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.003774,"-0.003657,-0.003724,-0.003740,-0.003774",1795158385
 yahoo:BZ=F,1793710800,close,real,yahoo,"sina,marketwatch,wallstreetcn,ft","sina,marketwatch,wallstreetcn,ft",-0.030849,"-0.030156,-0.030849,-0.031335,-0.029639",1794434786
 yahoo:BZ=F,1793808000,close,real,yahoo,"sina,marketwatch,wallstreetcn,ft","sina,marketwatch,wallstreetcn,ft",-0.049672,"-0.049475,-0.049148,-0.049570,-0.049773",1794521181
-yahoo:CC=F,1788346800,close,real,yahoo,"sina,wallstreetcn","sina,wallstreetcn",-0.050160,"-0.051429,-0.051429",1791828443
 yahoo:CT=F,1789142400,close,real,yahoo,"sina,wallstreetcn","sina,wallstreetcn",-0.015861,"-0.017724,-0.016752",1791832054
 yahoo:CT=F,1789470000,close,real,yahoo,"sina,wallstreetcn","sina,wallstreetcn",-0.014710,"-0.015263,-0.015048",1791832054
 yahoo:IGLT.L,1793714400,close,real,yahoo,ft,ft,-0.004597,-0.004597,1796058392
