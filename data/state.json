@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796080005
+    "last_run_utc": 1796083643
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -18,7 +18,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1796080006,
+      "ran_at": 1796083644,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -31,9 +31,9 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796080006
+    "saved_at": 1796083644
   },
   "telegram_update_offset": 688283215,
-  "weekly_digest:last_refreshed": "2026-11-30",
+  "weekly_digest:last_refreshed": "2026-12-01",
   "weekly_digest:last_sent_week": "1795802700"
 }
