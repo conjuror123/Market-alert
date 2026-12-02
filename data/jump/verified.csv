@@ -355,6 +355,7 @@ twelvedata:AUD/USD,1794315600,close,real,sifting,"yahoo,marketwatch,wallstreetcn
 twelvedata:AUD/USD,1795100400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003706,"-0.003749,-0.003885,-0.003736,-0.003706,-0.003616",1795824359
 twelvedata:AUD/USD,1795186800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003530,"-0.003530,-0.003605,-0.003756,-0.003507,-0.003380",1795910768
 twelvedata:AUD/USD,1795572000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003623,"-0.003777,-0.003925,-0.003472,-0.003653,-0.003457",1796169990
+twelvedata:AUD/USD,1796220000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.003496,"0.003254,0.003465,0.003466,0.003458,0.003329",1796224000
 twelvedata:BKLN,1790946000,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",0.001954,"0.001954,0.001465,0.001954",1791580037
 twelvedata:BNO,1636030800,close,overnight,yahoo,alpaca,,0.031922,0.035059,1791362492
 twelvedata:BNO,1638540000,close,overnight,yahoo,alpaca,,0.028851,0.032464,1791362492
@@ -704,6 +705,7 @@ twelvedata:USD/CAD,1794315600,close,real,sifting,"yahoo,marketwatch,wallstreetcn
 twelvedata:USD/CAD,1794322800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.002440,"0.002411,0.002397,0.002327,0.002426,0.002249",1795046806
 twelvedata:USD/CAD,1795528800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.002467,"-0.002516,-0.002516,-0.002586,-0.002484,-0.002397",1796169990
 twelvedata:USD/CAD,1795539600,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.002476,"-0.002483,-0.002658,-0.002449,-0.002473,-0.002427",1796169990
+twelvedata:USD/CAD,1796220000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.002402,"-0.002395,-0.002458,-0.002388,-0.002388,-0.002015",1796224000
 twelvedata:USD/CHF,1789581600,close,real,sifting,yahoo,,0.008161,0.008461,1791114096
 twelvedata:USD/CHF,1790233200,close,real,sifting,yahoo,,0.003778,0.003778,1791114096
 twelvedata:USD/CHF,1790838000,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",-0.003256,"-0.003304,-0.003231",1791590777
@@ -1001,6 +1003,7 @@ twelvedata:XLF,1793887200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:XLF,1793890800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.016846,"-0.016933,-0.016933,-0.016933,-0.016933",1794603985
 twelvedata:XLF,1794927600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.011642,"-0.011641,-0.011641,-0.011641,-0.011641",1795640792
 twelvedata:XLF,1795528800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.013800,"0.012087,0.012087,0.012988,0.012087",1796159193
+twelvedata:XLF,1796220000,close,real,tiingo,"yahoo,sina,marketwatch","yahoo,sina",0.012153,"0.009869,0.006386,0.003395",1796224000
 twelvedata:XLK,1641823200,close,overnight,tiingo,alpaca,,-0.022674,-0.014455,1791362492
 twelvedata:XLK,1643205600,close,overnight,tiingo,alpaca,,0.024831,0.026297,1791362492
 twelvedata:XLK,1793887200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.024032,"-0.023544,-0.023544,-0.029273,-0.023486",1794603985
