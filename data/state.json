@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796285211
+    "last_run_utc": 1796288811
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "binance:BTC/USDT|1796277600": {
           "asset": "binance:BTC/USDT",
-          "body": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT -3.23% \u00b7 7.8\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 5 days (then 9.0\u00d7\u03c3)\n\ud83d\udd50 <b>03.12.2026 05:00 UTC</b> \u00b7 close in 13h",
+          "body": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT -3.23% \u00b7 7.8\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 5 days (then 9.0\u00d7\u03c3)\n\ud83d\udd50 <b>03.12.2026 05:00 UTC</b> \u00b7 close in 12h",
           "context": "",
           "ever": [
             "jump:binance:BTC/USDT:hour:1796274000"
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796274000,
-            "now_utc": 1796285212,
+            "now_utc": 1796288812,
             "overnight": false,
             "r": -0.03233265590856611,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -7.757599871201731
           },
-          "seen": 1796285212,
+          "seen": 1796288812,
           "shown": [
             "high",
             7.8,
@@ -72,7 +72,7 @@
         },
         "binance:ETH/USDT|1796277600": {
           "asset": "binance:ETH/USDT",
-          "body": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.95% \u00b7 7.5\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 5 days (then 7.8\u00d7\u03c3)\n\ud83d\udd50 <b>03.12.2026 05:00 UTC</b> \u00b7 close in 13h",
+          "body": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.95% \u00b7 7.5\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 5 days (then 7.8\u00d7\u03c3)\n\ud83d\udd50 <b>03.12.2026 05:00 UTC</b> \u00b7 close in 12h",
           "context": "",
           "ever": [
             "jump:binance:ETH/USDT:hour:1796274000"
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796274000,
-            "now_utc": 1796285212,
+            "now_utc": 1796288812,
             "overnight": false,
             "r": -0.039529859679417446,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -7.510473446351606
           },
-          "seen": 1796285212,
+          "seen": 1796288812,
           "shown": [
             "high",
             7.5,
@@ -164,7 +164,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796285212,
+            "now_utc": 1796288812,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -182,7 +182,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796285212,
+          "seen": 1796288812,
           "shown": [
             "noticeable",
             5.9,
@@ -207,10 +207,10 @@
           "members": {
             "jump:yahoo:CT=F:hour:1796133600": [
               0.01542092862484626,
-              0.0033563604654557144
+              0.003356226574691409
             ]
           },
-          "message": 214,
+          "message": null,
           "peak": "jump:yahoo:CT=F:hour:1796133600",
           "ping_at": 1796141222,
           "placed_at": 1796141222,
@@ -220,21 +220,21 @@
             "block": "agriculture",
             "channel": "digest",
             "check_utc": 1796158800,
-            "day_r": 0.04036393868427006,
+            "day_r": 0.04036393868426985,
             "event_start": 1796137200,
             "found_utc": 1796137200,
             "gap_kind": null,
-            "held": 1.20548979747892,
+            "held": 1.205489797478913,
             "hour_utc": 1796133600,
-            "now_utc": 1796285212,
+            "now_utc": 1796288812,
             "overnight": false,
             "r": 0.01542092862484626,
             "reading": "hour",
             "reading_id": "jump:yahoo:CT=F:hour:1796133600",
             "record_start": 1514858400,
-            "sigma": 0.0033563604654557144,
+            "sigma": 0.003356226574691409,
             "sigma_day": 0.012716384635804651,
-            "sigma_lt": 0.0033563604654557144,
+            "sigma_lt": 0.003356226574691409,
             "since_utc": 1787832000,
             "since_z": 5.0468541574670125,
             "template": "ice_cotton",
@@ -242,29 +242,25 @@
             "tier": "noticeable",
             "word": "noticeable",
             "young": false,
-            "z": 4.594538871364183
+            "z": 4.5947221624225865
           },
-          "seen": 1796285212,
+          "seen": 1796288812,
           "shown": [
             "noticeable",
             4.6,
             1796133600,
             1.54
           ],
-          "size": 4.594538871364183,
+          "size": 4.5947221624225865,
           "start": 1796137200,
           "tier": "noticeable",
           "was": null
         }
       },
       "messages": {
-        "214": {
-          "first": "\u2b1c <b>Cotton</b> \u00b7 ICE +1.54% \u00b7 4.6\u00d7\u03c3",
-          "hash": "268cbd882391b57a"
-        },
         "215": {
           "first": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT -3.23% \u00b7 7.8\u00d7\u03c3",
-          "hash": "e4be6740d2009017"
+          "hash": "fa0058e42dff89bd"
         }
       },
       "note": {
@@ -276,7 +272,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1796285212,
+      "ran_at": 1796288812,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -289,7 +285,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796285212
+    "saved_at": 1796288812
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-03",
