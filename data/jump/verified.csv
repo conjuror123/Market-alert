@@ -99,6 +99,7 @@ binance:BTC/USDT,1796310000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1796317200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.023380,"-0.023638,-0.023563,-0.023259,-0.023503,-0.023198,-0.023469",1796321195
 binance:BTC/USDT,1796320800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.018252,"-0.018468,-0.018468,-0.018261,-0.018296,-0.018129,-0.018488",1796324785
 binance:BTC/USDT,1796328000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.023051,"0.023242,0.022923,0.022718,0.022838,0.023337,0.022973",1796331977
+binance:BTC/USDT,1796331600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.022435,"0.022034,0.022792,0.022493,0.022609,0.022099,0.022675",1796335575
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
 binance:DOGE/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.026189,"0.026084,0.025929",1791590777
 binance:DOGE/USDT,1790002800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024652,"0.024441,0.024260",1791850009
@@ -1067,7 +1068,7 @@ yahoo:PL=F,1793768400,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marke
 yahoo:PL=F,1794790800,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,sifting",-0.022632,"-0.021911,-0.022632,,-0.021091",1795557978
 yahoo:PL=F,1795438800,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,ft,sifting",0.021550,"0.020297,0.021550,0.021550,0.021210",1796162780
 yahoo:PL=F,1795532400,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,ft,sifting",-0.025298,"-0.024398,-0.025298,-0.025298,-0.023180",1796249173
-yahoo:PL=F,1796259600,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,sifting",0.026291,"0.025895,0.026291,,0.024008",1796281586
+yahoo:PL=F,1796259600,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,sifting",0.026291,"0.025895,0.026291,,0.024008",1796335575
 yahoo:SB=F,1791356400,close,real,yahoo,marketwatch,marketwatch,0.022419,0.022419,1792083986
 yahoo:SB=F,1791370800,close,real,yahoo,marketwatch,marketwatch,-0.021979,-0.021979,1792083986
 yahoo:SB=F,1795600800,close,real,yahoo,"marketwatch,ft",marketwatch,0.024596,"0.024596,",1796321195
@@ -1087,8 +1088,7 @@ yahoo:ZB=F,1794315600,close,real,yahoo,marketwatch,marketwatch,-0.006942,-0.0069
 yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.004655,1795039576
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
-yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796249173
-yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1796331977
+yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796335575
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
@@ -1101,7 +1101,7 @@ yahoo:ZN=F,1793887200,close,real,yahoo,marketwatch,marketwatch,0.002630,0.002630
 yahoo:ZN=F,1794315600,close,real,yahoo,marketwatch,marketwatch,-0.003517,-0.003517,1795039576
 yahoo:ZN=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.002808,-0.002808,1795212380
 yahoo:ZN=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.003082,"0.003448,0.003082",1795817178
-yahoo:ZN=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.002803,"-0.003195,-0.002803",1796249173
+yahoo:ZN=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.002803,"-0.003195,-0.002803",1796335575
 yahoo:ZS=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.032308,"0.032308,0.032308",1795032379
 yahoo:ZS=F,1795100400,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010886,"-0.010886,",1795809984
 yahoo:ZS=F,1795788000,close,real,yahoo,"marketwatch,ft",marketwatch,0.010901,"0.010502,",1796328394

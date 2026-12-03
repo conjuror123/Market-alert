@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796332020
+    "last_run_utc": 1796335607
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -36,7 +36,7 @@
                 "gap_kind": null,
                 "held": 3.422751152350342,
                 "hour_utc": 1796274000,
-                "now_utc": 1796332023,
+                "now_utc": 1796335608,
                 "overnight": false,
                 "r": -0.03233265590856611,
                 "reading": "hour",
@@ -72,7 +72,8 @@
             "jump:binance:BTC/USDT:hour:1796302800",
             "jump:binance:BTC/USDT:hour:1796310000",
             "jump:binance:BTC/USDT:hour:1796317200",
-            "jump:binance:BTC/USDT:hour:1796328000"
+            "jump:binance:BTC/USDT:hour:1796328000",
+            "jump:binance:BTC/USDT:hour:1796331600"
           ],
           "form": "push",
           "hour": 1796288400,
@@ -105,6 +106,10 @@
             "jump:binance:BTC/USDT:hour:1796328000": [
               0.02305125506943757,
               0.004239134991549702
+            ],
+            "jump:binance:BTC/USDT:hour:1796331600": [
+              0.02243528533108161,
+              0.004248223091013039
             ]
           },
           "message": 216,
@@ -123,7 +128,7 @@
             "gap_kind": null,
             "held": 1.1748682832485113,
             "hour_utc": 1796288400,
-            "now_utc": 1796332023,
+            "now_utc": 1796335608,
             "overnight": false,
             "r": -0.052574604932220166,
             "reading": "hour",
@@ -141,7 +146,7 @@
             "young": false,
             "z": -12.541840661411667
           },
-          "seen": 1796332023,
+          "seen": 1796335608,
           "shown": [
             "major",
             12.5,
@@ -196,7 +201,7 @@
             "gap_kind": null,
             "held": 0.5003056220234637,
             "hour_utc": 1796274000,
-            "now_utc": 1796332023,
+            "now_utc": 1796335608,
             "overnight": false,
             "r": -0.039529859679417446,
             "reading": "hour",
@@ -214,7 +219,7 @@
             "young": false,
             "z": -7.510473446351606
           },
-          "seen": 1796332023,
+          "seen": 1796335608,
           "shown": [
             "high",
             7.5,
@@ -258,7 +263,7 @@
             "gap_kind": null,
             "held": 2.4623058407958753,
             "hour_utc": 1796302800,
-            "now_utc": 1796332023,
+            "now_utc": 1796335608,
             "overnight": false,
             "r": 0.03029828587684911,
             "reading": "hour",
@@ -276,7 +281,7 @@
             "young": false,
             "z": 4.92090038605623
           },
-          "seen": 1796332023,
+          "seen": 1796335608,
           "shown": [
             "noticeable",
             4.9,
@@ -320,7 +325,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796332023,
+            "now_utc": 1796335608,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -338,7 +343,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796332023,
+          "seen": 1796335608,
           "shown": [
             "noticeable",
             5.9,
@@ -382,7 +387,7 @@
             "gap_kind": null,
             "held": 1.205489797478913,
             "hour_utc": 1796133600,
-            "now_utc": 1796332023,
+            "now_utc": 1796335608,
             "overnight": false,
             "r": 0.01542092862484626,
             "reading": "hour",
@@ -400,7 +405,7 @@
             "young": false,
             "z": 4.5947221624225865
           },
-          "seen": 1796332023,
+          "seen": 1796335608,
           "shown": [
             "noticeable",
             4.6,
@@ -436,7 +441,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1796332023,
+      "ran_at": 1796335608,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -449,7 +454,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796332023
+    "saved_at": 1796335608
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-03",
