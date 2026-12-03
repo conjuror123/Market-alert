@@ -98,6 +98,7 @@ binance:BTC/USDT,1796302800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1796310000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.034742,"0.035443,0.035232,0.034663,0.035634,0.034343,0.035316",1796313993
 binance:BTC/USDT,1796317200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.023380,"-0.023638,-0.023563,-0.023259,-0.023503,-0.023198,-0.023469",1796321195
 binance:BTC/USDT,1796320800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.018252,"-0.018468,-0.018468,-0.018261,-0.018296,-0.018129,-0.018488",1796324785
+binance:BTC/USDT,1796328000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.023051,"0.023242,0.022923,0.022718,0.022838,0.023337,0.022973",1796331977
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
 binance:DOGE/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.026189,"0.026084,0.025929",1791590777
 binance:DOGE/USDT,1790002800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024652,"0.024441,0.024260",1791850009
@@ -145,6 +146,7 @@ binance:ETH/USDT,1796274000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:ETH/USDT,1796288400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.024994,"-0.025286,-0.025423,-0.024816,-0.025364,-0.024248,-0.025651",1796292384
 binance:ETH/USDT,1796302800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.025312,"0.025337,0.025880,0.025817,0.025501,0.024533,0.026116",1796306785
 binance:ETH/USDT,1796310000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.025663,"0.026342,0.026342,0.027342,0.026892,0.026556,0.026978",1796313993
+binance:ETH/USDT,1796328000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028251,"0.027618,0.028121,0.028828,0.028512,0.028222,0.028393",1796331977
 binance:FIL/USDT,1760130000,close,not_real,binance,coinbase,,-0.293749,-0.020619,1791316800
 binance:FIL/USDT,1760133600,close,not_real,binance,coinbase,,0.041411,0.005797,1791316800
 binance:FIL/USDT,1760137200,close,not_real,binance,coinbase,,0.035028,-0.132156,1791316800
@@ -233,6 +235,7 @@ binance:SOL/USDT,1795788000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:SOL/USDT,1796274000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.039867,"-0.040361,-0.040503,-0.040072,-0.039648,-0.037859,-0.040070",1796277979
 binance:SOL/USDT,1796302800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.030298,"0.030978,0.030820,0.031284,0.030276,0.029181,0.031311",1796306785
 binance:SOL/USDT,1796310000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028280,"0.030868,0.029065,0.029212,0.029116,0.030580,0.029919",1796313993
+binance:SOL/USDT,1796328000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.026858,"0.027489,0.026902,0.027195,0.027445,0.028176,0.027593",1796331977
 binance:UNI/USDT,1789128000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.037355,"0.033599,0.037748",1791594373
 binance:UNI/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.046858,"0.049577,0.045508",1791594373
 binance:UNI/USDT,1789480800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036852,"-0.037942,-0.037967",1791853608
@@ -395,8 +398,8 @@ twelvedata:EMB,1789581600,close,real,tiingo,yahoo,,-0.004075,-0.004075,179111409
 twelvedata:EMB,1790168400,close,real,tiingo,yahoo,,-0.004016,-0.004229,1791114096
 twelvedata:EMB,1790859600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004275,"-0.002722,-0.002722,-0.002722,-0.002722",1791580037
 twelvedata:EMB,1792504800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.003506,"0.003560,0.003560,0.003560,0.003560",1793217987
-twelvedata:EMB,1796047200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004495,"-0.002689,-0.002689,-0.002689,-0.002689",1796245581
-twelvedata:EMB,1796133600,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",-0.009170,"-0.009170,-0.009060,-0.003305,-0.009060",1796245581
+twelvedata:EMB,1796047200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004495,"-0.002689,-0.002689,-0.002689,-0.002689",1796331977
+twelvedata:EMB,1796133600,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",-0.009170,"-0.009170,-0.009060,-0.003305,-0.009060",1796331977
 twelvedata:EMLC,1789581600,close,real,alpaca,yahoo,,-0.005363,-0.005363,1791114096
 twelvedata:EMLC,1790168400,close,real,alpaca,yahoo,,-0.004172,-0.004172,1791114096
 twelvedata:EUR/USD,1357099200,close,not_real,sifting,dukascopy,,0.005729,-0.001929,1791362566
@@ -651,8 +654,8 @@ twelvedata:SPY,1793890800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,s
 twelvedata:SPY,1794927600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",-0.011000,"-0.010798,-0.010798,-0.010798,-0.010798,-0.010821",1795640792
 twelvedata:SPY,1795186800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",-0.013118,"-0.013236,-0.013236,-0.013250,-0.013250,-0.013247",1795802792
 twelvedata:SPY,1795442400,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",0.047298,"0.047238,0.047382,0.036723,0.047451,0.048060",1796159193
-twelvedata:SPY,1795615200,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",-0.022497,"-0.021928,-0.021928,-0.021089,-0.021942,-0.021645",1796245581
-twelvedata:SPY,1795626000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",0.012997,"0.013097,0.013097,0.013097,0.013097,0.013147",1796245581
+twelvedata:SPY,1795615200,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",-0.022497,"-0.021928,-0.021928,-0.021089,-0.021942,-0.021645",1796331977
+twelvedata:SPY,1795626000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip,sifting","yahoo,sina,marketwatch,alpaca_sip,sifting",0.012997,"0.013097,0.013097,0.013097,0.013097,0.013147",1796331977
 twelvedata:SRLN,1790600400,close,real,yahoo,sina,,-0.002098,-0.001605,1791114096
 twelvedata:STIP,1789581600,close,real,sina,yahoo,,-0.003193,-0.003193,1791114096
 twelvedata:STIP,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.001407,"0.001407,0.001407,0.001407",1791583607
@@ -665,7 +668,7 @@ twelvedata:TIP,1790949600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:TIP,1791295200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.002593,"0.002593,0.002593,0.002593,0.002593",1792008375
 twelvedata:TIP,1792069200,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.006940,"0.006940,0.006940,0.005992,0.006940",1792785976
 twelvedata:TIP,1794492000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",-0.002998,"-0.002284,-0.002094,0.000762,-0.002094",1795208782
-twelvedata:TIP,1796133600,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.009176,"-0.009414,-0.009414,-0.007021,-0.009414",1796245581
+twelvedata:TIP,1796133600,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.009176,"-0.009414,-0.009414,-0.007021,-0.009414",1796331977
 twelvedata:TLH,1458565200,close,overnight,tiingo,alpaca,,-0.007149,-0.002430,1791362492
 twelvedata:TLH,1582812000,close,overnight,tiingo,alpaca,,0.009516,0.010970,1791362492
 twelvedata:TLH,1583758800,close,overnight,tiingo,alpaca,,0.037691,0.046599,1791362492
@@ -690,7 +693,7 @@ twelvedata:UNG,1650373200,close,overnight,twelvedata,alpaca,,-0.082965,-0.078569
 twelvedata:UNG,1651669200,close,overnight,twelvedata,alpaca,,0.073617,0.071279,1791362492
 twelvedata:UNG,1790258400,close,real,twelvedata,yahoo,,0.037319,0.037319,1791114096
 twelvedata:UNG,1791381600,close,real,twelvedata,"yahoo,sina,marketwatch,wallstreetcn,alpaca_sip,tiingo,sifting","yahoo,sina,marketwatch,wallstreetcn,alpaca_sip,tiingo,sifting",0.028844,"0.028853,0.028853,0.028853,0.030291,0.028853,0.029027,0.029027",1792094776
-twelvedata:UNG,1796234400,close,real,twelvedata,"yahoo,sina,marketwatch,wallstreetcn,alpaca_sip,tiingo,sifting","yahoo,sina,marketwatch,wallstreetcn,alpaca_sip,tiingo,sifting",0.024730,"0.024730,0.024730,0.024730,0.027159,0.024730,0.025228,0.025139",1796249173
+twelvedata:UNG,1796234400,close,real,twelvedata,"yahoo,sina,marketwatch,wallstreetcn,alpaca_sip,tiingo,sifting","yahoo,sina,marketwatch,wallstreetcn,alpaca_sip,tiingo,sifting",0.024730,"0.024730,0.024730,0.024730,0.027159,0.024730,0.025228,0.025139",1796331977
 twelvedata:UNL,1790258400,close,real,yahoo,sina,,0.015190,0.015190,1791114096
 twelvedata:USD/BRL,1731067200,close,not_real,sifting,yahoo,,0.009572,0.002544,1791114096
 twelvedata:USD/BRL,1734696000,close,not_real,sifting,yahoo,,-0.013600,-0.006597,1791114096
@@ -1020,7 +1023,7 @@ twelvedata:XLF,1793887200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:XLF,1793890800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.016846,"-0.016933,-0.016933,-0.016933,-0.016933",1794603985
 twelvedata:XLF,1794927600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.011642,"-0.011641,-0.011641,-0.011641,-0.011641",1795640792
 twelvedata:XLF,1795528800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.013800,"0.012087,0.012087,0.012988,0.012087",1796245581
-twelvedata:XLF,1796220000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",0.012153,"0.009956,0.009956,0.005227,0.009956",1796245581
+twelvedata:XLF,1796220000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",0.012153,"0.009956,0.009956,0.005227,0.009956",1796331977
 twelvedata:XLK,1641823200,close,overnight,tiingo,alpaca,,-0.022674,-0.014455,1791362492
 twelvedata:XLK,1643205600,close,overnight,tiingo,alpaca,,0.024831,0.026297,1791362492
 twelvedata:XLK,1793887200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.024032,"-0.023544,-0.023544,-0.029273,-0.023486",1794603985
@@ -1085,6 +1088,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796249173
+yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1796331977
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
@@ -1121,14 +1125,14 @@ yahoo:^BVSP,1791205200,open,real,yahoo,"marketwatch,ft","marketwatch,ft",0.08127
 yahoo:^BVSP,1793019600,open,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.175885,"-0.175885,-0.172291",1793740011
 yahoo:^BVSP,1793026800,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.015548,"0.015548,0.015764",1793740011
 yahoo:^BVSP,1793041200,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.015496,"0.015496,0.011172",1793740011
-yahoo:^BVSP,1795698000,open,real,yahoo,"marketwatch,ft","marketwatch,ft",0.037143,"0.037143,0.037007",1796245581
-yahoo:^BVSP,1795784400,open,real,yahoo,"marketwatch,ft","marketwatch,ft",0.047606,"0.047606,0.030586",1796245581
-yahoo:^BVSP,1795788000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.020199,"-0.020199,-0.020199",1796245581
+yahoo:^BVSP,1795698000,open,real,yahoo,"marketwatch,ft","marketwatch,ft",0.037143,"0.037143,0.037007",1796331977
+yahoo:^BVSP,1795784400,open,real,yahoo,"marketwatch,ft","marketwatch,ft",0.047606,"0.047606,0.030586",1796331977
+yahoo:^BVSP,1795788000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.020199,"-0.020199,-0.020199",1796331977
 yahoo:^GSPTSE,1792072800,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch,0.010311,"0.010311,",1792785976
 yahoo:^GSPTSE,1793890800,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch,-0.011785,"-0.011775,",1794603985
 yahoo:^GSPTSE,1795186800,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch,-0.009252,"-0.009252,",1795813580
 yahoo:^GSPTSE,1795442400,open,real,yahoo,"marketwatch,wallstreetcn",marketwatch,0.024768,"0.024768,",1796159193
-yahoo:^GSPTSE,1795626000,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch,0.010197,"0.010197,",1796245581
+yahoo:^GSPTSE,1795626000,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch,0.010197,"0.010197,",1796331977
 yahoo:^HSI,1793768400,close,uncertain,yahoo,marketwatch,,0.010909,,1794474378
 yahoo:^HSI,1795402800,close,real,yahoo,marketwatch,marketwatch,0.010094,0.010094,1796115983
 yahoo:^HSI,1795755600,close,real,yahoo,marketwatch,marketwatch,0.013026,0.013026,1796288787
