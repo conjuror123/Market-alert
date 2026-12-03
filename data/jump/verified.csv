@@ -1023,7 +1023,7 @@ twelvedata:XLV,1793973600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:XLV,1795528800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.019140,"0.018640,0.018640,0.015749,0.018640",1796245581
 twelvedata:XLY,1632142800,close,overnight,tiingo,alpaca,,-0.017921,-0.020744,1791362492
 twelvedata:XLY,1643032800,close,overnight,tiingo,alpaca,,-0.030902,-0.020836,1791362492
-yahoo:000300.SS,1795755600,close,real,yahoo,"sina,tencent","sina,tencent",0.032676,"0.033083,0.035000",1796195194
+yahoo:000300.SS,1795755600,close,real,yahoo,"sina,tencent","sina,tencent",0.032676,"0.033083,0.035000",1796281586
 yahoo:511090.SS,1793336400,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.003855,"-0.003946,-0.003946,-0.003855,-0.003855",1793689569
 yahoo:511090.SS,1793584800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","marketwatch,wallstreetcn,tencent",0.003786,",0.003769,0.003786,0.003786",1793948778
 yahoo:511090.SS,1794376800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.004083,"-0.004157,-0.004381,-0.004157,-0.004157",1794553614
@@ -1052,6 +1052,7 @@ yahoo:PL=F,1793768400,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marke
 yahoo:PL=F,1794790800,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,sifting",-0.022632,"-0.021911,-0.022632,,-0.021091",1795557978
 yahoo:PL=F,1795438800,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,ft,sifting",0.021550,"0.020297,0.021550,0.021550,0.021210",1796162780
 yahoo:PL=F,1795532400,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,ft,sifting",-0.025298,"-0.024398,-0.025298,-0.025298,-0.023180",1796249173
+yahoo:PL=F,1796259600,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,sifting",0.026291,"0.025895,0.026291,,0.024008",1796281586
 yahoo:SB=F,1791356400,close,real,yahoo,marketwatch,marketwatch,0.022419,0.022419,1792083986
 yahoo:SB=F,1791370800,close,real,yahoo,marketwatch,marketwatch,-0.021979,-0.021979,1792083986
 yahoo:SB=F,1795600800,close,real,yahoo,"marketwatch,ft",marketwatch,0.024596,"0.024596,",1796234786
