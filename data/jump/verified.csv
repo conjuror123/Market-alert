@@ -96,6 +96,7 @@ binance:BTC/USDT,1796288400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1796299200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.020720,"-0.021302,-0.021175,-0.021019,-0.021405,-0.020435,-0.021214",1796303190
 binance:BTC/USDT,1796302800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.020197,"0.021029,0.021153,0.020880,0.021315,0.020834,0.021230",1796306785
 binance:BTC/USDT,1796310000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.034742,"0.035443,0.035232,0.034663,0.035634,0.034343,0.035316",1796313993
+binance:BTC/USDT,1796317200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.023380,"-0.023638,-0.023563,-0.023259,-0.023503,-0.023198,-0.023469",1796321195
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
 binance:DOGE/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.026189,"0.026084,0.025929",1791590777
 binance:DOGE/USDT,1790002800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024652,"0.024441,0.024260",1791850009
@@ -1065,7 +1066,7 @@ yahoo:PL=F,1795532400,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marke
 yahoo:PL=F,1796259600,close,real,yahoo,"sina,marketwatch,ft,sifting","sina,marketwatch,sifting",0.026291,"0.025895,0.026291,,0.024008",1796281586
 yahoo:SB=F,1791356400,close,real,yahoo,marketwatch,marketwatch,0.022419,0.022419,1792083986
 yahoo:SB=F,1791370800,close,real,yahoo,marketwatch,marketwatch,-0.021979,-0.021979,1792083986
-yahoo:SB=F,1795600800,close,real,yahoo,"marketwatch,ft",marketwatch,0.024596,"0.024596,",1796234786
+yahoo:SB=F,1795600800,close,real,yahoo,"marketwatch,ft",marketwatch,0.024596,"0.024596,",1796321195
 yahoo:XU100.IS,1792760400,close,real,yahoo,marketwatch,marketwatch,0.025195,0.025195,1793372775
 yahoo:ZB=F,1791201600,close,real,yahoo,marketwatch,marketwatch,-0.004877,-0.004877,1791925587
 yahoo:ZB=F,1791223200,close,real,yahoo,marketwatch,marketwatch,0.004291,0.004291,1791925587
