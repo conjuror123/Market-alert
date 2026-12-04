@@ -1110,6 +1110,7 @@ yahoo:ZN=F,1794315600,close,real,yahoo,marketwatch,marketwatch,-0.003517,-0.0035
 yahoo:ZN=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.002808,-0.002808,1795212380
 yahoo:ZN=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.003082,"0.003448,0.003082",1795817178
 yahoo:ZN=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.002803,"-0.003195,-0.002803",1796335575
+yahoo:ZN=F,1796389200,close,real,yahoo,marketwatch,marketwatch,0.003106,0.002959,1796396823
 yahoo:ZS=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.032308,"0.032308,0.032308",1795032379
 yahoo:ZS=F,1795100400,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010886,"-0.010886,",1795809984
 yahoo:ZS=F,1795788000,close,real,yahoo,"marketwatch,ft",marketwatch,0.010901,"0.010502,",1796328394

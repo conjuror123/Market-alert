@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796393224
+    "last_run_utc": 1796396849
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -36,7 +36,7 @@
                 "gap_kind": null,
                 "held": 3.422751152350342,
                 "hour_utc": 1796274000,
-                "now_utc": 1796393225,
+                "now_utc": 1796396850,
                 "overnight": false,
                 "r": -0.03233265590856611,
                 "reading": "hour",
@@ -128,7 +128,7 @@
             "gap_kind": null,
             "held": 1.1748682832485113,
             "hour_utc": 1796288400,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": false,
             "r": -0.052574604932220166,
             "reading": "hour",
@@ -146,7 +146,7 @@
             "young": false,
             "z": -12.541840661411667
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "major",
             12.5,
@@ -201,7 +201,7 @@
             "gap_kind": null,
             "held": 0.5003056220234637,
             "hour_utc": 1796274000,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": false,
             "r": -0.039529859679417446,
             "reading": "hour",
@@ -219,7 +219,7 @@
             "young": false,
             "z": -7.510473446351606
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "high",
             7.5,
@@ -263,7 +263,7 @@
             "gap_kind": null,
             "held": 2.4623058407958753,
             "hour_utc": 1796302800,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": false,
             "r": 0.03029828587684911,
             "reading": "hour",
@@ -281,7 +281,7 @@
             "young": false,
             "z": 4.92090038605623
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "noticeable",
             4.9,
@@ -325,7 +325,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796349600,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": false,
             "r": -0.012900542269148385,
             "reading": "hour",
@@ -343,7 +343,7 @@
             "young": false,
             "z": -4.619490835470597
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "noticeable",
             4.6,
@@ -387,7 +387,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -405,7 +405,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "noticeable",
             5.9,
@@ -419,13 +419,14 @@
         },
         "twelvedata:USD/CAD|1796392800": {
           "asset": "twelvedata:USD/CAD",
-          "body": "\ud83d\udfe7 <b>Canadian dollar</b> \u00b7 USD/CAD -0.53% \u00b7 10.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 21 months (then 14.3\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 13:00 UTC</b> \u00b7 close in 7h",
+          "body": "\ud83d\udfe7 <b>Canadian dollar</b> \u00b7 USD/CAD -0.53% \u00b7 10.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 21 months (then 14.3\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 13:00 UTC</b> \u00b7 close in 6h",
           "context": "Nearby economic events (-2h+1h):\n     \ud83d\udd34 \ud83c\udde8\ud83c\udde6 CAD Employment Change\n     \ud83d\udd34 \ud83c\udde8\ud83c\udde6 CAD Unemployment Rate\n     \ud83d\udd34 \ud83c\uddfa\ud83c\uddf8 USD Average Hourly Earnings m/m\n     \ud83d\udd34 \ud83c\uddfa\ud83c\uddf8 USD Non-Farm Employment Change\n     \ud83d\udd34 \ud83c\uddfa\ud83c\uddf8 USD Unemployment Rate",
           "ever": [
             "jump:twelvedata:USD/CAD:hour:1796389200"
           ],
           "form": "push",
           "hour": 1796389200,
+          "kept": false,
           "members": {
             "jump:twelvedata:USD/CAD:hour:1796389200": [
               -0.005317461418328613,
@@ -448,7 +449,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796389200,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": false,
             "r": -0.005317461418328613,
             "reading": "hour",
@@ -466,7 +467,7 @@
             "young": false,
             "z": -10.40252313534333
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "major",
             10.4,
@@ -510,7 +511,7 @@
             "gap_kind": null,
             "held": 1.20548979747892,
             "hour_utc": 1796133600,
-            "now_utc": 1796393225,
+            "now_utc": 1796396850,
             "overnight": false,
             "r": 0.01542092862484626,
             "reading": "hour",
@@ -528,7 +529,7 @@
             "young": false,
             "z": 4.594752738645615
           },
-          "seen": 1796393225,
+          "seen": 1796396850,
           "shown": [
             "noticeable",
             4.6,
@@ -560,19 +561,19 @@
         },
         "219": {
           "first": "\ud83d\udfe7 <b>Canadian dollar</b> \u00b7 USD/CAD -0.53% \u00b7 10.4\u00d7\u03c3",
-          "hash": "5a6107701c87b155"
+          "hash": "2a7d6f0e169ce50b"
         }
       },
       "note": {
         "hashes": [
-          "d148deb78476895b"
+          "64924b0a2fe10e22"
         ],
         "ids": [
           212
         ]
       },
       "orphans": [],
-      "ran_at": 1796393225,
+      "ran_at": 1796396850,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -580,7 +581,6 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      218,
       219
     ],
     "pending": [],
@@ -588,7 +588,7 @@
     "recheck": {
       "212": 1796476013
     },
-    "saved_at": 1796393225
+    "saved_at": 1796396850
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-04",
