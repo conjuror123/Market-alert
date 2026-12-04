@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796353609
+    "last_run_utc": 1796357209
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -36,7 +36,7 @@
                 "gap_kind": null,
                 "held": 3.422751152350342,
                 "hour_utc": 1796274000,
-                "now_utc": 1796353610,
+                "now_utc": 1796357210,
                 "overnight": false,
                 "r": -0.03233265590856611,
                 "reading": "hour",
@@ -128,7 +128,7 @@
             "gap_kind": null,
             "held": 1.1748682832485113,
             "hour_utc": 1796288400,
-            "now_utc": 1796353610,
+            "now_utc": 1796357210,
             "overnight": false,
             "r": -0.052574604932220166,
             "reading": "hour",
@@ -146,7 +146,7 @@
             "young": false,
             "z": -12.541840661411667
           },
-          "seen": 1796353610,
+          "seen": 1796357210,
           "shown": [
             "major",
             12.5,
@@ -201,7 +201,7 @@
             "gap_kind": null,
             "held": 0.5003056220234637,
             "hour_utc": 1796274000,
-            "now_utc": 1796353610,
+            "now_utc": 1796357210,
             "overnight": false,
             "r": -0.039529859679417446,
             "reading": "hour",
@@ -219,7 +219,7 @@
             "young": false,
             "z": -7.510473446351606
           },
-          "seen": 1796353610,
+          "seen": 1796357210,
           "shown": [
             "high",
             7.5,
@@ -263,7 +263,7 @@
             "gap_kind": null,
             "held": 2.4623058407958753,
             "hour_utc": 1796302800,
-            "now_utc": 1796353610,
+            "now_utc": 1796357210,
             "overnight": false,
             "r": 0.03029828587684911,
             "reading": "hour",
@@ -281,7 +281,7 @@
             "young": false,
             "z": 4.92090038605623
           },
-          "seen": 1796353610,
+          "seen": 1796357210,
           "shown": [
             "noticeable",
             4.9,
@@ -302,6 +302,7 @@
           ],
           "form": "row",
           "hour": 1796349600,
+          "kept": false,
           "members": {
             "jump:sina:CAD:hour:1796349600": [
               -0.012900542269148385,
@@ -324,7 +325,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796349600,
-            "now_utc": 1796353610,
+            "now_utc": 1796357210,
             "overnight": false,
             "r": -0.012900542269148385,
             "reading": "hour",
@@ -342,7 +343,7 @@
             "young": false,
             "z": -4.619490835470597
           },
-          "seen": 1796353610,
+          "seen": 1796357210,
           "shown": [
             "noticeable",
             4.6,
@@ -386,7 +387,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796353610,
+            "now_utc": 1796357210,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -404,7 +405,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796353610,
+          "seen": 1796357210,
           "shown": [
             "noticeable",
             5.9,
@@ -448,7 +449,7 @@
             "gap_kind": null,
             "held": 1.205489797478913,
             "hour_utc": 1796133600,
-            "now_utc": 1796353610,
+            "now_utc": 1796357210,
             "overnight": false,
             "r": 0.01542092862484626,
             "reading": "hour",
@@ -466,7 +467,7 @@
             "young": false,
             "z": 4.5947221624225865
           },
-          "seen": 1796353610,
+          "seen": 1796357210,
           "shown": [
             "noticeable",
             4.6,
@@ -499,14 +500,14 @@
       },
       "note": {
         "hashes": [
-          "cdd23fc2c48dc6ab"
+          "3c7930c2f97ae1ec"
         ],
         "ids": [
           212
         ]
       },
       "orphans": [],
-      "ran_at": 1796353610,
+      "ran_at": 1796357210,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -514,13 +515,12 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      217,
       218
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796353610
+    "saved_at": 1796357210
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-04",
