@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796407620
+    "last_run_utc": 1796411218
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -36,7 +36,7 @@
                 "gap_kind": null,
                 "held": 3.422751152350342,
                 "hour_utc": 1796274000,
-                "now_utc": 1796407626,
+                "now_utc": 1796411219,
                 "overnight": false,
                 "r": -0.03233265590856611,
                 "reading": "hour",
@@ -128,7 +128,7 @@
             "gap_kind": null,
             "held": 1.1748682832485113,
             "hour_utc": 1796288400,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": false,
             "r": -0.052574604932220166,
             "reading": "hour",
@@ -146,7 +146,7 @@
             "young": false,
             "z": -12.541840661411667
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "major",
             12.5,
@@ -157,6 +157,67 @@
           "start": 1796277600,
           "struck": false,
           "tier": "major",
+          "was": null
+        },
+        "binance:BTC/USDT|1796410800": {
+          "asset": "binance:BTC/USDT",
+          "body": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT -2.38% \u00b7 5.5\u00d7\u03c3",
+          "context": "",
+          "ever": [
+            "jump:binance:BTC/USDT:hour:1796407200"
+          ],
+          "form": "row",
+          "hour": 1796407200,
+          "members": {
+            "jump:binance:BTC/USDT:hour:1796407200": [
+              -0.023770632931901257,
+              0.004292613908494348
+            ]
+          },
+          "message": 220,
+          "peak": "jump:binance:BTC/USDT:hour:1796407200",
+          "ping_at": 1796411219,
+          "placed_at": 1796411219,
+          "row": {
+            "asset_id": "binance:BTC/USDT",
+            "basis": "jump",
+            "block": "crypto",
+            "channel": "digest",
+            "check_utc": 1796418000,
+            "day_r": -0.07559108746353277,
+            "event_start": 1796410800,
+            "found_utc": 1796410800,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1796407200,
+            "now_utc": 1796411219,
+            "overnight": false,
+            "r": -0.023770632931901257,
+            "reading": "hour",
+            "reading_id": "jump:binance:BTC/USDT:hour:1796407200",
+            "record_start": 1359680400,
+            "sigma": 0.004292613908494348,
+            "sigma_day": 0.01901322257209696,
+            "sigma_lt": 0.004292613908494348,
+            "since_utc": 1796317200,
+            "since_z": -5.54637785298415,
+            "template": "crypto_24_7",
+            "ticker": "BTC/USDT",
+            "tier": "noticeable",
+            "word": "noticeable",
+            "young": false,
+            "z": -5.537566023551115
+          },
+          "seen": 1796411219,
+          "shown": [
+            "noticeable",
+            5.5,
+            1796407200,
+            -2.38
+          ],
+          "size": 5.537566023551115,
+          "start": 1796410800,
+          "tier": "noticeable",
           "was": null
         },
         "binance:ETH/USDT|1796277600": {
@@ -201,7 +262,7 @@
             "gap_kind": null,
             "held": 0.5003056220234637,
             "hour_utc": 1796274000,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": false,
             "r": -0.039529859679417446,
             "reading": "hour",
@@ -219,7 +280,7 @@
             "young": false,
             "z": -7.510473446351606
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "high",
             7.5,
@@ -263,7 +324,7 @@
             "gap_kind": null,
             "held": 2.4623058407958753,
             "hour_utc": 1796302800,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": false,
             "r": 0.03029828587684911,
             "reading": "hour",
@@ -281,7 +342,7 @@
             "young": false,
             "z": 4.92090038605623
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "noticeable",
             4.9,
@@ -325,7 +386,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796349600,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": false,
             "r": -0.012900542269148385,
             "reading": "hour",
@@ -343,7 +404,7 @@
             "young": false,
             "z": -4.619490835470597
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "noticeable",
             4.6,
@@ -387,7 +448,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -405,7 +466,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "noticeable",
             5.9,
@@ -419,7 +480,7 @@
         },
         "twelvedata:USD/CAD|1796392800": {
           "asset": "twelvedata:USD/CAD",
-          "body": "\ud83d\udfe7 <b>Canadian dollar</b> \u00b7 USD/CAD -0.53% \u00b7 10.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 21 months (then 14.3\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 13:00 UTC</b> \u00b7 close in 3h",
+          "body": "\ud83d\udfe7 <b>Canadian dollar</b> \u00b7 USD/CAD -0.53% \u00b7 10.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 21 months (then 14.3\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 13:00 UTC</b> \u00b7 close in 2h",
           "context": "Nearby economic events (-2h+1h):\n     \ud83d\udd34 \ud83c\udde8\ud83c\udde6 CAD Employment Change\n     \ud83d\udd34 \ud83c\udde8\ud83c\udde6 CAD Unemployment Rate\n     \ud83d\udd34 \ud83c\uddfa\ud83c\uddf8 USD Average Hourly Earnings m/m\n     \ud83d\udd34 \ud83c\uddfa\ud83c\uddf8 USD Non-Farm Employment Change\n     \ud83d\udd34 \ud83c\uddfa\ud83c\uddf8 USD Unemployment Rate",
           "ever": [
             "jump:twelvedata:USD/CAD:hour:1796389200"
@@ -449,7 +510,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796389200,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": false,
             "r": -0.005317461418328613,
             "reading": "hour",
@@ -467,7 +528,7 @@
             "young": false,
             "z": -10.40252313534333
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "major",
             10.4,
@@ -511,7 +572,7 @@
             "gap_kind": null,
             "held": 1.20548979747892,
             "hour_utc": 1796133600,
-            "now_utc": 1796407626,
+            "now_utc": 1796411219,
             "overnight": false,
             "r": 0.01542092862484626,
             "reading": "hour",
@@ -529,7 +590,7 @@
             "young": false,
             "z": 4.594752738645615
           },
-          "seen": 1796407626,
+          "seen": 1796411219,
           "shown": [
             "noticeable",
             4.6,
@@ -561,19 +622,23 @@
         },
         "219": {
           "first": "\ud83d\udfe7 <b>Canadian dollar</b> \u00b7 USD/CAD -0.53% \u00b7 10.4\u00d7\u03c3",
-          "hash": "67a1f6ba9c7688b7"
+          "hash": "7319f28d7fb996c1"
+        },
+        "220": {
+          "first": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT -2.38% \u00b7 5.5\u00d7\u03c3",
+          "hash": "19a9835b6263306e"
         }
       },
       "note": {
         "hashes": [
-          "9961950b45debd83"
+          "9b5b1b2437f4d2ba"
         ],
         "ids": [
           212
         ]
       },
       "orphans": [],
-      "ran_at": 1796407626,
+      "ran_at": 1796411219,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -581,14 +646,15 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      219
+      219,
+      220
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {
       "212": 1796476013
     },
-    "saved_at": 1796407626
+    "saved_at": 1796411219
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-04",
