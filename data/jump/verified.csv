@@ -289,6 +289,7 @@ sifting:XAG/USD,1795604400,close,real,sifting,"yahoo,sina,marketwatch,wallstreet
 sifting:XAG/USD,1795626000,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo","yahoo,sina,marketwatch,wallstreetcn,tiingo",0.022549,"0.022447,0.023579,0.022969,0.023602,0.022667",1796342777
 sifting:XAG/USD,1795741200,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo","sina,marketwatch,wallstreetcn,tiingo",0.027712,",0.028185,0.022505,0.027601,0.027551",1796342777
 sifting:XAG/USD,1796259600,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo","yahoo,sina,marketwatch,wallstreetcn,tiingo",0.026677,"0.026576,0.025437,0.026576,0.029240,0.026391",1796342777
+sifting:XAG/USD,1796349600,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo","yahoo,sina,marketwatch,wallstreetcn,tiingo",-0.021834,"-0.019388,-0.021922,-0.018721,-0.020355,-0.021868",1796353582
 sifting:XAU/USD,1793768400,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,sina,marketwatch,wallstreetcn,tiingo,twelvedata",0.011567,"0.010508,0.011334,0.011617,0.011479,0.011553,0.011530",1794528375
 sifting:XAU/USD,1794182400,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,sina,marketwatch,wallstreetcn,tiingo,twelvedata",0.012099,"0.012156,0.011963,0.012083,0.011946,0.012082,0.012083",1794873996
 sifting:XAU/USD,1794488400,close,real,sifting,"yahoo,sina,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,sina,marketwatch,wallstreetcn,tiingo,twelvedata",-0.011941,"-0.012046,-0.011786,-0.012046,-0.011959,-0.011928,-0.011655",1795219556
@@ -334,6 +335,7 @@ sina:CAD,1795658400,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.
 sina:CAD,1795741200,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,0.020249,",0.017342",1796324785
 sina:CAD,1795744800,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,0.019701,",0.021778",1796324785
 sina:CAD,1795788000,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,-0.011089,",-0.011504",1796324785
+sina:CAD,1796349600,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",-0.012901,"-0.014720,-0.012618",1796353582
 sina:NID,1789480800,close,real,sina,wallstreetcn,wallstreetcn,-0.013771,-0.014144,1796238387
 sina:NID,1793581200,close,real,sina,wallstreetcn,wallstreetcn,0.012689,0.011025,1796324785
 sina:NID,1794920400,close,real,sina,wallstreetcn,wallstreetcn,0.011730,0.010846,1796324785
@@ -360,6 +362,7 @@ sina:SND,1795611600,close,real,sina,wallstreetcn,wallstreetcn,-0.021883,-0.02188
 sina:SND,1795654800,open,real,sina,wallstreetcn,wallstreetcn,0.024559,0.026253,1796324785
 sina:SND,1795784400,close,real,sina,wallstreetcn,wallstreetcn,0.023306,0.021846,1796324785
 sina:SND,1796090400,close,real,sina,wallstreetcn,wallstreetcn,0.020539,0.019983,1796324785
+sina:SND,1796349600,close,real,sina,wallstreetcn,wallstreetcn,-0.026424,-0.025621,1796353582
 twelvedata:ANGL,1789581600,close,real,sina,yahoo,,-0.003863,-0.004038,1791114096
 twelvedata:ANGL,1790874000,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.003285,"0.003285,0.003285,0.003285",1791587166
 twelvedata:AUD/USD,1357099200,close,not_real,sifting,dukascopy,,0.007104,-0.001270,1791362566
@@ -1089,6 +1092,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796335575
+yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1796353582
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
