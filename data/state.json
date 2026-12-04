@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796360813
+    "last_run_utc": 1796364414
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -36,7 +36,7 @@
                 "gap_kind": null,
                 "held": 3.422751152350342,
                 "hour_utc": 1796274000,
-                "now_utc": 1796360814,
+                "now_utc": 1796364415,
                 "overnight": false,
                 "r": -0.03233265590856611,
                 "reading": "hour",
@@ -128,7 +128,7 @@
             "gap_kind": null,
             "held": 1.1748682832485113,
             "hour_utc": 1796288400,
-            "now_utc": 1796360814,
+            "now_utc": 1796364415,
             "overnight": false,
             "r": -0.052574604932220166,
             "reading": "hour",
@@ -146,7 +146,7 @@
             "young": false,
             "z": -12.541840661411667
           },
-          "seen": 1796360814,
+          "seen": 1796364415,
           "shown": [
             "major",
             12.5,
@@ -201,7 +201,7 @@
             "gap_kind": null,
             "held": 0.5003056220234637,
             "hour_utc": 1796274000,
-            "now_utc": 1796360814,
+            "now_utc": 1796364415,
             "overnight": false,
             "r": -0.039529859679417446,
             "reading": "hour",
@@ -219,7 +219,7 @@
             "young": false,
             "z": -7.510473446351606
           },
-          "seen": 1796360814,
+          "seen": 1796364415,
           "shown": [
             "high",
             7.5,
@@ -263,7 +263,7 @@
             "gap_kind": null,
             "held": 2.4623058407958753,
             "hour_utc": 1796302800,
-            "now_utc": 1796360814,
+            "now_utc": 1796364415,
             "overnight": false,
             "r": 0.03029828587684911,
             "reading": "hour",
@@ -281,7 +281,7 @@
             "young": false,
             "z": 4.92090038605623
           },
-          "seen": 1796360814,
+          "seen": 1796364415,
           "shown": [
             "noticeable",
             4.9,
@@ -325,7 +325,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796349600,
-            "now_utc": 1796360814,
+            "now_utc": 1796364415,
             "overnight": false,
             "r": -0.012900542269148385,
             "reading": "hour",
@@ -343,7 +343,7 @@
             "young": false,
             "z": -4.619490835470597
           },
-          "seen": 1796360814,
+          "seen": 1796364415,
           "shown": [
             "noticeable",
             4.6,
@@ -387,7 +387,7 @@
             "gap_kind": "night",
             "held": 1.3910902805684373,
             "hour_utc": 1796133600,
-            "now_utc": 1796360814,
+            "now_utc": 1796364415,
             "overnight": true,
             "r": -0.009175902924841092,
             "reading": "night",
@@ -405,7 +405,7 @@
             "young": false,
             "z": -5.8725266941754155
           },
-          "seen": 1796360814,
+          "seen": 1796364415,
           "shown": [
             "noticeable",
             5.9,
@@ -430,7 +430,7 @@
           "members": {
             "jump:yahoo:CT=F:hour:1796133600": [
               0.015420928624846262,
-              0.0033563961739067455
+              0.0033563604654557144
             ]
           },
           "message": null,
@@ -443,21 +443,21 @@
             "block": "agriculture",
             "channel": "digest",
             "check_utc": 1796158800,
-            "day_r": 0.040712944314685015,
+            "day_r": 0.04036393868427006,
             "event_start": 1796137200,
             "found_utc": 1796137200,
             "gap_kind": null,
             "held": 1.20548979747892,
             "hour_utc": 1796133600,
-            "now_utc": 1796360814,
+            "now_utc": 1796364415,
             "overnight": false,
             "r": 0.015420928624846262,
             "reading": "hour",
             "reading_id": "jump:yahoo:CT=F:hour:1796133600",
             "record_start": 1514858400,
-            "sigma": 0.0033563961739067455,
+            "sigma": 0.0033563604654557144,
             "sigma_day": 0.012716384635804651,
-            "sigma_lt": 0.0033563961739067455,
+            "sigma_lt": 0.0033563604654557144,
             "since_utc": 1787832000,
             "since_z": 5.0468541574670125,
             "template": "ice_cotton",
@@ -465,16 +465,16 @@
             "tier": "noticeable",
             "word": "noticeable",
             "young": false,
-            "z": 4.594489990404428
+            "z": 4.594538871364183
           },
-          "seen": 1796360814,
+          "seen": 1796364415,
           "shown": [
             "noticeable",
             4.6,
             1796133600,
             1.54
           ],
-          "size": 4.594489990404428,
+          "size": 4.594538871364183,
           "start": 1796137200,
           "tier": "noticeable",
           "was": null
@@ -500,14 +500,14 @@
       },
       "note": {
         "hashes": [
-          "23ebb95481173b93"
+          "9970801039398c6f"
         ],
         "ids": [
           212
         ]
       },
       "orphans": [],
-      "ran_at": 1796360814,
+      "ran_at": 1796364415,
       "since": 1795802700,
       "slot": 1795802700
     }
@@ -520,7 +520,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796360814
+    "saved_at": 1796364415
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-04",
