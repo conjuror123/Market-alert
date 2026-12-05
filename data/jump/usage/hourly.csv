@@ -1248,7 +1248,7 @@ day,provider,purpose,calls,reported,left,left_at
 2026-12-04,yahoo,fetch,458,,,
 2026-12-04,yahoo,votes,29,,,
 2026-12-05,alpaca,votes,25,,199,14:05
-2026-12-05,binance,fetch,60,,,
+2026-12-05,binance,fetch,64,,,
 2026-12-05,bitfinex,votes,13,,,
 2026-12-05,bitstamp,votes,13,,,
 2026-12-05,cboe,fetch,10,,,
@@ -1260,5 +1260,5 @@ day,provider,purpose,calls,reported,left,left_at
 2026-12-05,tiingo,votes,5,,,
 2026-12-05,twelvedata,votes,4,,4,00:06
 2026-12-05,wallstreetcn,votes,5,,,
-2026-12-05,yahoo,fetch,30,,,
+2026-12-05,yahoo,fetch,32,,,
 2026-12-05,yahoo,votes,18,,,
