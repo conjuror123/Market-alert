@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796562377
+    "last_run_utc": 1796565981
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "binance:BTC/USDT|1796425200": {
           "asset": "binance:BTC/USDT",
-          "body": "\ud83d\udfe7 <b>Bitcoin</b> \u00b7 BTC/USDT -5.05% \u00b7 11.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 days (then 12.5\u00d7\u03c3)\n\ud83d\udd50 <b>05.12.2026 12:00 UTC</b> \u00b7 next close in 32h",
+          "body": "\ud83d\udfe7 <b>Bitcoin</b> \u00b7 BTC/USDT -5.05% \u00b7 11.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 days (then 12.5\u00d7\u03c3)\n\ud83d\udd50 <b>05.12.2026 12:00 UTC</b> \u00b7 next close in 31h",
           "context": "",
           "ever": [
             "jump:binance:BTC/USDT:hour:1796421600",
@@ -55,7 +55,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796472000,
-            "now_utc": 1796562378,
+            "now_utc": 1796565982,
             "overnight": false,
             "r": -0.050524236266310835,
             "reading": "hour",
@@ -73,7 +73,7 @@
             "young": false,
             "z": -11.655198060134424
           },
-          "seen": 1796562378,
+          "seen": 1796565982,
           "shown": [
             "major",
             11.7,
@@ -88,13 +88,14 @@
         },
         "binance:BTC/USDT|1796562000": {
           "asset": "binance:BTC/USDT",
-          "body": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT +3.30% \u00b7 7.3\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 2 days (then 8.2\u00d7\u03c3)\n\ud83d\udd50 <b>06.12.2026 12:00 UTC</b> \u00b7 next close in 32h",
+          "body": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT +3.30% \u00b7 7.3\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 2 days (then 8.2\u00d7\u03c3)\n\ud83d\udd50 <b>06.12.2026 12:00 UTC</b> \u00b7 next close in 31h",
           "context": "",
           "ever": [
             "jump:binance:BTC/USDT:hour:1796558400"
           ],
           "form": "push",
           "hour": 1796558400,
+          "kept": false,
           "members": {
             "jump:binance:BTC/USDT:hour:1796558400": [
               0.033030339488132034,
@@ -111,20 +112,20 @@
             "block": "crypto",
             "channel": "push",
             "check_utc": 1796677200,
-            "day_r": 0.07630296768334126,
+            "day_r": 0.07630296768334127,
             "event_start": 1796562000,
             "found_utc": 1796562000,
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796558400,
-            "now_utc": 1796562378,
+            "now_utc": 1796565982,
             "overnight": false,
             "r": 0.033030339488132034,
             "reading": "hour",
             "reading_id": "jump:binance:BTC/USDT:hour:1796558400",
             "record_start": 1359680400,
             "sigma": 0.004510699022941654,
-            "sigma_day": 0.02383973236219622,
+            "sigma_day": 0.02388207566015072,
             "sigma_lt": 0.004510699022941654,
             "since_utc": 1796310000,
             "since_z": 8.247401184683596,
@@ -135,7 +136,7 @@
             "young": false,
             "z": 7.3226653607651455
           },
-          "seen": 1796562378,
+          "seen": 1796565982,
           "shown": [
             "high",
             7.3,
@@ -149,11 +150,11 @@
         },
         "binance:ETH/USDT|1796425200": {
           "asset": "binance:ETH/USDT",
-          "body": "\ud83d\udfe5 <b>Ethereum</b> \u00b7 ETH/USDT -7.30% \u00b7 13.8\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 22 months (then 18.0\u00d7\u03c3)\n\ud83d\udd50 <b>05.12.2026 12:00 UTC</b> \u00b7 next close in 32h",
+          "body": "\ud83d\udfe5 <b>Ethereum</b> \u00b7 ETH/USDT -7.30% \u00b7 13.8\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 22 months (then 18.0\u00d7\u03c3)\n\ud83d\udd50 <b>05.12.2026 12:00 UTC</b> \u00b7 next close in 31h",
           "context": "",
           "earlier": [
             {
-              "body": "\ud83d\udfe7 <b>Ethereum</b> \u00b7 ETH/USDT -6.57% \u00b7 12.5\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 22 months (then 18.0\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 22:00 UTC</b> \u00b7 next close in 32h",
+              "body": "\ud83d\udfe7 <b>Ethereum</b> \u00b7 ETH/USDT -6.57% \u00b7 12.5\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 22 months (then 18.0\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 22:00 UTC</b> \u00b7 next close in 31h",
               "context": "",
               "form": "push",
               "hour": 1796421600,
@@ -175,7 +176,7 @@
                 "gap_kind": null,
                 "held": null,
                 "hour_utc": 1796421600,
-                "now_utc": 1796562378,
+                "now_utc": 1796565982,
                 "overnight": false,
                 "r": -0.06570100756933737,
                 "reading": "hour",
@@ -242,7 +243,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796472000,
-            "now_utc": 1796562378,
+            "now_utc": 1796565982,
             "overnight": false,
             "r": -0.07302568445677496,
             "reading": "hour",
@@ -260,7 +261,7 @@
             "young": false,
             "z": -13.798119828409806
           },
-          "seen": 1796562378,
+          "seen": 1796565982,
           "shown": [
             "extreme",
             13.8,
@@ -275,7 +276,7 @@
         },
         "binance:SOL/USDT|1796425200": {
           "asset": "binance:SOL/USDT",
-          "body": "\ud83d\udfe7 <b>Solana</b> \u00b7 SOL/USDT -7.07% \u00b7 11.5\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 3 years (then 12.2\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 22:00 UTC</b> \u00b7 next close in 32h",
+          "body": "\ud83d\udfe7 <b>Solana</b> \u00b7 SOL/USDT -7.07% \u00b7 11.5\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 3 years (then 12.2\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 22:00 UTC</b> \u00b7 next close in 31h",
           "context": "",
           "ever": [
             "jump:binance:SOL/USDT:hour:1796421600",
@@ -310,7 +311,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796421600,
-            "now_utc": 1796562378,
+            "now_utc": 1796565982,
             "overnight": false,
             "r": -0.07066580221488723,
             "reading": "hour",
@@ -328,7 +329,7 @@
             "young": false,
             "z": -11.495044216915803
           },
-          "seen": 1796562378,
+          "seen": 1796565982,
           "shown": [
             "major",
             11.5,
@@ -342,7 +343,7 @@
         },
         "binance:XRP/USDT|1796425200": {
           "asset": "binance:XRP/USDT",
-          "body": "\ud83d\udfe8 <b>XRP</b> \u00b7 XRP/USDT -5.74% \u00b7 8.9\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 10.1\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 22:00 UTC</b> \u00b7 next close in 32h",
+          "body": "\ud83d\udfe8 <b>XRP</b> \u00b7 XRP/USDT -5.74% \u00b7 8.9\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 10.1\u00d7\u03c3)\n\ud83d\udd50 <b>04.12.2026 22:00 UTC</b> \u00b7 next close in 31h",
           "context": "",
           "ever": [
             "jump:binance:XRP/USDT:hour:1796421600"
@@ -372,7 +373,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796421600,
-            "now_utc": 1796562378,
+            "now_utc": 1796565982,
             "overnight": false,
             "r": -0.05741798554808996,
             "reading": "hour",
@@ -390,7 +391,7 @@
             "young": false,
             "z": -8.910482008994812
           },
-          "seen": 1796562378,
+          "seen": 1796565982,
           "shown": [
             "high",
             8.9,
@@ -411,6 +412,7 @@
           ],
           "form": "row",
           "hour": 1796558400,
+          "kept": false,
           "members": {
             "jump:binance:XRP/USDT:hour:1796558400": [
               0.03820114035861072,
@@ -433,14 +435,14 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796558400,
-            "now_utc": 1796562378,
+            "now_utc": 1796565982,
             "overnight": false,
             "r": 0.03820114035861072,
             "reading": "hour",
             "reading_id": "jump:binance:XRP/USDT:hour:1796558400",
             "record_start": 1488326400,
             "sigma": 0.00649544026986842,
-            "sigma_day": 0.032438493082515014,
+            "sigma_day": 0.032494079945407504,
             "sigma_lt": 0.00649544026986842,
             "since_utc": 1795438800,
             "since_z": 7.738924743462273,
@@ -451,7 +453,7 @@
             "young": false,
             "z": 5.881224177492832
           },
-          "seen": 1796562378,
+          "seen": 1796565982,
           "shown": [
             "noticeable",
             5.9,
@@ -467,15 +469,15 @@
       "messages": {
         "223": {
           "first": "\ud83d\udfe7 <b>Ethereum</b> \u00b7 ETH/USDT -6.57% \u00b7 12.5\u00d7\u03c3",
-          "hash": "af8709cfa66e6217"
+          "hash": "06cca5fe7d95b5de"
         },
         "224": {
           "first": "\ud83d\udfe5 <b>Ethereum</b> \u00b7 ETH/USDT -7.30% \u00b7 13.8\u00d7\u03c3",
-          "hash": "e42105aa93a77c15"
+          "hash": "d131b8a264d63ed0"
         },
         "225": {
           "first": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT +3.30% \u00b7 7.3\u00d7\u03c3",
-          "hash": "f55d238c393e2b97"
+          "hash": "1ee2256d049414fd"
         },
         "226": {
           "first": "\u2b1c <b>XRP</b> \u00b7 XRP/USDT +3.82% \u00b7 5.9\u00d7\u03c3",
@@ -484,14 +486,14 @@
       },
       "note": {
         "hashes": [
-          "145350bee55f1240"
+          "65e1ce5085905004"
         ],
         "ids": [
           222
         ]
       },
       "orphans": [],
-      "ran_at": 1796562378,
+      "ran_at": 1796565982,
       "since": 1796418300,
       "slot": 1796418300
     }
@@ -499,16 +501,12 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      224,
-      225,
       226
     ],
     "pending": [],
     "read_ok": true,
-    "recheck": {
-      "223": 1796562380
-    },
-    "saved_at": 1796562378
+    "recheck": {},
+    "saved_at": 1796565982
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-06",
