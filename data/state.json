@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796818015
+    "last_run_utc": 1796821623
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -55,7 +55,7 @@
             "gap_kind": null,
             "held": -1.8264257739745562,
             "hour_utc": 1796472000,
-            "now_utc": 1796818016,
+            "now_utc": 1796821624,
             "overnight": false,
             "r": -0.050524236266310835,
             "reading": "hour",
@@ -73,7 +73,7 @@
             "young": false,
             "z": -11.655198060134424
           },
-          "seen": 1796818016,
+          "seen": 1796821624,
           "shown": [
             "major",
             11.7,
@@ -118,7 +118,7 @@
             "gap_kind": null,
             "held": 1.757304548827763,
             "hour_utc": 1796558400,
-            "now_utc": 1796818016,
+            "now_utc": 1796821624,
             "overnight": false,
             "r": 0.033030339488132034,
             "reading": "hour",
@@ -136,7 +136,7 @@
             "young": false,
             "z": 7.3226653607651455
           },
-          "seen": 1796818016,
+          "seen": 1796821624,
           "shown": [
             "high",
             7.3,
@@ -146,6 +146,67 @@
           "size": 7.3226653607651455,
           "start": 1796562000,
           "tier": "high",
+          "was": null
+        },
+        "binance:BTC/USDT|1796821200": {
+          "asset": "binance:BTC/USDT",
+          "body": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT +2.11% \u00b7 4.6\u00d7\u03c3",
+          "context": "",
+          "ever": [
+            "jump:binance:BTC/USDT:hour:1796817600"
+          ],
+          "form": "row",
+          "hour": 1796817600,
+          "members": {
+            "jump:binance:BTC/USDT:hour:1796817600": [
+              0.021125526083821556,
+              0.004576742636123774
+            ]
+          },
+          "message": 227,
+          "peak": "jump:binance:BTC/USDT:hour:1796817600",
+          "ping_at": 1796821624,
+          "placed_at": 1796821624,
+          "row": {
+            "asset_id": "binance:BTC/USDT",
+            "basis": "jump",
+            "block": "crypto",
+            "channel": "digest",
+            "check_utc": 1796850000,
+            "day_r": 0.04728657382928137,
+            "event_start": 1796821200,
+            "found_utc": 1796821200,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1796817600,
+            "now_utc": 1796821624,
+            "overnight": false,
+            "r": 0.021125526083821556,
+            "reading": "hour",
+            "reading_id": "jump:binance:BTC/USDT:hour:1796817600",
+            "record_start": 1359680400,
+            "sigma": 0.004576742636123774,
+            "sigma_day": 0.024782924695917648,
+            "sigma_lt": 0.004576742636123774,
+            "since_utc": 1796655600,
+            "since_z": 5.067503657800639,
+            "template": "crypto_24_7",
+            "ticker": "BTC/USDT",
+            "tier": "noticeable",
+            "word": "noticeable",
+            "young": false,
+            "z": 4.615843136356386
+          },
+          "seen": 1796821624,
+          "shown": [
+            "noticeable",
+            4.6,
+            1796817600,
+            2.11
+          ],
+          "size": 4.615843136356386,
+          "start": 1796821200,
+          "tier": "noticeable",
           "was": null
         },
         "binance:ETH/USDT|1796425200": {
@@ -176,7 +237,7 @@
                 "gap_kind": null,
                 "held": 0.47736573058247883,
                 "hour_utc": 1796421600,
-                "now_utc": 1796818016,
+                "now_utc": 1796821624,
                 "overnight": false,
                 "r": -0.06570100756933737,
                 "reading": "hour",
@@ -243,7 +304,7 @@
             "gap_kind": null,
             "held": -0.7551451571503931,
             "hour_utc": 1796472000,
-            "now_utc": 1796818016,
+            "now_utc": 1796821624,
             "overnight": false,
             "r": -0.07302568445677496,
             "reading": "hour",
@@ -261,7 +322,7 @@
             "young": false,
             "z": -13.798119828409806
           },
-          "seen": 1796818016,
+          "seen": 1796821624,
           "shown": [
             "extreme",
             13.8,
@@ -311,7 +372,7 @@
             "gap_kind": null,
             "held": 0.2660106881948606,
             "hour_utc": 1796421600,
-            "now_utc": 1796818016,
+            "now_utc": 1796821624,
             "overnight": false,
             "r": -0.07066580221488723,
             "reading": "hour",
@@ -329,7 +390,7 @@
             "young": false,
             "z": -11.495044216915803
           },
-          "seen": 1796818016,
+          "seen": 1796821624,
           "shown": [
             "major",
             11.5,
@@ -373,7 +434,7 @@
             "gap_kind": null,
             "held": -0.5100162866194319,
             "hour_utc": 1796421600,
-            "now_utc": 1796818016,
+            "now_utc": 1796821624,
             "overnight": false,
             "r": -0.05741798554808996,
             "reading": "hour",
@@ -391,7 +452,7 @@
             "young": false,
             "z": -8.910482008994812
           },
-          "seen": 1796818016,
+          "seen": 1796821624,
           "shown": [
             "high",
             8.9,
@@ -435,7 +496,7 @@
             "gap_kind": null,
             "held": 1.570288961719377,
             "hour_utc": 1796558400,
-            "now_utc": 1796818016,
+            "now_utc": 1796821624,
             "overnight": false,
             "r": 0.03820114035861072,
             "reading": "hour",
@@ -453,7 +514,7 @@
             "young": false,
             "z": 5.881224177492832
           },
-          "seen": 1796818016,
+          "seen": 1796821624,
           "shown": [
             "noticeable",
             5.9,
@@ -478,18 +539,22 @@
         "225": {
           "first": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT +3.30% \u00b7 7.3\u00d7\u03c3",
           "hash": "dd1804be8e227023"
+        },
+        "227": {
+          "first": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT +2.11% \u00b7 4.6\u00d7\u03c3",
+          "hash": "8f352728f8c07a29"
         }
       },
       "note": {
         "hashes": [
-          "ebcfafae1c54631b"
+          "d0fe218efb8e1325"
         ],
         "ids": [
           222
         ]
       },
       "orphans": [],
-      "ran_at": 1796818016,
+      "ran_at": 1796821624,
       "since": 1796418300,
       "slot": 1796418300
     }
@@ -497,12 +562,13 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      226
+      226,
+      227
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796818016
+    "saved_at": 1796821624
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-09",

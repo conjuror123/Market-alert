@@ -48,7 +48,6 @@ binance:AVAX/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:AVAX/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031127,"0.030278,0.031660",1791857220
 binance:BCH/USDT,1605495600,close,not_real,binance,coinbase,,0.056243,0.003959,1791349334
 binance:BCH/USDT,1610233200,close,not_real,binance,coinbase,,0.058877,-0.000709,1791349334
-binance:BCH/USDT,1789045200,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.043746,"-0.043729,-0.044562",1791504414
 binance:BCH/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.028340,"0.030520,0.027818",1791590777
 binance:BCH/USDT,1789480800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.028451,"-0.028960,-0.027582",1791850009
 binance:BCH/USDT,1789653600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029439,"0.030117,0.029348",1791850009
@@ -109,6 +108,7 @@ binance:BTC/USDT,1796493600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1796558400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.033030,"0.032858,0.032948,0.032781,0.032912,0.032673,0.033008",1796774791
 binance:BTC/USDT,1796655600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.023071,"0.023121,0.023486,0.023206,0.023152,0.023536,0.023164",1796774791
 binance:BTC/USDT,1796738400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.019904,"-0.020408,-0.020192,-0.019952,-0.020462,-0.019943,-0.020289",1796774791
+binance:BTC/USDT,1796817600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.021126,"0.021451,0.021132,0.021363,0.021355,0.021565,0.021147",1796821592
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
 binance:DOGE/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.026189,"0.026084,0.025929",1791590777
 binance:DOGE/USDT,1790002800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024652,"0.024441,0.024260",1791850009
@@ -417,7 +417,6 @@ twelvedata:CORN,1790784000,close,real,twelvedata,"yahoo,sina,marketwatch,alpaca_
 twelvedata:CORN,1791561600,close,real,twelvedata,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.050097,"-0.050097,-0.050097,-0.050097,-0.050097",1791835641
 twelvedata:DBA,1534424400,close,overnight,twelvedata,alpaca,,0.012489,0.012227,1791362492
 twelvedata:DBA,1791561600,close,real,twelvedata,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.010780,"-0.010780,-0.010780,-0.010780,-0.010780",1791835641
-twelvedata:DBB,1789045200,close,real,yahoo,sina,,-0.008948,-0.008948,1791114096
 twelvedata:DBE,1790265600,close,real,sina,yahoo,,-0.028433,-0.028433,1791114096
 twelvedata:DIA,1789581600,close,real,alpaca,yahoo,,-0.011477,-0.011477,1791114096
 twelvedata:EBND,1789581600,close,real,yahoo,sina,,-0.005769,-0.005769,1791114096
@@ -579,7 +578,6 @@ twelvedata:QLTA,1790168400,close,real,sina,yahoo,,-0.003272,-0.003272,1791114096
 twelvedata:QLTA,1790604000,close,real,sina,yahoo,,-0.003441,-0.003441,1791114096
 twelvedata:QLTA,1790859600,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,alpaca_sip",0.005835,"0.005835,0.000000,0.005835",1791587166
 twelvedata:QLTA,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.003148,"0.003148,0.003148,0.003148",1791587166
-twelvedata:REM,1789045200,close,real,yahoo,sina,,-0.015751,-0.015751,1791114096
 twelvedata:REM,1790254800,close,real,yahoo,sina,,-0.013479,-0.013479,1791114096
 twelvedata:REM,1790859600,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.021930,"-0.021930,-0.024124,-0.021930",1791580037
 twelvedata:REM,1790953200,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.018968,"-0.018968,-0.018968,-0.018968",1791580037
@@ -1033,7 +1031,6 @@ twelvedata:XLB,1643032800,close,overnight,tiingo,alpaca,,-0.024330,-0.016565,179
 twelvedata:XLB,1789581600,close,real,tiingo,yahoo,,-0.014127,-0.014227,1791114096
 twelvedata:XLC,1789995600,close,real,tiingo,yahoo,,0.013116,0.013968,1791114096
 twelvedata:XLE,1632142800,close,overnight,tiingo,alpaca,,-0.034762,-0.036338,1791362492
-twelvedata:XLE,1789045200,close,real,tiingo,yahoo,,-0.019611,-0.019157,1791114096
 twelvedata:XLE,1792674000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.019100,"-0.019101,-0.019538,-0.020992,-0.019538",1793391373
 twelvedata:XLE,1793800800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.022261,"-0.015634,-0.021729,-0.026881,-0.023095",1794517587
 twelvedata:XLF,1789581600,close,real,tiingo,yahoo,,-0.012534,-0.012712,1791114096
@@ -1112,6 +1109,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796767576
+yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1796821592
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
