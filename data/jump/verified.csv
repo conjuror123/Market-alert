@@ -48,7 +48,6 @@ binance:AVAX/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:AVAX/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031127,"0.030278,0.031660",1791857220
 binance:BCH/USDT,1605495600,close,not_real,binance,coinbase,,0.056243,0.003959,1791349334
 binance:BCH/USDT,1610233200,close,not_real,binance,coinbase,,0.058877,-0.000709,1791349334
-binance:BCH/USDT,1789041600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.028544,"-0.029458,-0.029145",1791504414
 binance:BCH/USDT,1789045200,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.043746,"-0.043729,-0.044562",1791504414
 binance:BCH/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.028340,"0.030520,0.027818",1791590777
 binance:BCH/USDT,1789480800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.028451,"-0.028960,-0.027582",1791850009
@@ -556,7 +555,6 @@ twelvedata:MBB,1791378000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:MDY,1789581600,close,real,yahoo,sina,,-0.012890,-0.012890,1791114096
 twelvedata:NZD/USD,1357099200,close,not_real,sifting,dukascopy,,0.010671,-0.002175,1791362566
 twelvedata:NZD/USD,1557277200,close,not_real,sifting,dukascopy,,-0.008887,0.000167,1791362566
-twelvedata:NZD/USD,1789041600,close,real,sifting,yahoo,,-0.004264,-0.004363,1791114096
 twelvedata:NZD/USD,1789581600,close,real,sifting,yahoo,,-0.008672,-0.008607,1791114096
 twelvedata:NZD/USD,1790042400,close,real,sifting,yahoo,,0.005364,0.004972,1791114096
 twelvedata:PALL,1632142800,close,overnight,sina,alpaca,,-0.037120,-0.032958,1791362492
