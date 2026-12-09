@@ -92876,6 +92876,8 @@
 {"actual": "", "country": "JPY", "date": "2026-12-07T23:50:00+00:00", "forecast": "0.0%", "impact": "Low", "previous": "0.0%", "title": "Final GDP q/q"}
 {"actual": "", "country": "GBP", "date": "2026-12-08T00:01:00+00:00", "forecast": "1.3%", "impact": "Low", "previous": "1.1%", "title": "BRC Retail Sales Monitor y/y"}
 {"actual": "", "country": "AUD", "date": "2026-12-08T00:30:00+00:00", "forecast": "", "impact": "Low", "previous": "-15", "title": "NAB Business Confidence"}
+{"actual": "", "country": "CNY", "date": "2026-12-08T02:30:00+00:00", "forecast": "810B", "impact": "Low", "previous": "713B", "title": "Trade Balance"}
+{"actual": "", "country": "CNY", "date": "2026-12-08T02:30:00+00:00", "forecast": "120.4B", "impact": "Low", "previous": "105.3B", "title": "USD-Denominated Trade Balance"}
 {"actual": "", "country": "CNY", "date": "2026-12-08T03:03:00+00:00", "forecast": "810B", "impact": "Low", "previous": "713B", "title": "Trade Balance"}
 {"actual": "", "country": "CNY", "date": "2026-12-08T03:04:00+00:00", "forecast": "120.4B", "impact": "Low", "previous": "105.3B", "title": "USD-Denominated Trade Balance"}
 {"actual": "", "country": "AUD", "date": "2026-12-08T03:30:00+00:00", "forecast": "4.85%", "impact": "High", "previous": "4.85%", "title": "Cash Rate"}
@@ -92886,14 +92888,17 @@
 {"actual": "", "country": "EUR", "date": "2026-12-08T07:00:00+00:00", "forecast": "-0.1%", "impact": "Low", "previous": "0.7%", "title": "German Industrial Production m/m"}
 {"actual": "", "country": "EUR", "date": "2026-12-08T07:03:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Italian Bank Holiday"}
 {"actual": "", "country": "EUR", "date": "2026-12-08T07:45:00+00:00", "forecast": "-6.4B", "impact": "Low", "previous": "-7.3B", "title": "French Trade Balance"}
+{"actual": "", "country": "GBP", "date": "2026-12-08T10:02:00+00:00", "forecast": "", "impact": "Low", "previous": "5.27|3.4", "title": "10-y Bond Auction"}
 {"actual": "", "country": "GBP", "date": "2026-12-08T10:33:00+00:00", "forecast": "", "impact": "Low", "previous": "5.27|3.4", "title": "10-y Bond Auction"}
 {"actual": "", "country": "USD", "date": "2026-12-08T11:00:00+00:00", "forecast": "98.0", "impact": "Low", "previous": "97.8", "title": "NFIB Small Business Index"}
-{"actual": "", "country": "USD", "date": "2026-12-08T13:15:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "ADP Weekly Employment Change"}
+{"actual": "", "country": "USD", "date": "2026-12-08T13:14:00+00:00", "forecast": "", "impact": "Low", "previous": "21.0K", "title": "ADP Weekly Employment Change"}
+{"actual": "", "country": "USD", "date": "2026-12-08T13:15:00+00:00", "forecast": "", "impact": "Low", "previous": "16.5K", "title": "ADP Weekly Employment Change"}
 {"actual": "", "country": "USD", "date": "2026-12-08T13:16:00+00:00", "forecast": "", "impact": "Low", "previous": "21.0K", "title": "ADP Weekly Employment Change"}
 {"actual": "", "country": "CAD", "date": "2026-12-08T13:30:00+00:00", "forecast": "4.9B", "impact": "Low", "previous": "5.4B", "title": "Trade Balance"}
 {"actual": "", "country": "USD", "date": "2026-12-08T13:30:00+00:00", "forecast": "4.5%", "impact": "Low", "previous": "3.6%", "title": "Revised Nonfarm Productivity q/q"}
 {"actual": "", "country": "USD", "date": "2026-12-08T13:30:00+00:00", "forecast": "-1.4%", "impact": "Low", "previous": "-0.7%", "title": "Revised Unit Labor Costs q/q"}
 {"actual": "", "country": "USD", "date": "2026-12-08T13:30:00+00:00", "forecast": "-119.3B", "impact": "Low", "previous": "-105.0B", "title": "Trade Balance"}
+{"actual": "", "country": "USD", "date": "2026-12-08T14:30:00+00:00", "forecast": "", "impact": "Medium", "previous": "", "title": "Treasury Sec Bessent Speaks"}
 {"actual": "", "country": "USD", "date": "2026-12-08T18:01:00+00:00", "forecast": "", "impact": "Low", "previous": "5.02|2.5", "title": "10-y Bond Auction"}
 {"actual": "", "country": "USD", "date": "2026-12-08T21:30:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "API Weekly Statistical Bulletin"}
 {"actual": "", "country": "JPY", "date": "2026-12-08T23:50:00+00:00", "forecast": "1.7%", "impact": "Low", "previous": "1.7%", "title": "M2 Money Stock y/y"}
@@ -92917,7 +92922,7 @@
 {"actual": "", "country": "USD", "date": "2026-12-09T15:00:00+00:00", "forecast": "3.65B", "impact": "Low", "previous": "3.75M", "title": "Existing Home Sales"}
 {"actual": "", "country": "USD", "date": "2026-12-09T15:00:00+00:00", "forecast": "0.8%", "impact": "Low", "previous": "0.9%", "title": "Final Wholesale Inventories m/m"}
 {"actual": "", "country": "CAD", "date": "2026-12-09T15:30:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "BOC Press Conference"}
-{"actual": "", "country": "USD", "date": "2026-12-09T15:30:00+00:00", "forecast": "", "impact": "Low", "previous": "3.3M", "title": "Crude Oil Inventories"}
+{"actual": "", "country": "USD", "date": "2026-12-09T15:30:00+00:00", "forecast": "1.5M", "impact": "Low", "previous": "3.3M", "title": "Crude Oil Inventories"}
 {"actual": "", "country": "EUR", "date": "2026-12-09T18:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "German Buba President Nagel Speaks"}
 {"actual": "", "country": "USD", "date": "2026-12-09T19:00:00+00:00", "forecast": "4.25%", "impact": "High", "previous": "4.00%", "title": "Federal Funds Rate"}
 {"actual": "", "country": "USD", "date": "2026-12-09T19:00:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "FOMC Economic Projections"}
@@ -92941,7 +92946,7 @@
 {"actual": "", "country": "USD", "date": "2026-12-10T13:30:00+00:00", "forecast": "-0.1%", "impact": "High", "previous": "0.4%", "title": "CPI m/m"}
 {"actual": "", "country": "USD", "date": "2026-12-10T13:30:00+00:00", "forecast": "3.7%", "impact": "High", "previous": "3.7%", "title": "CPI y/y"}
 {"actual": "", "country": "USD", "date": "2026-12-10T13:30:00+00:00", "forecast": "192K", "impact": "Low", "previous": "181K", "title": "Unemployment Claims"}
-{"actual": "", "country": "USD", "date": "2026-12-10T15:30:00+00:00", "forecast": "", "impact": "Low", "previous": "-24B", "title": "Natural Gas Storage"}
+{"actual": "", "country": "USD", "date": "2026-12-10T15:30:00+00:00", "forecast": "-27B", "impact": "Low", "previous": "-24B", "title": "Natural Gas Storage"}
 {"actual": "", "country": "USD", "date": "2026-12-10T18:01:00+00:00", "forecast": "", "impact": "Low", "previous": "5.44|2.4", "title": "30-y Bond Auction"}
 {"actual": "", "country": "USD", "date": "2026-12-10T19:00:00+00:00", "forecast": "-264.7B", "impact": "Low", "previous": "-404.1B", "title": "Federal Budget Balance"}
 {"actual": "", "country": "NZD", "date": "2026-12-10T21:30:00+00:00", "forecast": "", "impact": "Low", "previous": "54.9", "title": "BusinessNZ Manufacturing Index"}
