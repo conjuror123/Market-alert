@@ -399,6 +399,7 @@ sina:SND,1795784400,close,real,sina,wallstreetcn,wallstreetcn,0.023306,0.021846,
 sina:SND,1796090400,close,real,sina,wallstreetcn,wallstreetcn,0.020539,0.019983,1796843195
 sina:SND,1796349600,close,real,sina,wallstreetcn,wallstreetcn,-0.026424,-0.025621,1796843195
 sina:SND,1796864400,close,real,sina,wallstreetcn,wallstreetcn,-0.025836,-0.025318,1796868421
+sina:SND,1796868000,close,real,sina,wallstreetcn,wallstreetcn,0.019998,0.018149,1796871982
 twelvedata:ANGL,1789581600,close,real,sina,yahoo,,-0.003863,-0.004038,1791114096
 twelvedata:ANGL,1790874000,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.003285,"0.003285,0.003285,0.003285",1791587166
 twelvedata:AUD/USD,1357099200,close,not_real,sifting,dukascopy,,0.007104,-0.001270,1791362566

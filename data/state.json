@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1796868454
+    "last_run_utc": 1796872005
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -55,7 +55,7 @@
             "gap_kind": null,
             "held": -1.8264257739745562,
             "hour_utc": 1796472000,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": -0.050524236266310835,
             "reading": "hour",
@@ -73,7 +73,7 @@
             "young": false,
             "z": -11.655198060134424
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "major",
             11.7,
@@ -118,7 +118,7 @@
             "gap_kind": null,
             "held": 1.757304548827763,
             "hour_utc": 1796558400,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": 0.033030339488132034,
             "reading": "hour",
@@ -136,7 +136,7 @@
             "young": false,
             "z": 7.3226653607651455
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "high",
             7.3,
@@ -180,7 +180,7 @@
             "gap_kind": null,
             "held": 1.5066635839421367,
             "hour_utc": 1796817600,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": 0.021125526083821556,
             "reading": "hour",
@@ -198,7 +198,7 @@
             "young": false,
             "z": 4.615843136356386
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "noticeable",
             4.6,
@@ -238,7 +238,7 @@
                 "gap_kind": null,
                 "held": 0.47736573058247883,
                 "hour_utc": 1796421600,
-                "now_utc": 1796868455,
+                "now_utc": 1796872006,
                 "overnight": false,
                 "r": -0.06570100756933737,
                 "reading": "hour",
@@ -305,7 +305,7 @@
             "gap_kind": null,
             "held": -0.7551451571503931,
             "hour_utc": 1796472000,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": -0.07302568445677496,
             "reading": "hour",
@@ -323,7 +323,7 @@
             "young": false,
             "z": -13.798119828409806
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "extreme",
             13.8,
@@ -368,7 +368,7 @@
             "gap_kind": null,
             "held": 0.6054036115596068,
             "hour_utc": 1796824800,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": 0.031890231954693045,
             "reading": "hour",
@@ -386,7 +386,7 @@
             "young": false,
             "z": 5.877317855270359
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "noticeable",
             5.9,
@@ -435,7 +435,7 @@
             "gap_kind": null,
             "held": 0.2660106881948606,
             "hour_utc": 1796421600,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": -0.07066580221488723,
             "reading": "hour",
@@ -453,7 +453,7 @@
             "young": false,
             "z": -11.495044216915803
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "major",
             11.5,
@@ -497,7 +497,7 @@
             "gap_kind": null,
             "held": -0.5100162866194319,
             "hour_utc": 1796421600,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": -0.05741798554808996,
             "reading": "hour",
@@ -515,7 +515,7 @@
             "young": false,
             "z": -8.910482008994812
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "high",
             8.9,
@@ -559,7 +559,7 @@
             "gap_kind": null,
             "held": 1.570288961719377,
             "hour_utc": 1796558400,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": 0.03820114035861072,
             "reading": "hour",
@@ -577,7 +577,7 @@
             "young": false,
             "z": 5.881224177492832
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "noticeable",
             5.9,
@@ -591,13 +591,14 @@
         },
         "sifting:XAG/USD|1796868000": {
           "asset": "sifting:XAG/USD",
-          "body": "\ud83d\udfe8 <b>Silver</b> \u00b7 XAG/USD -3.52% \u00b7 6.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 9 months (then 9.3\u00d7\u03c3)\n\ud83d\udd50 <b>10.12.2026 01:00 UTC</b> \u00b7 next close in 19h",
+          "body": "\ud83d\udfe8 <b>Silver</b> \u00b7 XAG/USD -3.52% \u00b7 6.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 9 months (then 9.3\u00d7\u03c3)\n\ud83d\udd50 <b>10.12.2026 01:00 UTC</b> \u00b7 next close in 18h",
           "context": "",
           "ever": [
             "jump:sifting:XAG/USD:hour:1796864400"
           ],
           "form": "push",
           "hour": 1796864400,
+          "kept": false,
           "members": {
             "jump:sifting:XAG/USD:hour:1796864400": [
               -0.03519198326773777,
@@ -620,7 +621,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796864400,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": -0.03519198326773777,
             "reading": "hour",
@@ -638,7 +639,7 @@
             "young": false,
             "z": -6.603390829302689
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "high",
             6.6,
@@ -682,7 +683,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796846400,
-            "now_utc": 1796868455,
+            "now_utc": 1796872006,
             "overnight": false,
             "r": 0.01527489287925621,
             "reading": "hour",
@@ -700,7 +701,7 @@
             "young": false,
             "z": 5.320329099420808
           },
-          "seen": 1796868455,
+          "seen": 1796872006,
           "shown": [
             "noticeable",
             5.3,
@@ -740,19 +741,19 @@
         },
         "230": {
           "first": "\ud83d\udfe8 <b>Silver</b> \u00b7 XAG/USD -3.52% \u00b7 6.6\u00d7\u03c3",
-          "hash": "a7f6e32a109b1ec4"
+          "hash": "f8c36b881a42e602"
         }
       },
       "note": {
         "hashes": [
-          "ea69860a421dd619"
+          "336466ca97190ba6"
         ],
         "ids": [
           222
         ]
       },
       "orphans": [],
-      "ran_at": 1796868455,
+      "ran_at": 1796872006,
       "since": 1796418300,
       "slot": 1796418300
     }
@@ -760,13 +761,12 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      229,
       230
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1796868455
+    "saved_at": 1796872006
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-10",
