@@ -46,7 +46,6 @@ binance:AVAX/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:AVAX/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031127,"0.030278,0.031660",1791857220
 binance:BCH/USDT,1605495600,close,not_real,binance,coinbase,,0.056243,0.003959,1791349334
 binance:BCH/USDT,1610233200,close,not_real,binance,coinbase,,0.058877,-0.000709,1791349334
-binance:BCH/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.028340,"0.030520,0.027818",1791590777
 binance:BCH/USDT,1789480800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.028451,"-0.028960,-0.027582",1791850009
 binance:BCH/USDT,1789653600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029439,"0.030117,0.029348",1791850009
 binance:BCH/USDT,1789700400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.034359,"0.034478,0.034356",1791850009
@@ -110,7 +109,6 @@ binance:BTC/USDT,1796817600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1796824800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.019302,"0.019535,0.019518,0.019782,0.019824,0.019400,0.019526",1796861210
 binance:BTC/USDT,1796842800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.019882,"-0.019489,-0.019757,-0.019501,-0.019838,-0.019342,-0.019697",1796861210
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
-binance:DOGE/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.026189,"0.026084,0.025929",1791590777
 binance:DOGE/USDT,1790002800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024652,"0.024441,0.024260",1791850009
 binance:DOGE/USDT,1790046000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029975,"0.029990,0.029215",1791850009
 binance:DOGE/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046534,"-0.046328,-0.046523",1791850009
@@ -129,7 +127,6 @@ binance:DOT/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:DOT/USDT,1791489600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.036607,"0.036733,0.036248",1791853608
 binance:DOT/USDT,1791594000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.041506,"0.041478,0.040522",1791853608
 binance:DOT/USDT,1791849600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.037477,"-0.038995,-0.038468",1791853608
-binance:ETH/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.046071,"0.046359,0.046518",1791590777
 binance:ETH/USDT,1789736400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.020721,"0.020832,0.020860,0.020861,0.021179,0.020419,0.020902",1792195542
 binance:ETH/USDT,1791471600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.038681,"-0.039336,-0.038867,-0.038629,-0.038861,-0.039181,-0.038603",1793923585
 binance:ETH/USDT,1792072800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.023560,"0.024114,0.023877,0.023861,0.023826,0.023549,0.023918",1794528375
@@ -178,7 +175,6 @@ binance:FIL/USDT,1791223200,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:FIL/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.088199,"-0.087568,-0.089755",1791853608
 binance:FIL/USDT,1791597600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.064641,"0.065260,0.065568",1791853608
 binance:FIL/USDT,1791748800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.048666,"0.050119,0.045835",1791853608
-binance:LINK/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.032000,"0.031586,0.033132",1791590777
 binance:LINK/USDT,1789869600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.027270,"-0.027616,-0.026613",1791850009
 binance:LINK/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.030981,"-0.030993,-0.029939",1791850009
 binance:LINK/USDT,1790272800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.040568,"0.039963,0.041033",1791850009
@@ -221,7 +217,6 @@ binance:POL/USDT,1790679600,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:POL/USDT,1790683200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.038908,"0.039749,0.037210",1791853608
 binance:POL/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.053234,"-0.053568,-0.053234",1791853608
 binance:POL/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.032147,"0.030258,0.030261",1791857220
-binance:SOL/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.030888,"0.031091,0.031195",1791590777
 binance:SOL/USDT,1789736400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.025663,"0.025963,0.025869,0.025871,0.025871,0.025580,0.025371",1792195542
 binance:SOL/USDT,1789869600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.022863,"-0.022964,-0.022964,-0.022683,-0.022427,-0.022964,-0.022897",1792368369
 binance:SOL/USDT,1789977600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028230,"0.028235,0.028230,0.027973,0.028717,0.028322,0.028484",1792454778
@@ -253,7 +248,6 @@ binance:SOL/USDT,1796428800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:SOL/USDT,1796472000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.045491,"-0.045541,-0.045557,-0.045380,-0.045655,-0.043076,-0.045288",1796861210
 binance:SOL/USDT,1796486400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028571,"0.028607,0.028068,0.028797,0.028338,0.031557,0.028716",1796861210
 binance:SOL/USDT,1796518800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.027017,"0.027215,0.027045,0.026875,0.026819,0.027992,0.026793",1796861210
-binance:UNI/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.046858,"0.049577,0.045508",1791594373
 binance:UNI/USDT,1789480800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036852,"-0.037942,-0.037967",1791853608
 binance:UNI/USDT,1789599600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.044946,"0.045021,0.043478",1791853608
 binance:UNI/USDT,1789650000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.046743,"0.046740,0.047366",1791853608
@@ -264,7 +258,6 @@ binance:UNI/USDT,1790082000,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:UNI/USDT,1790114400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.075567,"0.075606,0.077377",1791853608
 binance:UNI/USDT,1790334000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.045944,"0.045843,0.045496",1791853608
 binance:UNI/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.039751,"-0.040178,-0.040821",1791853608
-binance:XRP/USDT,1789131600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.035366,"0.035306,0.035157",1791590777
 binance:XRP/USDT,1789408800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029262,"0.029541,0.029377",1791853608
 binance:XRP/USDT,1789495200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.058616,"-0.058428,-0.058735,-0.059873,-0.059362,-0.058800,-0.059266",1791936383
 binance:XRP/USDT,1789736400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.027634,"0.027734,0.028028,0.027890,0.027608,0.027867,0.027969",1792195542
