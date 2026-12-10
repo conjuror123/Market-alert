@@ -114,7 +114,6 @@ binance:DOGE/USDT,1790046000,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:DOGE/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046534,"-0.046328,-0.046523",1791850009
 binance:DOGE/USDT,1790964000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036858,"-0.036862,-0.036846",1791850009
 binance:DOGE/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.052551,"-0.052454,-0.052461",1791850009
-binance:DOT/USDT,1789135200,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.031281,"-0.032666,-0.033621",1791594373
 binance:DOT/USDT,1789657200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029512,"0.031264,0.031803",1791853608
 binance:DOT/USDT,1789869600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.035604,"-0.036607,-0.036162",1791853608
 binance:DOT/USDT,1789920000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.048319,"0.047645,0.047911",1791853608
@@ -332,6 +331,7 @@ sina:AHD,1795694400,close,real,sina,wallstreetcn,wallstreetcn,0.014273,0.014190,
 sina:AHD,1795741200,close,real,sina,wallstreetcn,wallstreetcn,0.016137,0.016783,1796843195
 sina:AHD,1796605200,close,real,sina,wallstreetcn,wallstreetcn,-0.012595,-0.012324,1796843195
 sina:AHD,1796864400,close,real,sina,wallstreetcn,wallstreetcn,-0.012813,-0.012973,1796868421
+sina:AHD,1796907600,close,real,sina,wallstreetcn,wallstreetcn,-0.013263,-0.013185,1796911587
 sina:CAD,1791421200,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.010761,"0.014238,0.010586",1796843195
 sina:CAD,1791507600,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009480,"0.009393,0.009642",1796843195
 sina:CAD,1793710800,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009686,"0.007702,0.009714",1796843195
