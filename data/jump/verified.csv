@@ -769,6 +769,7 @@ twelvedata:USD/CHF,1791979200,close,real,sifting,"yahoo,marketwatch,wallstreetcn
 twelvedata:USD/CHF,1793606400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003422,"-0.003373,-0.003045,-0.003411,-0.003404,-0.003385",1794355583
 twelvedata:USD/CHF,1793754000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.004444,"-0.004420,-0.004407,-0.004407,-0.004432,-0.004346",1794528375
 twelvedata:USD/CHF,1794232800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.003512,"0.003585,0.003902,0.003537,0.003597,0.003353",1794960405
+twelvedata:USD/CHF,1796889600,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.004877,"0.004819,0.004796,0.004796,0.004830,0.004854",1796893586
 twelvedata:USD/CNH,1703523600,close,not_real,sifting,dukascopy,,-0.004096,-0.000538,1791362566
 twelvedata:USD/CNH,1703527200,close,not_real,sifting,dukascopy,,0.003770,-0.000538,1791362566
 twelvedata:USD/CNH,1781470800,open,not_real,sifting,yahoo,,0.002818,-0.000351,1791114096
