@@ -108,6 +108,7 @@ binance:BTC/USDT,1796738400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1796817600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.021126,"0.021171,0.021132,0.021363,0.021355,0.021565,0.021147",1796947628
 binance:BTC/USDT,1796824800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.019302,"0.019535,0.019518,0.019782,0.019824,0.019400,0.019526",1796947628
 binance:BTC/USDT,1796842800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.019882,"-0.019489,-0.019757,-0.019501,-0.019838,-0.019342,-0.019697",1796947628
+binance:BTC/USDT,1796997600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.018670,"-0.018889,-0.018860,-0.018802,-0.018938,-0.018957,-0.018789",1797001586
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
 binance:DOGE/USDT,1790002800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024652,"0.024441,0.024260",1791850009
 binance:DOGE/USDT,1790046000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029975,"0.029990,0.029215",1791850009
@@ -332,6 +333,7 @@ sina:AHD,1795741200,close,real,sina,wallstreetcn,wallstreetcn,0.016137,0.016783,
 sina:AHD,1796605200,close,real,sina,wallstreetcn,wallstreetcn,-0.012595,-0.012324,1796929582
 sina:AHD,1796864400,close,real,sina,wallstreetcn,wallstreetcn,-0.012813,-0.012973,1796929582
 sina:AHD,1796907600,close,real,sina,wallstreetcn,wallstreetcn,-0.013263,-0.013185,1796929582
+sina:AHD,1796997600,close,real,sina,wallstreetcn,wallstreetcn,-0.014609,-0.014154,1797001586
 sina:CAD,1791421200,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.010761,"0.014238,0.010586",1796929582
 sina:CAD,1791507600,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009480,"0.009393,0.009642",1796929582
 sina:CAD,1793710800,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009686,"0.007702,0.009714",1796929582
@@ -1120,6 +1122,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796853983
+yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1797001586
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
