@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797008824
+    "last_run_utc": 1797012410
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -55,7 +55,7 @@
             "gap_kind": null,
             "held": -1.8264257739745562,
             "hour_utc": 1796472000,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.050524236266310835,
             "reading": "hour",
@@ -73,7 +73,7 @@
             "young": false,
             "z": -11.655198060134424
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "major",
             11.7,
@@ -118,7 +118,7 @@
             "gap_kind": null,
             "held": 1.757304548827763,
             "hour_utc": 1796558400,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": 0.033030339488132034,
             "reading": "hour",
@@ -136,7 +136,7 @@
             "young": false,
             "z": 7.3226653607651455
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "high",
             7.3,
@@ -180,7 +180,7 @@
             "gap_kind": null,
             "held": 1.5066635839421367,
             "hour_utc": 1796817600,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": 0.021125526083821556,
             "reading": "hour",
@@ -198,7 +198,7 @@
             "young": false,
             "z": 4.615843136356386
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             4.6,
@@ -238,7 +238,7 @@
                 "gap_kind": null,
                 "held": 0.47736573058247883,
                 "hour_utc": 1796421600,
-                "now_utc": 1797008826,
+                "now_utc": 1797012411,
                 "overnight": false,
                 "r": -0.06570100756933737,
                 "reading": "hour",
@@ -305,7 +305,7 @@
             "gap_kind": null,
             "held": -0.7551451571503931,
             "hour_utc": 1796472000,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.07302568445677496,
             "reading": "hour",
@@ -323,7 +323,7 @@
             "young": false,
             "z": -13.798119828409806
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "extreme",
             13.8,
@@ -368,7 +368,7 @@
             "gap_kind": null,
             "held": 0.6054036115596068,
             "hour_utc": 1796824800,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": 0.031890231954693045,
             "reading": "hour",
@@ -386,7 +386,7 @@
             "young": false,
             "z": 5.877317855270359
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.9,
@@ -435,7 +435,7 @@
             "gap_kind": null,
             "held": 0.2660106881948606,
             "hour_utc": 1796421600,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.07066580221488723,
             "reading": "hour",
@@ -453,7 +453,7 @@
             "young": false,
             "z": -11.495044216915803
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "major",
             11.5,
@@ -497,7 +497,7 @@
             "gap_kind": null,
             "held": -0.5100162866194319,
             "hour_utc": 1796421600,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.05741798554808996,
             "reading": "hour",
@@ -515,7 +515,7 @@
             "young": false,
             "z": -8.910482008994812
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "high",
             8.9,
@@ -559,7 +559,7 @@
             "gap_kind": null,
             "held": 1.570288961719377,
             "hour_utc": 1796558400,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": 0.03820114035861072,
             "reading": "hour",
@@ -577,7 +577,7 @@
             "young": false,
             "z": 5.881224177492832
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.9,
@@ -621,7 +621,7 @@
             "gap_kind": null,
             "held": 1.9512894365443758,
             "hour_utc": 1796864400,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.03519198326773777,
             "reading": "hour",
@@ -639,7 +639,7 @@
             "young": false,
             "z": -6.603390829302689
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "high",
             6.6,
@@ -683,7 +683,7 @@
             "gap_kind": null,
             "held": -1.729430183222064,
             "hour_utc": 1796846400,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": 0.01527489287925621,
             "reading": "hour",
@@ -701,7 +701,7 @@
             "young": false,
             "z": 5.320329099420808
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.3,
@@ -725,7 +725,7 @@
           "kept": false,
           "members": {
             "jump:sina:AHD:hour:1796997600": [
-              -0.014609209902683266,
+              -0.014609209902683268,
               0.0027673493431318204
             ]
           },
@@ -739,15 +739,15 @@
             "block": "industrial_metals",
             "channel": "digest",
             "check_utc": 1797022800,
-            "day_r": -0.022400444555865165,
+            "day_r": -0.02240044455586517,
             "event_start": 1797001200,
             "found_utc": 1797001200,
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796997600,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
-            "r": -0.014609209902683266,
+            "r": -0.014609209902683268,
             "reading": "hour",
             "reading_id": "jump:sina:AHD:hour:1796997600",
             "record_start": 1776830400,
@@ -761,16 +761,16 @@
             "tier": "noticeable",
             "word": "noticeable",
             "young": false,
-            "z": -5.279134684943667
+            "z": -5.279134684943668
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.3,
             1796997600,
             -1.46
           ],
-          "size": 5.279134684943667,
+          "size": 5.279134684943668,
           "start": 1797001200,
           "tier": "noticeable",
           "was": null
@@ -806,7 +806,7 @@
             "gap_kind": null,
             "held": 2.6310303073636714,
             "hour_utc": 1796911200,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.004117114690288878,
             "reading": "hour",
@@ -824,7 +824,7 @@
             "young": false,
             "z": -4.790831256957224
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             4.8,
@@ -867,7 +867,7 @@
             "gap_kind": null,
             "held": 2.0233150957077437,
             "hour_utc": 1796911200,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.0038177335042762633,
             "reading": "hour",
@@ -885,7 +885,7 @@
             "young": false,
             "z": -6.001807895419225
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             6.0,
@@ -928,7 +928,7 @@
             "gap_kind": null,
             "held": 2.05691261596566,
             "hour_utc": 1796911200,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.0036375446635119294,
             "reading": "hour",
@@ -946,7 +946,7 @@
             "young": false,
             "z": -5.51780277036302
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.5,
@@ -990,7 +990,7 @@
             "gap_kind": null,
             "held": 1.8366796051343472,
             "hour_utc": 1796914800,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.014290989106241896,
             "reading": "hour",
@@ -1008,7 +1008,7 @@
             "young": false,
             "z": -5.600143626860617
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.6,
@@ -1051,7 +1051,7 @@
             "gap_kind": null,
             "held": 1.9762165232508424,
             "hour_utc": 1796911200,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": 0.0030038319672733185,
             "reading": "hour",
@@ -1069,7 +1069,7 @@
             "young": false,
             "z": 5.805030967153114
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.8,
@@ -1113,7 +1113,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796976000,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.004356138084893131,
             "reading": "hour",
@@ -1131,7 +1131,7 @@
             "young": false,
             "z": -5.229310223041803
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.2,
@@ -1145,7 +1145,7 @@
         },
         "yahoo:CT=F|1796958000": {
           "asset": "yahoo:CT=F",
-          "body": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.42% \u00b7 7.3\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 12 months (then 7.4\u00d7\u03c3)\n\ud83d\udd50 <b>11.12.2026 02:00 UTC</b> \u00b7 next close in 4h\n\u270f\ufe0f 5.6\u00d7\u03c3 \u2b1c \u2192 7.3\u00d7\u03c3 \ud83d\udfe8 corrected",
+          "body": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.42% \u00b7 7.3\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 12 months (then 7.4\u00d7\u03c3)\n\ud83d\udd50 <b>11.12.2026 02:00 UTC</b> \u00b7 next close in 3h\n\u270f\ufe0f 5.6\u00d7\u03c3 \u2b1c \u2192 7.3\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:CT=F:hour:1796954400"
@@ -1155,8 +1155,8 @@
           "kept": false,
           "members": {
             "jump:yahoo:CT=F:hour:1796954400": [
-              -0.024169694131723953,
-              0.003327189665118094
+              -0.02416969413172395,
+              0.003327162951305245
             ]
           },
           "message": 233,
@@ -1170,21 +1170,21 @@
             "block": "agriculture",
             "channel": "push",
             "check_utc": 1797022800,
-            "day_r": -0.024607772278317494,
+            "day_r": -0.02460777227831749,
             "event_start": 1796958000,
             "found_utc": 1796958000,
             "gap_kind": null,
             "held": null,
             "hour_utc": 1796954400,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
-            "r": -0.024169694131723953,
+            "r": -0.02416969413172395,
             "reading": "hour",
             "reading_id": "jump:yahoo:CT=F:hour:1796954400",
             "record_start": 1514858400,
-            "sigma": 0.003327189665118094,
+            "sigma": 0.003327162951305245,
             "sigma_day": 0.01258115498906018,
-            "sigma_lt": 0.003327189665118094,
+            "sigma_lt": 0.003327162951305245,
             "since_utc": 1763139600,
             "since_z": -7.405713282043362,
             "template": "ice_cotton",
@@ -1192,16 +1192,16 @@
             "tier": "high",
             "word": "high",
             "young": false,
-            "z": -7.2642970688195145
+            "z": -7.26435539390765
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "high",
             7.3,
             1796954400,
             -2.42
           ],
-          "size": 7.2642970688195145,
+          "size": 7.26435539390765,
           "start": 1796958000,
           "struck": false,
           "tier": "high",
@@ -1222,7 +1222,12 @@
           "form": "row",
           "hour": 1796864400,
           "kept": false,
-          "members": {},
+          "members": {
+            "jump:yahoo:PL=F:hour:1796864400": [
+              -0.026298786859771543,
+              0.004835140868910073
+            ]
+          },
           "message": null,
           "peak": "jump:yahoo:PL=F:hour:1796864400",
           "ping_at": 1796875593,
@@ -1239,7 +1244,7 @@
             "gap_kind": null,
             "held": 2.1268407667992304,
             "hour_utc": 1796864400,
-            "now_utc": 1797008826,
+            "now_utc": 1797012411,
             "overnight": false,
             "r": -0.026298786859771543,
             "reading": "hour",
@@ -1257,7 +1262,7 @@
             "young": false,
             "z": -5.439094242087668
           },
-          "seen": 1797008826,
+          "seen": 1797012411,
           "shown": [
             "noticeable",
             5.4,
@@ -1266,7 +1271,7 @@
           ],
           "size": 5.439094242087668,
           "start": 1796868000,
-          "struck": true,
+          "struck": false,
           "tier": "noticeable",
           "was": [
             "noticeable",
@@ -1299,7 +1304,7 @@
         },
         "233": {
           "first": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.42% \u00b7 7.3\u00d7\u03c3",
-          "hash": "5735090c1e6ae01e"
+          "hash": "3d7a1a0a495d4aa3"
         },
         "234": {
           "first": "\u2b1c <b>Franc</b> \u00b7 USD/CHF -0.44% \u00b7 5.2\u00d7\u03c3",
@@ -1312,14 +1317,14 @@
       },
       "note": {
         "hashes": [
-          "ffa8f7a420c184da"
+          "2b591535fa7e638d"
         ],
         "ids": [
           222
         ]
       },
       "orphans": [],
-      "ran_at": 1797008826,
+      "ran_at": 1797012411,
       "since": 1796418300,
       "slot": 1796418300
     }
@@ -1593,7 +1598,7 @@
     ],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797008826
+    "saved_at": 1797012411
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-11",
