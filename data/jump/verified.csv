@@ -1065,7 +1065,7 @@ twelvedata:XLV,1793973600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:XLV,1795528800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.019140,"0.018640,0.018640,0.015749,0.018640",1796245581
 twelvedata:XLY,1632142800,close,overnight,tiingo,alpaca,,-0.017921,-0.020744,1791362492
 twelvedata:XLY,1643032800,close,overnight,tiingo,alpaca,,-0.030902,-0.020836,1791362492
-yahoo:000300.SS,1795755600,close,real,yahoo,"sina,tencent","sina,tencent",0.032676,"0.033083,0.035000",1796886382
+yahoo:000300.SS,1795755600,close,real,yahoo,"sina,tencent","sina,tencent",0.032676,"0.033083,0.035000",1796972774
 yahoo:511090.SS,1793336400,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.003855,"-0.003946,-0.003946,-0.003855,-0.003855",1793689569
 yahoo:511090.SS,1793584800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","marketwatch,wallstreetcn,tencent",0.003786,",0.003769,0.003786,0.003786",1793948778
 yahoo:511090.SS,1794376800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.004083,"-0.004157,-0.004381,-0.004157,-0.004157",1794553614
@@ -1116,6 +1116,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796853983
+yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1796972774
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
@@ -1166,13 +1167,13 @@ yahoo:^GSPTSE,1796914800,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch
 yahoo:^HSI,1793768400,close,uncertain,yahoo,marketwatch,,0.010909,,1794474378
 yahoo:^HSI,1795402800,close,real,yahoo,marketwatch,marketwatch,0.010094,0.010094,1796115983
 yahoo:^HSI,1795755600,close,real,yahoo,marketwatch,marketwatch,0.013026,0.013026,1796375183
-yahoo:^KS11,1796349600,close,real,yahoo,"marketwatch,naver","marketwatch,naver",-0.042373,"-0.042373,-0.042373",1796886382
+yahoo:^KS11,1796349600,close,real,yahoo,"marketwatch,naver","marketwatch,naver",-0.042373,"-0.042373,-0.042373",1796972774
 yahoo:^MXX,1793714400,open,real,yahoo,"marketwatch,ft","marketwatch,ft",0.013910,"0.013910,0.015005",1794431181
 yahoo:^N225,1793754000,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.019280,"-0.018882,-0.019280",1794467183
 yahoo:^N225,1793768400,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.014731,"0.018996,0.014731",1794467183
 yahoo:^N225,1793923200,open,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.065324,"-0.064438,-0.065137",1794553614
 yahoo:^N225,1794963600,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.017405,"-0.019558,-0.017405",1795676787
-yahoo:^N225,1796353200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.016643,"-0.009443,-0.016643",1796886382
+yahoo:^N225,1796353200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.016643,"-0.009443,-0.016643",1796972774
 yahoo:^NSEI,1792123200,close,real,yahoo,"marketwatch,wallstreetcn","marketwatch,wallstreetcn",0.008093,"0.008494,0.008368",1792749969
 yahoo:^NSEI,1792728000,close,real,yahoo,"marketwatch,wallstreetcn",marketwatch,-0.009288,"-0.008893,",1793354769
 yahoo:^STOXX50E,1793887200,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.009727,"-0.009727,-0.009933",1794589577
