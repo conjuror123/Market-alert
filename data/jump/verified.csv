@@ -446,6 +446,7 @@ twelvedata:EUR/USD,1795446000,close,real,sifting,"yahoo,marketwatch,wallstreetcn
 twelvedata:EUR/USD,1795622400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.002727,"0.002851,0.002645,0.002737,0.002741,0.002463",1796342777
 twelvedata:EUR/USD,1796389200,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.003022,"0.003030,0.003327,0.003143,0.002985,0.002856",1796947628
 twelvedata:EUR/USD,1796911200,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003818,"-0.003680,-0.003790,-0.003975,-0.003822,-0.003789",1796947628
+twelvedata:EUR/USD,1796972400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.002900,"0.002807,0.002687,0.003058,0.002942,0.002770",1796976403
 twelvedata:EWA,1789581600,close,real,sina,yahoo,,-0.011633,-0.011633,1791114096
 twelvedata:EWC,1789581600,close,real,yahoo,sina,,-0.012065,-0.012065,1791114096
 twelvedata:EWJ,1789581600,close,real,alpaca,yahoo,,-0.012508,-0.012508,1791114096
@@ -764,6 +765,7 @@ twelvedata:USD/CHF,1793754000,close,real,sifting,"yahoo,marketwatch,wallstreetcn
 twelvedata:USD/CHF,1794232800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.003512,"0.003585,0.003902,0.003537,0.003597,0.003353",1794960405
 twelvedata:USD/CHF,1796889600,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.004877,"0.004819,0.004796,0.004796,0.004830,0.004854",1796947628
 twelvedata:USD/CHF,1796911200,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.003621,"0.003610,0.003831,0.003367,0.003592,0.003518",1796947628
+twelvedata:USD/CHF,1796972400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003955,"-0.003979,-0.004176,-0.004176,-0.003984,-0.003619",1796976403
 twelvedata:USD/CNH,1703523600,close,not_real,sifting,dukascopy,,-0.004096,-0.000538,1791362566
 twelvedata:USD/CNH,1703527200,close,not_real,sifting,dukascopy,,0.003770,-0.000538,1791362566
 twelvedata:USD/CNH,1781470800,open,not_real,sifting,yahoo,,0.002818,-0.000351,1791114096
@@ -1116,7 +1118,6 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796853983
-yahoo:ZB=F,1796252400,open,real,yahoo,marketwatch,marketwatch,0.002072,0.002072,1796972774
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
