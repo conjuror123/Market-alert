@@ -162,7 +162,6 @@ binance:ETH/USDT,1796824800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:FIL/USDT,1760130000,close,not_real,binance,coinbase,,-0.293749,-0.020619,1791316800
 binance:FIL/USDT,1760133600,close,not_real,binance,coinbase,,0.041411,0.005797,1791316800
 binance:FIL/USDT,1760137200,close,not_real,binance,coinbase,,0.035028,-0.132156,1791316800
-binance:FIL/USDT,1789308000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.064984,"0.064575,0.064612",1791767207
 binance:FIL/USDT,1789311600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.037753,"0.039052,0.038756",1791767207
 binance:FIL/USDT,1789315200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.037498,"0.037787,0.037310",1791767207
 binance:FIL/USDT,1789336800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.051618,"-0.045827,-0.052944",1791767207
