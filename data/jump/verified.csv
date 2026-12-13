@@ -11,7 +11,6 @@ binance:ADA/USDT,1790964000,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:ADA/USDT,1791151200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.034152,"0.033886,0.034879",1791850009
 binance:ADA/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.066399,"-0.065831,-0.066476",1791850009
 binance:ADA/USDT,1791594000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.035740,"0.035689,0.036780",1791850009
-binance:ATOM/USDT,1789408800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.032584,"0.033925,0.034795",1791853608
 binance:ATOM/USDT,1789783200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029802,"0.030052,0.030125",1791853608
 binance:ATOM/USDT,1789916400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.030130,"0.029431,0.028106",1791853608
 binance:ATOM/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.031588,"-0.032248,-0.031874",1791853608
@@ -255,7 +254,6 @@ binance:UNI/USDT,1790082000,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:UNI/USDT,1790114400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.075567,"0.075606,0.077377",1791853608
 binance:UNI/USDT,1790334000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.045944,"0.045843,0.045496",1791853608
 binance:UNI/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.039751,"-0.040178,-0.040821",1791853608
-binance:XRP/USDT,1789408800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029262,"0.029541,0.029377",1791853608
 binance:XRP/USDT,1789495200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.058616,"-0.058428,-0.058735,-0.059873,-0.059362,-0.058800,-0.059266",1791936383
 binance:XRP/USDT,1789736400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.027634,"0.027734,0.028028,0.027890,0.027608,0.027867,0.027969",1792195542
 binance:XRP/USDT,1789740000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028248,"0.028702,0.028479,0.028735,0.029012,0.028112,0.028263",1792195542
