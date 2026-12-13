@@ -861,7 +861,6 @@ twelvedata:USD/INR,1780347600,close,not_real,sifting,yahoo,,0.003789,0.001599,17
 twelvedata:USD/INR,1780938000,close,not_real,sifting,yahoo,,-0.003762,-0.000099,1791114096
 twelvedata:USD/INR,1780941600,close,not_real,sifting,yahoo,,0.004774,-0.000099,1791114096
 twelvedata:USD/INR,1781211600,close,not_real,sifting,yahoo,,0.006346,-0.005734,1791114096
-twelvedata:USD/INR,1789347600,close,uncertain,sifting,yahoo,,0.004549,,1791114096
 twelvedata:USD/INR,1791763200,close,uncertain,sifting,"yahoo,marketwatch,wallstreetcn",,-0.009476,",,",1791853608
 twelvedata:USD/INR,1791860400,close,real,sifting,"yahoo,marketwatch,wallstreetcn","marketwatch,wallstreetcn",-0.003737,",-0.004073,-0.004631",1791864398
 twelvedata:USD/JPY,1356494400,close,overnight,sifting,dukascopy,,0.005221,0.005664,1791362566
