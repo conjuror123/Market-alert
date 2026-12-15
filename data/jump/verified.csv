@@ -698,7 +698,6 @@ twelvedata:TLH,1791475200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:TLT,1790258400,close,real,tiingo,yahoo,,-0.006355,-0.006293,1791114096
 twelvedata:TLT,1790866800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.006458,"0.006395,0.006395,0.006395,0.006395",1791576441
 twelvedata:TLT,1791475200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.006455,"0.006455,0.006455,0.006455,0.006455",1791835641
-twelvedata:TUR,1789563600,open,real,google,yahoo,,-0.059997,-0.059997,1791114096
 twelvedata:UNG,1650373200,close,overnight,twelvedata,alpaca,,-0.082965,-0.078569,1791362492
 twelvedata:UNG,1651669200,close,overnight,twelvedata,alpaca,,0.073617,0.071279,1791362492
 twelvedata:UNG,1790258400,close,real,twelvedata,yahoo,,0.037319,0.037319,1791114096
