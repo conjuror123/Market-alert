@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797343629
+    "last_run_utc": 1797347203
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797285600,
-            "now_utc": 1797343630,
+            "now_utc": 1797347203,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797343630,
+          "seen": 1797347203,
           "shown": [
             "noticeable",
             5.0,
@@ -72,7 +72,7 @@
         },
         "binance:ETH/USDT|1797289200": {
           "asset": "binance:ETH/USDT",
-          "body": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.51% \u00b7 6.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 9 days (then 13.8\u00d7\u03c3)\n\ud83d\udd50 <b>14.12.2026 22:00 UTC</b> \u00b7 next close in 7h",
+          "body": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.51% \u00b7 6.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 9 days (then 13.8\u00d7\u03c3)\n\ud83d\udd50 <b>14.12.2026 22:00 UTC</b> \u00b7 next close in 6h",
           "context": "",
           "ever": [
             "jump:binance:ETH/USDT:hour:1797285600"
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797285600,
-            "now_utc": 1797343630,
+            "now_utc": 1797347203,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797343630,
+          "seen": 1797347203,
           "shown": [
             "high",
             6.4,
@@ -136,7 +136,7 @@
       "messages": {
         "238": {
           "first": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.51% \u00b7 6.4\u00d7\u03c3",
-          "hash": "fa3c86538ba133b9"
+          "hash": "6baf1265484b96ae"
         },
         "239": {
           "first": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT -2.32% \u00b7 5.0\u00d7\u03c3",
@@ -145,14 +145,14 @@
       },
       "note": {
         "hashes": [
-          "a0009cbdbb294802"
+          "3c4f33f660b18684"
         ],
         "ids": [
           237
         ]
       },
       "orphans": [],
-      "ran_at": 1797343630,
+      "ran_at": 1797347203,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -431,7 +431,7 @@
     ],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797343630
+    "saved_at": 1797347203
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-15",
