@@ -765,6 +765,7 @@ twelvedata:USD/CNH,1786309200,close,overnight,sifting,dukascopy,,-0.003562,0.000
 twelvedata:USD/CNH,1786914000,close,not_real,sifting,dukascopy,,-0.003039,-0.000019,1791362566
 twelvedata:USD/CNH,1793664000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo","yahoo,marketwatch,wallstreetcn,tiingo",0.001945,"0.001897,0.001910,0.001924,0.001921",1794355583
 twelvedata:USD/CNH,1795100400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo","yahoo,marketwatch,wallstreetcn,tiingo",0.002942,"0.002931,0.002963,0.002828,0.002926",1795824359
+twelvedata:USD/CNH,1797300000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo","yahoo,marketwatch,wallstreetcn,tiingo",0.001746,"0.001762,0.001744,0.001895,0.001745",1797303985
 twelvedata:USD/INR,1730844000,close,not_real,sifting,yahoo,,0.001389,-0.000012,1791114096
 twelvedata:USD/INR,1730847600,close,not_real,sifting,yahoo,,-0.001332,0.000024,1791114096
 twelvedata:USD/INR,1731016800,close,not_real,sifting,yahoo,,0.001361,0.000107,1791114096
