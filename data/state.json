@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797404817
+    "last_run_utc": 1797408414
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.9085666146629661,
             "hour_utc": 1797285600,
-            "now_utc": 1797404819,
+            "now_utc": 1797408415,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797404819,
+          "seen": 1797408415,
           "shown": [
             "noticeable",
             5.0,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 0.4188589797688517,
             "hour_utc": 1797285600,
-            "now_utc": 1797404819,
+            "now_utc": 1797408415,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797404819,
+          "seen": 1797408415,
           "shown": [
             "high",
             6.4,
@@ -130,6 +130,67 @@
           "size": 6.428101880574014,
           "start": 1797289200,
           "tier": "high",
+          "was": null
+        },
+        "yahoo:511090.SS|1797404400": {
+          "asset": "yahoo:511090.SS",
+          "body": "\u2b1c <b>China 30-year bonds</b> \u00b7 Shanghai ETF -0.46% \u00b7 5.1\u00d7\u03c3",
+          "context": "",
+          "ever": [
+            "jump:yahoo:511090.SS:hour:1797400800"
+          ],
+          "form": "row",
+          "hour": 1797400800,
+          "members": {
+            "jump:yahoo:511090.SS:hour:1797400800": [
+              -0.004637163017247981,
+              0.0009051065221528593
+            ]
+          },
+          "message": 240,
+          "peak": "jump:yahoo:511090.SS:hour:1797400800",
+          "ping_at": 1797408415,
+          "placed_at": 1797408415,
+          "row": {
+            "asset_id": "yahoo:511090.SS",
+            "basis": "jump",
+            "block": "rates",
+            "channel": "digest",
+            "check_utc": 1797454800,
+            "day_r": -0.004404618656344255,
+            "event_start": 1797404400,
+            "found_utc": 1797404400,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1797400800,
+            "now_utc": 1797408415,
+            "overnight": false,
+            "r": -0.004637163017247981,
+            "reading": "hour",
+            "reading_id": "jump:yahoo:511090.SS:hour:1797400800",
+            "record_start": 1686618000,
+            "sigma": 0.0009051065221528593,
+            "sigma_day": 0.002903568903759508,
+            "sigma_lt": 0.0009051065221528593,
+            "since_utc": 1734498000,
+            "since_z": -7.123751797280168,
+            "template": "shanghai",
+            "ticker": "511090.SS",
+            "tier": "noticeable",
+            "word": "noticeable",
+            "young": false,
+            "z": -5.123333998542143
+          },
+          "seen": 1797408415,
+          "shown": [
+            "noticeable",
+            5.1,
+            1797400800,
+            -0.46
+          ],
+          "size": 5.123333998542143,
+          "start": 1797404400,
+          "tier": "noticeable",
           "was": null
         }
       },
@@ -141,18 +202,22 @@
         "239": {
           "first": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT -2.32% \u00b7 5.0\u00d7\u03c3",
           "hash": "d840dfeb0395bbed"
+        },
+        "240": {
+          "first": "\u2b1c <b>China 30-year bonds</b> \u00b7 Shanghai ETF -0.46% \u00b7 5.1\u00d7\u03c3",
+          "hash": "eaf2234327288212"
         }
       },
       "note": {
         "hashes": [
-          "c8451aad458b2d11"
+          "4b09b1d30995ee00"
         ],
         "ids": [
           237
         ]
       },
       "orphans": [],
-      "ran_at": 1797404819,
+      "ran_at": 1797408415,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -168,7 +233,8 @@
       236,
       237,
       238,
-      239
+      239,
+      240
     ],
     "pending": [
       {
@@ -431,7 +497,7 @@
     ],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797404819
+    "saved_at": 1797408415
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-16",
