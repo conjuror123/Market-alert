@@ -93038,6 +93038,7 @@
 {"actual": "", "country": "AUD", "date": "2026-12-15T23:45:00+00:00", "forecast": "", "impact": "Low", "previous": "0.0%", "title": "MI Leading Index m/m"}
 {"actual": "", "country": "JPY", "date": "2026-12-15T23:50:00+00:00", "forecast": "1.6%", "impact": "Low", "previous": "-0.3%", "title": "Core Machinery Orders m/m"}
 {"actual": "", "country": "JPY", "date": "2026-12-15T23:50:00+00:00", "forecast": "-0.78T", "impact": "Low", "previous": "-0.77T", "title": "Trade Balance"}
+{"actual": "", "country": "AUD", "date": "2026-12-16T00:02:00+00:00", "forecast": "", "impact": "Low", "previous": "0.0%", "title": "MI Leading Index m/m"}
 {"actual": "", "country": "JPY", "date": "2026-12-16T00:30:00+00:00", "forecast": "53.5", "impact": "Low", "previous": "53.7", "title": "Flash Manufacturing PMI"}
 {"actual": "", "country": "JPY", "date": "2026-12-16T04:30:00+00:00", "forecast": "0.7%", "impact": "Low", "previous": "-0.5%", "title": "Tertiary Industry Activity m/m"}
 {"actual": "", "country": "GBP", "date": "2026-12-16T07:00:00+00:00", "forecast": "3.7%", "impact": "High", "previous": "3.6%", "title": "CPI y/y"}
@@ -93070,10 +93071,10 @@
 {"actual": "", "country": "USD", "date": "2026-12-16T15:30:00+00:00", "forecast": "2.1M", "impact": "Low", "previous": "2.4M", "title": "Crude Oil Inventories"}
 {"actual": "", "country": "NZD", "date": "2026-12-16T21:45:00+00:00", "forecast": "0.5%", "impact": "High", "previous": "0.2%", "title": "GDP q/q"}
 {"actual": "", "country": "AUD", "date": "2026-12-17T00:00:00+00:00", "forecast": "", "impact": "Low", "previous": "5.3%", "title": "MI Inflation Expectations"}
-{"actual": "", "country": "AUD", "date": "2026-12-17T00:30:00+00:00", "forecast": "23.0K", "impact": "High", "previous": "-43.5K", "title": "Employment Change"}
+{"actual": "", "country": "AUD", "date": "2026-12-17T00:30:00+00:00", "forecast": "21.5K", "impact": "High", "previous": "-43.5K", "title": "Employment Change"}
 {"actual": "", "country": "AUD", "date": "2026-12-17T00:30:00+00:00", "forecast": "4.9%", "impact": "High", "previous": "4.9%", "title": "Unemployment Rate"}
 {"actual": "", "country": "CHF", "date": "2026-12-17T08:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "SECO Economic Forecasts"}
-{"actual": "", "country": "EUR", "date": "2026-12-17T09:00:00+00:00", "forecast": "90.7", "impact": "Low", "previous": "90.6", "title": "German ifo Business Climate"}
+{"actual": "", "country": "EUR", "date": "2026-12-17T09:00:00+00:00", "forecast": "90.9", "impact": "Low", "previous": "90.6", "title": "German ifo Business Climate"}
 {"actual": "", "country": "EUR", "date": "2026-12-17T10:00:00+00:00", "forecast": "2.4%", "impact": "Low", "previous": "2.4%", "title": "Final Core CPI y/y"}
 {"actual": "", "country": "EUR", "date": "2026-12-17T10:00:00+00:00", "forecast": "3.7%", "impact": "Low", "previous": "3.7%", "title": "Final CPI y/y"}
 {"actual": "", "country": "GBP", "date": "2026-12-17T11:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "CBI Realized Sales"}
