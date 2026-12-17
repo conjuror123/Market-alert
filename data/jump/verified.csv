@@ -790,7 +790,6 @@ twelvedata:USD/INR,1791763200,close,uncertain,sifting,"yahoo,marketwatch,wallstr
 twelvedata:USD/INR,1791860400,close,real,sifting,"yahoo,marketwatch,wallstreetcn","marketwatch,wallstreetcn",-0.003737,",-0.004073,-0.004631",1791864398
 twelvedata:USD/JPY,1356494400,close,overnight,sifting,dukascopy,,0.005221,0.005664,1791362566
 twelvedata:USD/JPY,1357099200,close,not_real,sifting,dukascopy,,0.005731,-0.001147,1791362566
-twelvedata:USD/JPY,1789714800,close,real,sifting,yahoo,,0.003954,0.003976,1791114096
 twelvedata:USD/JPY,1789743600,close,real,sifting,yahoo,,-0.003589,-0.003614,1791114096
 twelvedata:USD/JPY,1790064000,close,real,sifting,yahoo,,-0.003601,-0.003595,1791114096
 twelvedata:USD/JPY,1793754000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.005466,"-0.005485,-0.005542,-0.005441,-0.005463,-0.004991",1794528375
@@ -970,12 +969,12 @@ twelvedata:XLV,1793973600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:XLV,1795528800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.019140,"0.018640,0.018640,0.015749,0.018640",1796245581
 twelvedata:XLY,1632142800,close,overnight,tiingo,alpaca,,-0.017921,-0.020744,1791362492
 twelvedata:XLY,1643032800,close,overnight,tiingo,alpaca,,-0.030902,-0.020836,1791362492
-yahoo:000300.SS,1795755600,close,real,yahoo,"sina,tencent","sina,tencent",0.032676,"0.033083,0.035000",1797404793
+yahoo:000300.SS,1795755600,close,real,yahoo,"sina,tencent","sina,tencent",0.032676,"0.033083,0.035000",1797491176
 yahoo:511090.SS,1793336400,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.003855,"-0.003946,-0.003946,-0.003855,-0.003855",1793689569
 yahoo:511090.SS,1793584800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","marketwatch,wallstreetcn,tencent",0.003786,",0.003769,0.003786,0.003786",1793948778
 yahoo:511090.SS,1794376800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.004083,"-0.004157,-0.004381,-0.004157,-0.004157",1794553614
 yahoo:511090.SS,1794805200,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.003774,"-0.003657,-0.003724,-0.003740,-0.003774",1795158385
-yahoo:511090.SS,1797400800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.004484,"-0.004669,-0.004750,-0.004637,-0.004637",1797404793
+yahoo:511090.SS,1797400800,close,real,yahoo,"sina,marketwatch,wallstreetcn,tencent","sina,marketwatch,wallstreetcn,tencent",-0.004637,"-0.004669,-0.004661,-0.004637,-0.004637",1797491176
 yahoo:BZ=F,1793710800,close,real,yahoo,"sina,marketwatch,wallstreetcn,ft","sina,marketwatch,wallstreetcn,ft",-0.030849,"-0.030156,-0.030849,-0.031335,-0.029639",1794434786
 yahoo:BZ=F,1793808000,close,real,yahoo,"sina,marketwatch,wallstreetcn,ft","sina,marketwatch,wallstreetcn,ft",-0.049672,"-0.049475,-0.049148,-0.049570,-0.049773",1794521181
 yahoo:CT=F,1796133600,close,real,yahoo,"sina,marketwatch,wallstreetcn","sina,marketwatch,wallstreetcn",0.015421,"0.014456,0.015421,0.014445",1796846791
