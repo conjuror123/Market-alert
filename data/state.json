@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797509211
+    "last_run_utc": 1797512814
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.9085666146629661,
             "hour_utc": 1797285600,
-            "now_utc": 1797509211,
+            "now_utc": 1797512815,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797509211,
+          "seen": 1797512815,
           "shown": [
             "noticeable",
             5.0,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 0.4188589797688517,
             "hour_utc": 1797285600,
-            "now_utc": 1797509211,
+            "now_utc": 1797512815,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797509211,
+          "seen": 1797512815,
           "shown": [
             "high",
             6.4,
@@ -130,6 +130,67 @@
           "size": 6.428101880574014,
           "start": 1797289200,
           "tier": "high",
+          "was": null
+        },
+        "twelvedata:USD/JPY|1797512400": {
+          "asset": "twelvedata:USD/JPY",
+          "body": "\u2b1c <b>Yen</b> \u00b7 USD/JPY -0.51% \u00b7 6.2\u00d7\u03c3",
+          "context": "",
+          "ever": [
+            "jump:twelvedata:USD/JPY:hour:1797508800"
+          ],
+          "form": "row",
+          "hour": 1797508800,
+          "members": {
+            "jump:twelvedata:USD/JPY:hour:1797508800": [
+              -0.00510138855899649,
+              0.0008260495689505313
+            ]
+          },
+          "message": 241,
+          "peak": "jump:twelvedata:USD/JPY:hour:1797508800",
+          "ping_at": 1797512815,
+          "placed_at": 1797512815,
+          "row": {
+            "asset_id": "twelvedata:USD/JPY",
+            "basis": "jump",
+            "block": "FX",
+            "channel": "digest",
+            "check_utc": 1797541200,
+            "day_r": -0.006810469002526829,
+            "event_start": 1797512400,
+            "found_utc": 1797512400,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1797508800,
+            "now_utc": 1797512815,
+            "overnight": false,
+            "r": -0.00510138855899649,
+            "reading": "hour",
+            "reading_id": "jump:twelvedata:USD/JPY:hour:1797508800",
+            "record_start": 1052082000,
+            "sigma": 0.0008260495689505313,
+            "sigma_day": 0.004262802611571234,
+            "sigma_lt": 0.0008260495689505313,
+            "since_utc": 1793754000,
+            "since_z": -6.698612248137968,
+            "template": "fx_continuous",
+            "ticker": "USD/JPY",
+            "tier": "noticeable",
+            "word": "noticeable",
+            "young": false,
+            "z": -6.175644599001045
+          },
+          "seen": 1797512815,
+          "shown": [
+            "noticeable",
+            6.2,
+            1797508800,
+            -0.51
+          ],
+          "size": 6.175644599001045,
+          "start": 1797512400,
+          "tier": "noticeable",
           "was": null
         },
         "yahoo:511090.SS|1797404400": {
@@ -164,7 +225,7 @@
             "gap_kind": null,
             "held": 0.9999999999999998,
             "hour_utc": 1797400800,
-            "now_utc": 1797509211,
+            "now_utc": 1797512815,
             "overnight": false,
             "r": -0.004637163017247981,
             "reading": "hour",
@@ -182,7 +243,7 @@
             "young": false,
             "z": -5.123612435429523
           },
-          "seen": 1797509211,
+          "seen": 1797512815,
           "shown": [
             "noticeable",
             5.1,
@@ -203,18 +264,22 @@
         "240": {
           "first": "\u2b1c <b>China 30-year bonds</b> \u00b7 Shanghai ETF -0.46% \u00b7 5.1\u00d7\u03c3",
           "hash": "eaf2234327288212"
+        },
+        "241": {
+          "first": "\u2b1c <b>Yen</b> \u00b7 USD/JPY -0.51% \u00b7 6.2\u00d7\u03c3",
+          "hash": "6182c5fc538cfa7b"
         }
       },
       "note": {
         "hashes": [
-          "d4acdfe0657d1c92"
+          "08e7fac21248389d"
         ],
         "ids": [
           237
         ]
       },
       "orphans": [],
-      "ran_at": 1797509211,
+      "ran_at": 1797512815,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -231,7 +296,8 @@
       237,
       238,
       239,
-      240
+      240,
+      241
     ],
     "pending": [
       {
@@ -494,7 +560,7 @@
     ],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797509211
+    "saved_at": 1797512815
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-17",
