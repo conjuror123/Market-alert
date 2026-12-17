@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797480396
+    "last_run_utc": 1797483994
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.9085666146629661,
             "hour_utc": 1797285600,
-            "now_utc": 1797480397,
+            "now_utc": 1797483995,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797480397,
+          "seen": 1797483995,
           "shown": [
             "noticeable",
             5.0,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 0.4188589797688517,
             "hour_utc": 1797285600,
-            "now_utc": 1797480397,
+            "now_utc": 1797483995,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797480397,
+          "seen": 1797483995,
           "shown": [
             "high",
             6.4,
@@ -145,7 +145,7 @@
           "members": {
             "jump:yahoo:511090.SS:hour:1797400800": [
               -0.004637163017247981,
-              0.0009051065221528593
+              0.0009050573351688804
             ]
           },
           "message": 240,
@@ -158,21 +158,21 @@
             "block": "rates",
             "channel": "digest",
             "check_utc": 1797454800,
-            "day_r": -0.004404618656344255,
+            "day_r": -0.004404618656344387,
             "event_start": 1797404400,
             "found_utc": 1797404400,
             "gap_kind": null,
             "held": 0.9999999999999998,
             "hour_utc": 1797400800,
-            "now_utc": 1797480397,
+            "now_utc": 1797483995,
             "overnight": false,
             "r": -0.004637163017247981,
             "reading": "hour",
             "reading_id": "jump:yahoo:511090.SS:hour:1797400800",
             "record_start": 1686618000,
-            "sigma": 0.0009051065221528593,
+            "sigma": 0.0009050573351688804,
             "sigma_day": 0.002903568903759508,
-            "sigma_lt": 0.0009051065221528593,
+            "sigma_lt": 0.0009050573351688804,
             "since_utc": 1734498000,
             "since_z": -7.123751797280168,
             "template": "shanghai",
@@ -180,16 +180,16 @@
             "tier": "noticeable",
             "word": "noticeable",
             "young": false,
-            "z": -5.123333998542143
+            "z": -5.123612435429523
           },
-          "seen": 1797480397,
+          "seen": 1797483995,
           "shown": [
             "noticeable",
             5.1,
             1797400800,
             -0.46
           ],
-          "size": 5.123333998542143,
+          "size": 5.123612435429523,
           "start": 1797404400,
           "tier": "noticeable",
           "was": null
@@ -214,7 +214,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1797480397,
+      "ran_at": 1797483995,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -494,7 +494,7 @@
     ],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797480397
+    "saved_at": 1797483995
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-17",
