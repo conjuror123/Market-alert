@@ -154,6 +154,7 @@ binance:ETH/USDT,1796490000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:ETH/USDT,1796824800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.031890,"0.032094,0.031642,0.032566,0.032051,0.032163,0.032336",1797466021
 binance:ETH/USDT,1797285600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.035074,"-0.034889,-0.035055,-0.034858,-0.034679,-0.034771,-0.034951",1797466021
 binance:ETH/USDT,1797429600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.023400,"-0.023063,-0.023294,-0.023078,-0.023214,-0.023543,-0.023219",1797466021
+binance:ETH/USDT,1797516000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.022124,"0.021946,0.022225,0.021545,0.022311,0.021722,0.021919",1797519992
 binance:FIL/USDT,1760130000,close,not_real,binance,coinbase,,-0.293749,-0.020619,1791316800
 binance:FIL/USDT,1760133600,close,not_real,binance,coinbase,,0.041411,0.005797,1791316800
 binance:FIL/USDT,1760137200,close,not_real,binance,coinbase,,0.035028,-0.132156,1791316800
@@ -784,7 +785,6 @@ twelvedata:USD/INR,1791763200,close,uncertain,sifting,"yahoo,marketwatch,wallstr
 twelvedata:USD/INR,1791860400,close,real,sifting,"yahoo,marketwatch,wallstreetcn","marketwatch,wallstreetcn",-0.003737,",-0.004073,-0.004631",1791864398
 twelvedata:USD/JPY,1356494400,close,overnight,sifting,dukascopy,,0.005221,0.005664,1791362566
 twelvedata:USD/JPY,1357099200,close,not_real,sifting,dukascopy,,0.005731,-0.001147,1791362566
-twelvedata:USD/JPY,1789743600,close,real,sifting,yahoo,,-0.003589,-0.003614,1791114096
 twelvedata:USD/JPY,1790064000,close,real,sifting,yahoo,,-0.003601,-0.003595,1791114096
 twelvedata:USD/JPY,1793754000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.005466,"-0.005485,-0.005542,-0.005441,-0.005463,-0.004991",1794528375
 twelvedata:USD/JPY,1797508800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.005101,"-0.005132,-0.005046,-0.005139,-0.005098,-0.005371",1797512787
