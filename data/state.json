@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797520023
+    "last_run_utc": 1797523635
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.9085666146629661,
             "hour_utc": 1797285600,
-            "now_utc": 1797520023,
+            "now_utc": 1797523636,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797520023,
+          "seen": 1797523636,
           "shown": [
             "noticeable",
             5.0,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 0.4188589797688517,
             "hour_utc": 1797285600,
-            "now_utc": 1797520023,
+            "now_utc": 1797523636,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797520023,
+          "seen": 1797523636,
           "shown": [
             "high",
             6.4,
@@ -164,7 +164,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797508800,
-            "now_utc": 1797520023,
+            "now_utc": 1797523636,
             "overnight": false,
             "r": -0.00510138855899649,
             "reading": "hour",
@@ -182,7 +182,7 @@
             "young": false,
             "z": -6.175644599001045
           },
-          "seen": 1797520023,
+          "seen": 1797523636,
           "shown": [
             "noticeable",
             6.2,
@@ -226,7 +226,7 @@
             "gap_kind": null,
             "held": 0.9999999999999998,
             "hour_utc": 1797400800,
-            "now_utc": 1797520023,
+            "now_utc": 1797523636,
             "overnight": false,
             "r": -0.004637163017247981,
             "reading": "hour",
@@ -244,7 +244,7 @@
             "young": false,
             "z": -5.123612435429523
           },
-          "seen": 1797520023,
+          "seen": 1797523636,
           "shown": [
             "noticeable",
             5.1,
@@ -280,7 +280,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1797520023,
+      "ran_at": 1797523636,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -288,280 +288,12 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      231,
-      232,
-      233,
-      234,
-      235,
-      236,
-      237,
-      238,
-      239,
-      240,
       241
     ],
-    "pending": [
-      {
-        "after": 231,
-        "at": 1796915224,
-        "events": {
-          "twelvedata:AUD/USD|1796914800": {
-            "asset": "twelvedata:AUD/USD",
-            "body": "\u2b1c <b>Australian dollar</b> \u00b7 AUD/USD -0.41% \u00b7 4.8\u00d7\u03c3",
-            "context": "",
-            "ever": [
-              "jump:twelvedata:AUD/USD:hour:1796911200"
-            ],
-            "form": "row",
-            "hour": 1796911200,
-            "members": {
-              "jump:twelvedata:AUD/USD:hour:1796911200": [
-                -0.004117114690288878,
-                0.000859373764064435
-              ]
-            },
-            "message": null,
-            "peak": "jump:twelvedata:AUD/USD:hour:1796911200",
-            "ping_at": 1796915224,
-            "row": {
-              "asset_id": "twelvedata:AUD/USD",
-              "basis": "jump",
-              "block": "FX",
-              "channel": "digest",
-              "check_utc": 1796936400,
-              "day_r": -0.008732484141474666,
-              "event_start": 1796914800,
-              "found_utc": 1796914800,
-              "gap_kind": null,
-              "held": null,
-              "hour_utc": 1796911200,
-              "now_utc": 1796915224,
-              "overnight": false,
-              "r": -0.004117114690288878,
-              "reading": "hour",
-              "reading_id": "jump:twelvedata:AUD/USD:hour:1796911200",
-              "record_start": 1059944400,
-              "sigma": 0.000859373764064435,
-              "sigma_day": 0.004265226453988035,
-              "sigma_lt": 0.000859373764064435,
-              "since_utc": 1794315600,
-              "since_z": -6.003826705301558,
-              "template": "fx_continuous",
-              "ticker": "AUD/USD",
-              "tier": "noticeable",
-              "word": "noticeable",
-              "young": false,
-              "z": -4.790831256957224
-            },
-            "seen": 1796915224,
-            "shown": [
-              "noticeable",
-              4.8,
-              1796911200,
-              -0.41
-            ],
-            "size": 4.790831256957224,
-            "start": 1796914800,
-            "tier": "noticeable",
-            "was": null
-          },
-          "twelvedata:EUR/USD|1796914800": {
-            "asset": "twelvedata:EUR/USD",
-            "body": "\u2b1c <b>Euro</b> \u00b7 EUR/USD -0.38% \u00b7 6.0\u00d7\u03c3",
-            "context": "",
-            "ever": [
-              "jump:twelvedata:EUR/USD:hour:1796911200"
-            ],
-            "form": "row",
-            "hour": 1796911200,
-            "members": {
-              "jump:twelvedata:EUR/USD:hour:1796911200": [
-                -0.0038177335042762633,
-                0.0006360972511616177
-              ]
-            },
-            "message": null,
-            "peak": "jump:twelvedata:EUR/USD:hour:1796911200",
-            "ping_at": 1796915224,
-            "row": {
-              "asset_id": "twelvedata:EUR/USD",
-              "basis": "jump",
-              "block": "FX",
-              "channel": "digest",
-              "check_utc": 1796936400,
-              "day_r": -0.008833458390678513,
-              "event_start": 1796914800,
-              "found_utc": 1796914800,
-              "gap_kind": null,
-              "held": null,
-              "hour_utc": 1796911200,
-              "now_utc": 1796915224,
-              "overnight": false,
-              "r": -0.0038177335042762633,
-              "reading": "hour",
-              "reading_id": "jump:twelvedata:EUR/USD:hour:1796911200",
-              "record_start": 1052082000,
-              "sigma": 0.0006360972511616177,
-              "sigma_day": 0.0030331820302834877,
-              "sigma_lt": 0.0006360972511616177,
-              "since_utc": 1791979200,
-              "since_z": -9.453016709039712,
-              "template": "fx_continuous",
-              "ticker": "EUR/USD",
-              "tier": "noticeable",
-              "word": "noticeable",
-              "young": false,
-              "z": -6.001807895419225
-            },
-            "seen": 1796915224,
-            "shown": [
-              "noticeable",
-              6.0,
-              1796911200,
-              -0.38
-            ],
-            "size": 6.001807895419225,
-            "start": 1796914800,
-            "tier": "noticeable",
-            "was": null
-          },
-          "twelvedata:GBP/USD|1796914800": {
-            "asset": "twelvedata:GBP/USD",
-            "body": "\u2b1c <b>Pound</b> \u00b7 GBP/USD -0.36% \u00b7 5.5\u00d7\u03c3",
-            "context": "",
-            "ever": [
-              "jump:twelvedata:GBP/USD:hour:1796911200"
-            ],
-            "form": "row",
-            "hour": 1796911200,
-            "members": {
-              "jump:twelvedata:GBP/USD:hour:1796911200": [
-                -0.0036375446635119294,
-                0.0006592378914030327
-              ]
-            },
-            "message": null,
-            "peak": "jump:twelvedata:GBP/USD:hour:1796911200",
-            "ping_at": 1796915224,
-            "row": {
-              "asset_id": "twelvedata:GBP/USD",
-              "basis": "jump",
-              "block": "FX",
-              "channel": "digest",
-              "check_utc": 1796936400,
-              "day_r": -0.007553126753206595,
-              "event_start": 1796914800,
-              "found_utc": 1796914800,
-              "gap_kind": null,
-              "held": null,
-              "hour_utc": 1796911200,
-              "now_utc": 1796915224,
-              "overnight": false,
-              "r": -0.0036375446635119294,
-              "reading": "hour",
-              "reading_id": "jump:twelvedata:GBP/USD:hour:1796911200",
-              "record_start": 1052082000,
-              "sigma": 0.0006592378914030327,
-              "sigma_day": 0.0033711709454510848,
-              "sigma_lt": 0.0006592378914030327,
-              "since_utc": 1791979200,
-              "since_z": -6.974169650458235,
-              "template": "fx_continuous",
-              "ticker": "GBP/USD",
-              "tier": "noticeable",
-              "word": "noticeable",
-              "young": false,
-              "z": -5.51780277036302
-            },
-            "seen": 1796915224,
-            "shown": [
-              "noticeable",
-              5.5,
-              1796911200,
-              -0.36
-            ],
-            "size": 5.51780277036302,
-            "start": 1796914800,
-            "tier": "noticeable",
-            "was": null
-          },
-          "twelvedata:USD/CAD|1796914800": {
-            "asset": "twelvedata:USD/CAD",
-            "body": "\u2b1c <b>Canadian dollar</b> \u00b7 USD/CAD +0.30% \u00b7 5.8\u00d7\u03c3",
-            "context": "",
-            "ever": [
-              "jump:twelvedata:USD/CAD:hour:1796911200"
-            ],
-            "form": "row",
-            "hour": 1796911200,
-            "members": {
-              "jump:twelvedata:USD/CAD:hour:1796911200": [
-                0.0030038319672733185,
-                0.0005174532201929749
-              ]
-            },
-            "message": null,
-            "peak": "jump:twelvedata:USD/CAD:hour:1796911200",
-            "ping_at": 1796915224,
-            "row": {
-              "asset_id": "twelvedata:USD/CAD",
-              "basis": "jump",
-              "block": "FX",
-              "channel": "digest",
-              "check_utc": 1796936400,
-              "day_r": 0.005295872326692177,
-              "event_start": 1796914800,
-              "found_utc": 1796914800,
-              "gap_kind": null,
-              "held": null,
-              "hour_utc": 1796911200,
-              "now_utc": 1796915224,
-              "overnight": false,
-              "r": 0.0030038319672733185,
-              "reading": "hour",
-              "reading_id": "jump:twelvedata:USD/CAD:hour:1796911200",
-              "record_start": 1059944400,
-              "sigma": 0.0005174532201929749,
-              "sigma_day": 0.0024968653020886506,
-              "sigma_lt": 0.0005174532201929749,
-              "since_utc": 1796824800,
-              "since_z": 6.480836721173812,
-              "template": "fx_continuous",
-              "ticker": "USD/CAD",
-              "tier": "noticeable",
-              "word": "noticeable",
-              "young": false,
-              "z": 5.805030967153114
-            },
-            "seen": 1796915224,
-            "shown": [
-              "noticeable",
-              5.8,
-              1796911200,
-              0.3
-            ],
-            "size": 5.805030967153114,
-            "start": 1796914800,
-            "tier": "noticeable",
-            "was": null
-          }
-        },
-        "fingerprint": "a0464d6fd2ce54e5",
-        "first": "\u2b1c Euro \u00b7 EUR/USD -0.38% \u00b7 6.0\u00d7\u03c3",
-        "first_html": "\u2b1c <b>Euro</b> \u00b7 EUR/USD -0.38% \u00b7 6.0\u00d7\u03c3",
-        "form": "row",
-        "hash": "bfd81564e776d2f8",
-        "kind": "alert",
-        "verdict": "delete",
-        "week": {
-          "since": 1796418300,
-          "slot": 1796418300
-        }
-      }
-    ],
+    "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797520023
+    "saved_at": 1797523636
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-17",
