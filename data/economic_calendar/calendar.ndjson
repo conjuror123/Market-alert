@@ -93103,6 +93103,8 @@
 {"actual": "", "country": "JPY", "date": "2026-12-17T23:30:00+00:00", "forecast": "2.6%", "impact": "Low", "previous": "2.2%", "title": "National Core CPI y/y"}
 {"actual": "", "country": "NZD", "date": "2026-12-18T00:00:00+00:00", "forecast": "", "impact": "Low", "previous": "57.0", "title": "ANZ Business Confidence"}
 {"actual": "", "country": "GBP", "date": "2026-12-18T00:01:00+00:00", "forecast": "-21", "impact": "Low", "previous": "-22", "title": "GfK Consumer Confidence"}
+{"actual": "", "country": "JPY", "date": "2026-12-18T02:53:00+00:00", "forecast": "<1.50%", "impact": "High", "previous": "<1.25%", "title": "BOJ Policy Rate"}
+{"actual": "", "country": "JPY", "date": "2026-12-18T02:53:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "Monetary Policy Statement"}
 {"actual": "", "country": "JPY", "date": "2026-12-18T03:30:00+00:00", "forecast": "<1.50%", "impact": "High", "previous": "<1.25%", "title": "BOJ Policy Rate"}
 {"actual": "", "country": "JPY", "date": "2026-12-18T03:30:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "Monetary Policy Statement"}
 {"actual": "", "country": "JPY", "date": "2026-12-18T06:30:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "BOJ Press Conference"}

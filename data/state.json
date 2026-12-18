@@ -1,363 +1,41 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797624439
+    "last_run_utc": 1797628038
   },
   "floor_pending_replies": [],
   "jump_delivery": {
     "week": {
       "detector": "a4f636895fc6",
-      "events": {
-        "binance:BTC/USDT|1797289200": {
-          "asset": "binance:BTC/USDT",
-          "body": "\u2b1c <b>Bitcoin</b> \u00b7 BTC/USDT -2.32% \u00b7 5.0\u00d7\u03c3",
-          "context": "",
-          "ever": [
-            "jump:binance:BTC/USDT:hour:1797285600"
-          ],
-          "form": "row",
-          "hour": 1797285600,
-          "kept": false,
-          "members": {
-            "jump:binance:BTC/USDT:hour:1797285600": [
-              -0.023161974076173954,
-              0.0046320280360901845
-            ]
-          },
-          "message": null,
-          "peak": "jump:binance:BTC/USDT:hour:1797285600",
-          "ping_at": 1797289609,
-          "placed_at": 1797289609,
-          "row": {
-            "asset_id": "binance:BTC/USDT",
-            "basis": "jump",
-            "block": "crypto",
-            "channel": "digest",
-            "check_utc": 1797368400,
-            "day_r": -0.04879117254766818,
-            "event_start": 1797289200,
-            "found_utc": 1797289200,
-            "gap_kind": null,
-            "held": 0.9085666146629661,
-            "hour_utc": 1797285600,
-            "now_utc": 1797624440,
-            "overnight": false,
-            "r": -0.023161974076173954,
-            "reading": "hour",
-            "reading_id": "jump:binance:BTC/USDT:hour:1797285600",
-            "record_start": 1359680400,
-            "sigma": 0.0046320280360901845,
-            "sigma_day": 0.025573119123320116,
-            "sigma_lt": 0.0046320280360901845,
-            "since_utc": 1796472000,
-            "since_z": -11.655198060134424,
-            "template": "crypto_24_7",
-            "ticker": "BTC/USDT",
-            "tier": "noticeable",
-            "word": "noticeable",
-            "young": false,
-            "z": -5.000395916369405
-          },
-          "seen": 1797624440,
-          "shown": [
-            "noticeable",
-            5.0,
-            1797285600,
-            -2.32
-          ],
-          "size": 5.000395916369405,
-          "start": 1797289200,
-          "tier": "noticeable",
-          "was": null
-        },
-        "binance:ETH/USDT|1797289200": {
-          "asset": "binance:ETH/USDT",
-          "body": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.51% \u00b7 6.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 9 days (then 13.8\u00d7\u03c3)\n\ud83d\udd50 <b>14.12.2026 22:00 UTC</b> \u00b7 next close 42%",
-          "context": "",
-          "ever": [
-            "jump:binance:ETH/USDT:hour:1797285600"
-          ],
-          "form": "push",
-          "hour": 1797285600,
-          "kept": false,
-          "members": {
-            "jump:binance:ETH/USDT:hour:1797285600": [
-              -0.03507427579509781,
-              0.00545639699661477
-            ]
-          },
-          "message": 238,
-          "peak": "jump:binance:ETH/USDT:hour:1797285600",
-          "ping_at": 1797289609,
-          "placed_at": 1797289609,
-          "row": {
-            "asset_id": "binance:ETH/USDT",
-            "basis": "jump",
-            "block": "crypto",
-            "channel": "push",
-            "check_utc": 1797368400,
-            "day_r": -0.06616085246616481,
-            "event_start": 1797289200,
-            "found_utc": 1797289200,
-            "gap_kind": null,
-            "held": 0.4188589797688517,
-            "hour_utc": 1797285600,
-            "now_utc": 1797624440,
-            "overnight": false,
-            "r": -0.03507427579509781,
-            "reading": "hour",
-            "reading_id": "jump:binance:ETH/USDT:hour:1797285600",
-            "record_start": 1459468800,
-            "sigma": 0.00545639699661477,
-            "sigma_day": 0.02690788166612715,
-            "sigma_lt": 0.00545639699661477,
-            "since_utc": 1796472000,
-            "since_z": -13.798119828409806,
-            "template": "crypto_24_7",
-            "ticker": "ETH/USDT",
-            "tier": "high",
-            "word": "high",
-            "young": false,
-            "z": -6.428101880574014
-          },
-          "seen": 1797624440,
-          "shown": [
-            "high",
-            6.4,
-            1797285600,
-            -3.51
-          ],
-          "size": 6.428101880574014,
-          "start": 1797289200,
-          "tier": "high",
-          "was": null
-        },
-        "binance:ETH/USDT|1797552000": {
-          "asset": "binance:ETH/USDT",
-          "body": "\u2b1c <b>Ethereum</b> \u00b7 ETH/USDT -2.50% \u00b7 4.6\u00d7\u03c3",
-          "context": "",
-          "ever": [
-            "jump:binance:ETH/USDT:hour:1797548400"
-          ],
-          "form": "row",
-          "hour": 1797548400,
-          "kept": false,
-          "members": {
-            "jump:binance:ETH/USDT:hour:1797548400": [
-              -0.02503032639665341,
-              0.005483539611513159
-            ]
-          },
-          "message": 242,
-          "peak": "jump:binance:ETH/USDT:hour:1797548400",
-          "ping_at": 1797552510,
-          "placed_at": 1797552510,
-          "row": {
-            "asset_id": "binance:ETH/USDT",
-            "basis": "jump",
-            "block": "crypto",
-            "channel": "digest",
-            "check_utc": 1797627600,
-            "day_r": 0.05521478101479369,
-            "event_start": 1797552000,
-            "found_utc": 1797552000,
-            "gap_kind": null,
-            "held": null,
-            "hour_utc": 1797548400,
-            "now_utc": 1797624440,
-            "overnight": false,
-            "r": -0.02503032639665341,
-            "reading": "hour",
-            "reading_id": "jump:binance:ETH/USDT:hour:1797548400",
-            "record_start": 1459468800,
-            "sigma": 0.005483539611513159,
-            "sigma_day": 0.026826766242519,
-            "sigma_lt": 0.005483539611513159,
-            "since_utc": 1797285600,
-            "since_z": -6.428101880574014,
-            "template": "crypto_24_7",
-            "ticker": "ETH/USDT",
-            "tier": "noticeable",
-            "word": "noticeable",
-            "young": false,
-            "z": -4.564629449215632
-          },
-          "seen": 1797624440,
-          "shown": [
-            "noticeable",
-            4.6,
-            1797548400,
-            -2.5
-          ],
-          "size": 4.564629449215632,
-          "start": 1797552000,
-          "tier": "noticeable",
-          "was": null
-        },
-        "twelvedata:USD/JPY|1797512400": {
-          "asset": "twelvedata:USD/JPY",
-          "body": "\u2b1c <b>Yen</b> \u00b7 USD/JPY -0.51% \u00b7 6.2\u00d7\u03c3",
-          "context": "",
-          "ever": [
-            "jump:twelvedata:USD/JPY:hour:1797508800"
-          ],
-          "form": "row",
-          "hour": 1797508800,
-          "kept": false,
-          "members": {
-            "jump:twelvedata:USD/JPY:hour:1797508800": [
-              -0.00510138855899649,
-              0.0008260495689505313
-            ]
-          },
-          "message": 241,
-          "peak": "jump:twelvedata:USD/JPY:hour:1797508800",
-          "ping_at": 1797512815,
-          "placed_at": 1797512815,
-          "row": {
-            "asset_id": "twelvedata:USD/JPY",
-            "basis": "jump",
-            "block": "FX",
-            "channel": "digest",
-            "check_utc": 1797541200,
-            "day_r": -0.006810469002526829,
-            "event_start": 1797512400,
-            "found_utc": 1797512400,
-            "gap_kind": null,
-            "held": 0.48479979284061564,
-            "hour_utc": 1797508800,
-            "now_utc": 1797624440,
-            "overnight": false,
-            "r": -0.00510138855899649,
-            "reading": "hour",
-            "reading_id": "jump:twelvedata:USD/JPY:hour:1797508800",
-            "record_start": 1052082000,
-            "sigma": 0.0008260495689505313,
-            "sigma_day": 0.004262802611571234,
-            "sigma_lt": 0.0008260495689505313,
-            "since_utc": 1793754000,
-            "since_z": -6.698612248137968,
-            "template": "fx_continuous",
-            "ticker": "USD/JPY",
-            "tier": "noticeable",
-            "word": "noticeable",
-            "young": false,
-            "z": -6.175644599001045
-          },
-          "seen": 1797624440,
-          "shown": [
-            "noticeable",
-            6.2,
-            1797508800,
-            -0.51
-          ],
-          "size": 6.175644599001045,
-          "start": 1797512400,
-          "tier": "noticeable",
-          "was": null
-        },
-        "yahoo:511090.SS|1797404400": {
-          "asset": "yahoo:511090.SS",
-          "body": "\u2b1c <b>China 30-year bonds</b> \u00b7 Shanghai ETF -0.46% \u00b7 5.1\u00d7\u03c3",
-          "context": "",
-          "ever": [
-            "jump:yahoo:511090.SS:hour:1797400800"
-          ],
-          "form": "row",
-          "hour": 1797400800,
-          "kept": false,
-          "members": {
-            "jump:yahoo:511090.SS:hour:1797400800": [
-              -0.004637163017247981,
-              0.0009050573351688804
-            ]
-          },
-          "message": null,
-          "peak": "jump:yahoo:511090.SS:hour:1797400800",
-          "ping_at": 1797408415,
-          "placed_at": 1797408415,
-          "row": {
-            "asset_id": "yahoo:511090.SS",
-            "basis": "jump",
-            "block": "rates",
-            "channel": "digest",
-            "check_utc": 1797454800,
-            "day_r": -0.004404618656344387,
-            "event_start": 1797404400,
-            "found_utc": 1797404400,
-            "gap_kind": null,
-            "held": 0.9999999999999998,
-            "hour_utc": 1797400800,
-            "now_utc": 1797624440,
-            "overnight": false,
-            "r": -0.004637163017247981,
-            "reading": "hour",
-            "reading_id": "jump:yahoo:511090.SS:hour:1797400800",
-            "record_start": 1686618000,
-            "sigma": 0.0009050573351688804,
-            "sigma_day": 0.002903568903759508,
-            "sigma_lt": 0.0009050573351688804,
-            "since_utc": 1734498000,
-            "since_z": -7.123751797280168,
-            "template": "shanghai",
-            "ticker": "511090.SS",
-            "tier": "noticeable",
-            "word": "noticeable",
-            "young": false,
-            "z": -5.123612435429523
-          },
-          "seen": 1797624440,
-          "shown": [
-            "noticeable",
-            5.1,
-            1797400800,
-            -0.46
-          ],
-          "size": 5.123612435429523,
-          "start": 1797404400,
-          "tier": "noticeable",
-          "was": null
-        }
-      },
-      "messages": {
-        "238": {
-          "first": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.51% \u00b7 6.4\u00d7\u03c3",
-          "hash": "a15bf5a15fae2d35"
-        },
-        "241": {
-          "first": "\u2b1c <b>Yen</b> \u00b7 USD/JPY -0.51% \u00b7 6.2\u00d7\u03c3",
-          "hash": "6182c5fc538cfa7b"
-        },
-        "242": {
-          "first": "\u2b1c <b>Ethereum</b> \u00b7 ETH/USDT -2.50% \u00b7 4.6\u00d7\u03c3",
-          "hash": "29de67c459076256"
-        }
-      },
+      "events": {},
+      "messages": {},
       "note": {
         "hashes": [
-          "b00226bf9bb029af"
+          "acb121cd994cfc99"
         ],
         "ids": [
-          237
+          244
         ]
       },
       "orphans": [],
-      "ran_at": 1797624440,
-      "since": 1797023100,
-      "slot": 1797023100
+      "ran_at": 1797628041,
+      "since": 1797627900,
+      "slot": 1797627900
     }
   },
   "telegram_ledger": {
     "checked": [],
     "known": [
-      242
+      242,
+      243,
+      244
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797624440
+    "saved_at": 1797628041
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-18",
-  "weekly_digest:last_sent_week": "1797023100"
+  "weekly_digest:last_sent_week": "1797627900"
 }
