@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797581211
+    "last_run_utc": 1797584820
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.9085666146629661,
             "hour_utc": 1797285600,
-            "now_utc": 1797581212,
+            "now_utc": 1797584821,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797581212,
+          "seen": 1797584821,
           "shown": [
             "noticeable",
             5.0,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 0.4188589797688517,
             "hour_utc": 1797285600,
-            "now_utc": 1797581212,
+            "now_utc": 1797584821,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797581212,
+          "seen": 1797584821,
           "shown": [
             "high",
             6.4,
@@ -144,7 +144,7 @@
           "kept": false,
           "members": {
             "jump:binance:ETH/USDT:hour:1797548400": [
-              -0.02503032639665341,
+              -0.025030326396653414,
               0.005483539611513159
             ]
           },
@@ -158,15 +158,15 @@
             "block": "crypto",
             "channel": "digest",
             "check_utc": 1797627600,
-            "day_r": 0.05521478101479369,
+            "day_r": 0.055214781014793685,
             "event_start": 1797552000,
             "found_utc": 1797552000,
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797548400,
-            "now_utc": 1797581212,
+            "now_utc": 1797584821,
             "overnight": false,
-            "r": -0.02503032639665341,
+            "r": -0.025030326396653414,
             "reading": "hour",
             "reading_id": "jump:binance:ETH/USDT:hour:1797548400",
             "record_start": 1459468800,
@@ -180,16 +180,16 @@
             "tier": "noticeable",
             "word": "noticeable",
             "young": false,
-            "z": -4.564629449215632
+            "z": -4.564629449215633
           },
-          "seen": 1797581212,
+          "seen": 1797584821,
           "shown": [
             "noticeable",
             4.6,
             1797548400,
             -2.5
           ],
-          "size": 4.564629449215632,
+          "size": 4.564629449215633,
           "start": 1797552000,
           "tier": "noticeable",
           "was": null
@@ -226,7 +226,7 @@
             "gap_kind": null,
             "held": 0.48479979284061564,
             "hour_utc": 1797508800,
-            "now_utc": 1797581212,
+            "now_utc": 1797584821,
             "overnight": false,
             "r": -0.00510138855899649,
             "reading": "hour",
@@ -244,7 +244,7 @@
             "young": false,
             "z": -6.175644599001045
           },
-          "seen": 1797581212,
+          "seen": 1797584821,
           "shown": [
             "noticeable",
             6.2,
@@ -288,7 +288,7 @@
             "gap_kind": null,
             "held": 0.9999999999999998,
             "hour_utc": 1797400800,
-            "now_utc": 1797581212,
+            "now_utc": 1797584821,
             "overnight": false,
             "r": -0.004637163017247981,
             "reading": "hour",
@@ -306,7 +306,7 @@
             "young": false,
             "z": -5.123612435429523
           },
-          "seen": 1797581212,
+          "seen": 1797584821,
           "shown": [
             "noticeable",
             5.1,
@@ -335,14 +335,14 @@
       },
       "note": {
         "hashes": [
-          "847b7d394f9a9577"
+          "ce0ed70cbeab90a9"
         ],
         "ids": [
           237
         ]
       },
       "orphans": [],
-      "ran_at": 1797581212,
+      "ran_at": 1797584821,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -355,7 +355,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797581212
+    "saved_at": 1797584821
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-18",
