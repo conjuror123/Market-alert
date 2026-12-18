@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797548809
+    "last_run_utc": 1797552508
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.9085666146629661,
             "hour_utc": 1797285600,
-            "now_utc": 1797548810,
+            "now_utc": 1797552510,
             "overnight": false,
             "r": -0.023161974076173954,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -5.000395916369405
           },
-          "seen": 1797548810,
+          "seen": 1797552510,
           "shown": [
             "noticeable",
             5.0,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 0.4188589797688517,
             "hour_utc": 1797285600,
-            "now_utc": 1797548810,
+            "now_utc": 1797552510,
             "overnight": false,
             "r": -0.03507427579509781,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.428101880574014
           },
-          "seen": 1797548810,
+          "seen": 1797552510,
           "shown": [
             "high",
             6.4,
@@ -130,6 +130,67 @@
           "size": 6.428101880574014,
           "start": 1797289200,
           "tier": "high",
+          "was": null
+        },
+        "binance:ETH/USDT|1797552000": {
+          "asset": "binance:ETH/USDT",
+          "body": "\u2b1c <b>Ethereum</b> \u00b7 ETH/USDT -2.50% \u00b7 4.6\u00d7\u03c3",
+          "context": "",
+          "ever": [
+            "jump:binance:ETH/USDT:hour:1797548400"
+          ],
+          "form": "row",
+          "hour": 1797548400,
+          "members": {
+            "jump:binance:ETH/USDT:hour:1797548400": [
+              -0.02503032639665341,
+              0.005483539611513159
+            ]
+          },
+          "message": 242,
+          "peak": "jump:binance:ETH/USDT:hour:1797548400",
+          "ping_at": 1797552510,
+          "placed_at": 1797552510,
+          "row": {
+            "asset_id": "binance:ETH/USDT",
+            "basis": "jump",
+            "block": "crypto",
+            "channel": "digest",
+            "check_utc": 1797627600,
+            "day_r": 0.05521478101479369,
+            "event_start": 1797552000,
+            "found_utc": 1797552000,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1797548400,
+            "now_utc": 1797552510,
+            "overnight": false,
+            "r": -0.02503032639665341,
+            "reading": "hour",
+            "reading_id": "jump:binance:ETH/USDT:hour:1797548400",
+            "record_start": 1459468800,
+            "sigma": 0.005483539611513159,
+            "sigma_day": 0.026826766242519,
+            "sigma_lt": 0.005483539611513159,
+            "since_utc": 1797285600,
+            "since_z": -6.428101880574014,
+            "template": "crypto_24_7",
+            "ticker": "ETH/USDT",
+            "tier": "noticeable",
+            "word": "noticeable",
+            "young": false,
+            "z": -4.564629449215632
+          },
+          "seen": 1797552510,
+          "shown": [
+            "noticeable",
+            4.6,
+            1797548400,
+            -2.5
+          ],
+          "size": 4.564629449215632,
+          "start": 1797552000,
+          "tier": "noticeable",
           "was": null
         },
         "twelvedata:USD/JPY|1797512400": {
@@ -164,7 +225,7 @@
             "gap_kind": null,
             "held": 0.48479979284061564,
             "hour_utc": 1797508800,
-            "now_utc": 1797548810,
+            "now_utc": 1797552510,
             "overnight": false,
             "r": -0.00510138855899649,
             "reading": "hour",
@@ -182,7 +243,7 @@
             "young": false,
             "z": -6.175644599001045
           },
-          "seen": 1797548810,
+          "seen": 1797552510,
           "shown": [
             "noticeable",
             6.2,
@@ -210,7 +271,7 @@
               0.0009050573351688804
             ]
           },
-          "message": 240,
+          "message": null,
           "peak": "jump:yahoo:511090.SS:hour:1797400800",
           "ping_at": 1797408415,
           "placed_at": 1797408415,
@@ -226,7 +287,7 @@
             "gap_kind": null,
             "held": 0.9999999999999998,
             "hour_utc": 1797400800,
-            "now_utc": 1797548810,
+            "now_utc": 1797552510,
             "overnight": false,
             "r": -0.004637163017247981,
             "reading": "hour",
@@ -244,7 +305,7 @@
             "young": false,
             "z": -5.123612435429523
           },
-          "seen": 1797548810,
+          "seen": 1797552510,
           "shown": [
             "noticeable",
             5.1,
@@ -262,25 +323,25 @@
           "first": "\ud83d\udfe8 <b>Ethereum</b> \u00b7 ETH/USDT -3.51% \u00b7 6.4\u00d7\u03c3",
           "hash": "a15bf5a15fae2d35"
         },
-        "240": {
-          "first": "\u2b1c <b>China 30-year bonds</b> \u00b7 Shanghai ETF -0.46% \u00b7 5.1\u00d7\u03c3",
-          "hash": "eaf2234327288212"
-        },
         "241": {
           "first": "\u2b1c <b>Yen</b> \u00b7 USD/JPY -0.51% \u00b7 6.2\u00d7\u03c3",
           "hash": "6182c5fc538cfa7b"
+        },
+        "242": {
+          "first": "\u2b1c <b>Ethereum</b> \u00b7 ETH/USDT -2.50% \u00b7 4.6\u00d7\u03c3",
+          "hash": "29de67c459076256"
         }
       },
       "note": {
         "hashes": [
-          "f244460476d45b9e"
+          "5cdee510fd2758bc"
         ],
         "ids": [
           237
         ]
       },
       "orphans": [],
-      "ran_at": 1797548810,
+      "ran_at": 1797552510,
       "since": 1797023100,
       "slot": 1797023100
     }
@@ -288,14 +349,15 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      241
+      241,
+      242
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797548810
+    "saved_at": 1797552510
   },
   "telegram_update_offset": 688283215,
-  "weekly_digest:last_refreshed": "2026-12-17",
+  "weekly_digest:last_refreshed": "2026-12-18",
   "weekly_digest:last_sent_week": "1797023100"
 }
