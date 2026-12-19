@@ -24,7 +24,6 @@ binance:ATOM/USDT,1791590400,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:ATOM/USDT,1791612000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046286,"-0.047267,-0.045336",1791853608
 binance:ATOM/USDT,1791666000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.035127,"-0.033020,-0.036961",1791853608
 binance:ATOM/USDT,1791723600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031637,"0.032330,0.032224",1791853608
-binance:AVAX/USDT,1789866000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.059017,"-0.058447,-0.060201",1791850009
 binance:AVAX/USDT,1789902000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.064052,"0.064346,0.062548",1791850009
 binance:AVAX/USDT,1789916400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.052078,"0.052928,0.052277",1791850009
 binance:AVAX/USDT,1789952400,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.037020,"-0.036670,-0.036676",1791850009
