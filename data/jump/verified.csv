@@ -2,7 +2,6 @@ asset_id,hour_utc,check,verdict,provider,verifier,seen,stored_move,verifier_move
 binance:AAVE/USDT,1790665200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.047116,"0.047875,0.047076",1791853608
 binance:AAVE/USDT,1790913600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.053498,"0.053411,0.053596",1791853608
 binance:AAVE/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046250,"-0.046115,-0.047397",1791853608
-binance:ADA/USDT,1789920000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.033278,"0.033553,0.033658",1791850009
 binance:ADA/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.034790,"-0.034519,-0.034728",1791850009
 binance:ADA/USDT,1790604000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.033057,"-0.033388,-0.034678",1791850009
 binance:ADA/USDT,1790694000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.031032,"-0.031120,-0.032456",1791850009
@@ -100,7 +99,6 @@ binance:DOGE/USDT,1790046000,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:DOGE/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046534,"-0.046328,-0.046523",1791850009
 binance:DOGE/USDT,1790964000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036858,"-0.036862,-0.036846",1791850009
 binance:DOGE/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.052551,"-0.052454,-0.052461",1791850009
-binance:DOT/USDT,1789920000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.048319,"0.047645,0.047911",1791853608
 binance:DOT/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.032616,"-0.032457,-0.033467",1791853608
 binance:DOT/USDT,1790254800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031777,"0.029426,0.030652",1791853608
 binance:DOT/USDT,1790913600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.032115,"0.031806,0.032271",1791853608
@@ -170,7 +168,6 @@ binance:LTC/USDT,1490886000,close,not_real,binance,coinbase,,0.054905,-0.028352,
 binance:LTC/USDT,1497261600,close,not_real,binance,coinbase,,-0.231494,-0.075308,1791349334
 binance:LTC/USDT,1497265200,close,not_real,binance,coinbase,,0.129114,-0.000343,1791349334
 binance:LTC/USDT,1584021600,close,not_real,binance,coinbase,,0.051859,0.016311,1791349334
-binance:LTC/USDT,1789920000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.024345,"0.024918,0.024011",1791850009
 binance:LTC/USDT,1789992000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.040464,"0.040152,0.039501",1791850009
 binance:LTC/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.032258,"-0.032755,-0.031610",1791850009
 binance:LTC/USDT,1790215200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.057704,"0.057592,0.058928",1791850009
