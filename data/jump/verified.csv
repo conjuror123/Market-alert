@@ -905,7 +905,6 @@ twelvedata:XLB,1643032800,close,overnight,tiingo,alpaca,,-0.024330,-0.016565,179
 twelvedata:XLE,1632142800,close,overnight,tiingo,alpaca,,-0.034762,-0.036338,1791362492
 twelvedata:XLE,1792674000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.019100,"-0.019101,-0.019538,-0.020992,-0.019538",1793391373
 twelvedata:XLE,1793800800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.022261,"-0.015634,-0.021729,-0.026881,-0.023095",1794517587
-twelvedata:XLF,1790085600,close,real,tiingo,yahoo,,-0.010990,-0.010898,1791114096
 twelvedata:XLF,1792501200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.010814,"0.010634,0.010634,0.010090,0.010634",1793217987
 twelvedata:XLF,1793365200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.010635,"-0.010635,-0.010635,-0.012382,-0.010635",1793999177
 twelvedata:XLF,1793800800,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.020857,"0.021283,0.021283,0.022371,0.022139",1794517587
