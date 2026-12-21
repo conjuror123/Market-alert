@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797825996
+    "last_run_utc": 1797829614
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797814800,
-            "now_utc": 1797825997,
+            "now_utc": 1797829614,
             "overnight": false,
             "r": 0.012078853264776361,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": 5.4330734502891715
           },
-          "seen": 1797825997,
+          "seen": 1797829614,
           "shown": [
             "noticeable",
             5.4,
@@ -79,14 +79,14 @@
       },
       "note": {
         "hashes": [
-          "ffef445e2fe34f8e"
+          "13564a392ae0822e"
         ],
         "ids": [
           244
         ]
       },
       "orphans": [],
-      "ran_at": 1797825997,
+      "ran_at": 1797829614,
       "since": 1797627900,
       "slot": 1797627900
     }
@@ -99,7 +99,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797825997
+    "saved_at": 1797829614
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-21",
