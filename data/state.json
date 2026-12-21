@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797872813
+    "last_run_utc": 1797876431
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -21,7 +21,7 @@
           "members": {
             "jump:yahoo:ZS=F:hour:1797814800": [
               0.012078853264776361,
-              0.0022232081666654943
+              0.002221636954922774
             ]
           },
           "message": 245,
@@ -40,15 +40,15 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797814800,
-            "now_utc": 1797872814,
+            "now_utc": 1797876432,
             "overnight": false,
             "r": 0.012078853264776361,
             "reading": "hour",
             "reading_id": "jump:yahoo:ZS=F:hour:1797814800",
             "record_start": 1521676800,
-            "sigma": 0.0022232081666654943,
-            "sigma_day": 0.00889970414787237,
-            "sigma_lt": 0.0022232081666654943,
+            "sigma": 0.002221636954922774,
+            "sigma_day": 0.008800720011271104,
+            "sigma_lt": 0.002221636954922774,
             "since_utc": 1794330000,
             "since_z": 14.61319665116564,
             "template": "cbot_grains",
@@ -56,16 +56,16 @@
             "tier": "noticeable",
             "word": "noticeable",
             "young": false,
-            "z": 5.4330734502891715
+            "z": 5.436915891235809
           },
-          "seen": 1797872814,
+          "seen": 1797876432,
           "shown": [
             "noticeable",
             5.4,
             1797814800,
             1.21
           ],
-          "size": 5.4330734502891715,
+          "size": 5.436915891235809,
           "start": 1797818400,
           "tier": "noticeable",
           "was": null
@@ -79,14 +79,14 @@
       },
       "note": {
         "hashes": [
-          "ec9d9b4ac3cd2758"
+          "9021cba23cfdb29c"
         ],
         "ids": [
           244
         ]
       },
       "orphans": [],
-      "ran_at": 1797872814,
+      "ran_at": 1797876432,
       "since": 1797627900,
       "slot": 1797627900
     }
@@ -99,7 +99,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797872814
+    "saved_at": 1797876432
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-21",
