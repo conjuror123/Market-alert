@@ -760,7 +760,6 @@ twelvedata:USD/INR,1791763200,close,uncertain,sifting,"yahoo,marketwatch,wallstr
 twelvedata:USD/INR,1791860400,close,real,sifting,"yahoo,marketwatch,wallstreetcn","marketwatch,wallstreetcn",-0.003737,",-0.004073,-0.004631",1791864398
 twelvedata:USD/JPY,1356494400,close,overnight,sifting,dukascopy,,0.005221,0.005664,1791362566
 twelvedata:USD/JPY,1357099200,close,not_real,sifting,dukascopy,,0.005731,-0.001147,1791362566
-twelvedata:USD/JPY,1790064000,close,real,sifting,yahoo,,-0.003601,-0.003595,1791114096
 twelvedata:USD/JPY,1793754000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.005466,"-0.005485,-0.005542,-0.005441,-0.005463,-0.004991",1794528375
 twelvedata:USD/JPY,1797508800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.005101,"-0.005132,-0.005046,-0.005139,-0.005039,-0.005371",1797811595
 twelvedata:USD/KRW,1733238000,close,not_real,sifting,yahoo,,-0.005462,0.018681,1791114096
