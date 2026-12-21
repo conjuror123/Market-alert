@@ -479,7 +479,6 @@ twelvedata:MBB,1791295200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip",
 twelvedata:MBB,1791378000,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.004613,"0.003993,0.005573,0.003881,0.003881",1791835641
 twelvedata:NZD/USD,1357099200,close,not_real,sifting,dukascopy,,0.010671,-0.002175,1791362566
 twelvedata:NZD/USD,1557277200,close,not_real,sifting,dukascopy,,-0.008887,0.000167,1791362566
-twelvedata:NZD/USD,1790042400,close,real,sifting,yahoo,,0.005364,0.004972,1791114096
 twelvedata:PALL,1632142800,close,overnight,sina,alpaca,,-0.037120,-0.032958,1791362492
 twelvedata:PALL,1634662800,close,not_real,sina,alpaca,,-0.042602,-0.002297,1791362492
 twelvedata:PALL,1634666400,close,not_real,sina,alpaca,,0.041633,0.001277,1791362492
@@ -996,6 +995,7 @@ yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.
 yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1797631584
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
+yahoo:ZC=F,1797814800,close,uncertain,yahoo,"marketwatch,ft",,0.011775,",",1797818786
 yahoo:ZN=F,1791295200,close,real,yahoo,marketwatch,marketwatch,0.002393,0.002393,1792011979
 yahoo:ZN=F,1791475200,close,real,yahoo,marketwatch,marketwatch,0.002992,0.002992,1792184780
 yahoo:ZN=F,1791979200,close,real,yahoo,marketwatch,marketwatch,-0.009130,-0.009130,1792703168
@@ -1011,6 +1011,7 @@ yahoo:ZN=F,1796389200,close,real,yahoo,marketwatch,marketwatch,0.003106,0.002959
 yahoo:ZS=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.032308,"0.032308,0.032308",1795032379
 yahoo:ZS=F,1795100400,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010886,"-0.010886,",1795809984
 yahoo:ZS=F,1795788000,close,real,yahoo,"marketwatch,ft",marketwatch,0.010700,"0.010502,",1796414776
+yahoo:ZS=F,1797814800,close,uncertain,yahoo,"marketwatch,ft",,0.012079,",",1797818786
 yahoo:ZT=F,1791979200,close,real,yahoo,marketwatch,marketwatch,-0.003072,-0.003072,1792703168
 yahoo:ZT=F,1791982800,close,real,yahoo,marketwatch,marketwatch,0.000884,0.000884,1792703168
 yahoo:ZT=F,1792069200,close,real,yahoo,marketwatch,marketwatch,0.000766,0.000728,1792789570
