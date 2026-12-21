@@ -212,7 +212,6 @@ binance:SOL/USDT,1796428800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:SOL/USDT,1796472000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.045491,"-0.045541,-0.045557,-0.045380,-0.045655,-0.043076,-0.045288",1797811595
 binance:SOL/USDT,1796486400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028571,"0.028607,0.028068,0.028797,0.028338,0.031557,0.028716",1797811595
 binance:SOL/USDT,1796518800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.027017,"0.027215,0.027045,0.026875,0.026819,0.027992,0.026793",1797811595
-binance:UNI/USDT,1790114400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.075567,"0.075606,0.077377",1791853608
 binance:UNI/USDT,1790334000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.045944,"0.045843,0.045496",1791853608
 binance:UNI/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.039751,"-0.040178,-0.040821",1791853608
 binance:XRP/USDT,1790172000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.030351,"-0.030351,-0.030419,-0.030652,-0.030564,-0.030159,-0.029466",1792627572
@@ -983,7 +982,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796853983
-yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1797631584
+yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1797890782
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZC=F,1797814800,close,real,yahoo,"marketwatch,ft",marketwatch,0.011775,"0.011775,",1797883575
