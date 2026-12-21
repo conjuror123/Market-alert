@@ -32,7 +32,6 @@ binance:AVAX/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:AVAX/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031127,"0.030278,0.031660",1791857220
 binance:BCH/USDT,1605495600,close,not_real,binance,coinbase,,0.056243,0.003959,1791349334
 binance:BCH/USDT,1610233200,close,not_real,binance,coinbase,,0.058877,-0.000709,1791349334
-binance:BCH/USDT,1790078400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.134363,"0.135288,0.130576",1791850009
 binance:BCH/USDT,1790082000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.051035,"0.051153,0.055635",1791850009
 binance:BCH/USDT,1790089200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.028746,"0.028763,0.029485",1791850009
 binance:BCH/USDT,1790143200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.028705,"0.029491,0.029994",1791850009
@@ -215,7 +214,6 @@ binance:SOL/USDT,1796428800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:SOL/USDT,1796472000,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.045491,"-0.045541,-0.045557,-0.045380,-0.045655,-0.043076,-0.045288",1797811595
 binance:SOL/USDT,1796486400,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.028571,"0.028607,0.028068,0.028797,0.028338,0.031557,0.028716",1797811595
 binance:SOL/USDT,1796518800,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.027017,"0.027215,0.027045,0.026875,0.026819,0.027992,0.026793",1797811595
-binance:UNI/USDT,1790078400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.110027,"0.108324,0.106940",1791853608
 binance:UNI/USDT,1790082000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.070369,"-0.069034,-0.067931",1791853608
 binance:UNI/USDT,1790114400,close,real,binance,"coinbase,kraken","coinbase,kraken",0.075567,"0.075606,0.077377",1791853608
 binance:UNI/USDT,1790334000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.045944,"0.045843,0.045496",1791853608
