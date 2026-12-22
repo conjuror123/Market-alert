@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797955613
+    "last_run_utc": 1797959223
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 1.1761645845340463,
             "hour_utc": 1797814800,
-            "now_utc": 1797955614,
+            "now_utc": 1797959224,
             "overnight": false,
             "r": 0.012078853264776361,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": 5.432715490828095
           },
-          "seen": 1797955614,
+          "seen": 1797959224,
           "shown": [
             "noticeable",
             5.4,
@@ -79,6 +79,7 @@
           ],
           "form": "row",
           "hour": 1797951600,
+          "kept": false,
           "members": {
             "jump:yahoo:ZS=F:hour:1797951600": [
               -0.010370898157923194,
@@ -101,7 +102,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797951600,
-            "now_utc": 1797955614,
+            "now_utc": 1797959224,
             "overnight": false,
             "r": -0.010370898157923194,
             "reading": "hour",
@@ -119,7 +120,7 @@
             "young": false,
             "z": -4.675765545696
           },
-          "seen": 1797955614,
+          "seen": 1797959224,
           "shown": [
             "noticeable",
             4.7,
@@ -144,14 +145,14 @@
       },
       "note": {
         "hashes": [
-          "f4bbe5d464e1a3dd"
+          "33be89040adea738"
         ],
         "ids": [
           244
         ]
       },
       "orphans": [],
-      "ran_at": 1797955614,
+      "ran_at": 1797959224,
       "since": 1797627900,
       "slot": 1797627900
     }
@@ -159,13 +160,12 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      245,
       246
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797955614
+    "saved_at": 1797959224
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-22",
