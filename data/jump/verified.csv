@@ -21,7 +21,6 @@ binance:ATOM/USDT,1791590400,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:ATOM/USDT,1791612000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046286,"-0.047267,-0.045336",1791853608
 binance:ATOM/USDT,1791666000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.035127,"-0.033020,-0.036961",1791853608
 binance:ATOM/USDT,1791723600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031637,"0.032330,0.032224",1791853608
-binance:AVAX/USDT,1790164800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.033198,"-0.033501,-0.033417",1791850009
 binance:AVAX/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.030250,"-0.030067,-0.030337",1791850009
 binance:AVAX/USDT,1790287200,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.033872,"-0.033489,-0.032939",1791850009
 binance:AVAX/USDT,1790661600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.033227,"0.033519,0.033804",1791850009
@@ -32,7 +31,6 @@ binance:AVAX/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:AVAX/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031127,"0.030278,0.031660",1791857220
 binance:BCH/USDT,1605495600,close,not_real,binance,coinbase,,0.056243,0.003959,1791349334
 binance:BCH/USDT,1610233200,close,not_real,binance,coinbase,,0.058877,-0.000709,1791349334
-binance:BCH/USDT,1790164800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.032000,"0.032433,0.033927",1791850009
 binance:BCH/USDT,1790172000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.035939,"-0.035761,-0.036039",1791850009
 binance:BCH/USDT,1790488800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.034333,"0.034120,0.033729",1791850009
 binance:BCH/USDT,1790560800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.034050,"-0.034094,-0.035964",1791850009
