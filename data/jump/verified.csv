@@ -734,7 +734,6 @@ twelvedata:USD/MXN,1583730000,close,not_real,sifting,dukascopy,,0.009221,0.00168
 twelvedata:USD/MXN,1606168800,close,not_real,sifting,dukascopy,,0.026904,-0.000241,1791362566
 twelvedata:USD/MXN,1606172400,close,not_real,sifting,dukascopy,,-0.030107,-0.002489,1791362566
 twelvedata:USD/MXN,1772402400,open,not_real,sifting,yahoo,,0.007080,0.003323,1791114096
-twelvedata:USD/MXN,1790179200,close,real,sifting,yahoo,,0.003477,0.004197,1791114096
 twelvedata:USD/MXN,1790182800,close,real,sifting,yahoo,,-0.003769,-0.004298,1791114096
 twelvedata:USD/MXN,1790258400,close,real,sifting,yahoo,,0.004777,0.005018,1791114096
 twelvedata:USD/MXN,1790683200,close,real,sifting,yahoo,,0.003550,0.003955,1791114096
@@ -962,6 +961,7 @@ yahoo:ZS=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.03230
 yahoo:ZS=F,1795100400,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010886,"-0.010886,",1795809984
 yahoo:ZS=F,1795788000,close,real,yahoo,"marketwatch,ft",marketwatch,0.010700,"0.010502,",1796414776
 yahoo:ZS=F,1797814800,close,real,yahoo,"marketwatch,ft",marketwatch,0.012079,"0.012079,",1797883575
+yahoo:ZS=F,1797951600,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010371,"-0.010174,",1797955592
 yahoo:ZT=F,1791979200,close,real,yahoo,marketwatch,marketwatch,-0.003072,-0.003072,1792703168
 yahoo:ZT=F,1791982800,close,real,yahoo,marketwatch,marketwatch,0.000884,0.000884,1792703168
 yahoo:ZT=F,1792069200,close,real,yahoo,marketwatch,marketwatch,0.000766,0.000728,1792789570
