@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797962808
+    "last_run_utc": 1797966414
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -24,7 +24,7 @@
               0.0022232081666654943
             ]
           },
-          "message": 245,
+          "message": null,
           "peak": "jump:yahoo:ZS=F:hour:1797814800",
           "ping_at": 1797818810,
           "placed_at": 1797818810,
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 1.1761645845340463,
             "hour_utc": 1797814800,
-            "now_utc": 1797962809,
+            "now_utc": 1797966414,
             "overnight": false,
             "r": 0.012078853264776361,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": 5.4330734502891715
           },
-          "seen": 1797962809,
+          "seen": 1797966414,
           "shown": [
             "noticeable",
             5.4,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797951600,
-            "now_utc": 1797962809,
+            "now_utc": 1797966414,
             "overnight": false,
             "r": -0.010370898157923194,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -4.675803421808962
           },
-          "seen": 1797962809,
+          "seen": 1797966414,
           "shown": [
             "noticeable",
             4.7,
@@ -134,10 +134,6 @@
         }
       },
       "messages": {
-        "245": {
-          "first": "\u2b1c <b>Soybeans</b> \u00b7 CBOT +1.21% \u00b7 5.4\u00d7\u03c3",
-          "hash": "a4edf9700e6c2b2b"
-        },
         "246": {
           "first": "\u2b1c <b>Soybeans</b> \u00b7 CBOT -1.04% \u00b7 4.7\u00d7\u03c3",
           "hash": "3b156c19cf2d9d0b"
@@ -145,14 +141,14 @@
       },
       "note": {
         "hashes": [
-          "5ccf8311efc40013"
+          "44c44b907709fdc4"
         ],
         "ids": [
           244
         ]
       },
       "orphans": [],
-      "ran_at": 1797962809,
+      "ran_at": 1797966414,
       "since": 1797627900,
       "slot": 1797627900
     }
@@ -165,7 +161,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797962809
+    "saved_at": 1797966414
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-22",
