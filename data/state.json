@@ -1,13 +1,74 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797970024
+    "last_run_utc": 1797973633
   },
   "floor_pending_replies": [],
   "jump_delivery": {
     "week": {
       "detector": "a4f636895fc6",
       "events": {
+        "binance:BTC/USDT|1797973200": {
+          "asset": "binance:BTC/USDT",
+          "body": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT +3.48% \u00b7 7.3\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 16 days (then 7.3\u00d7\u03c3)\n\ud83d\udd50 <b>22.12.2026 20:00 UTC</b> \u00b7 next close in 24h",
+          "context": "",
+          "ever": [
+            "jump:binance:BTC/USDT:hour:1797969600"
+          ],
+          "form": "push",
+          "hour": 1797969600,
+          "members": {
+            "jump:binance:BTC/USDT:hour:1797969600": [
+              0.03484785572249472,
+              0.004753575369333342
+            ]
+          },
+          "message": 247,
+          "peak": "jump:binance:BTC/USDT:hour:1797969600",
+          "ping_at": 1797973634,
+          "placed_at": 1797973634,
+          "row": {
+            "asset_id": "binance:BTC/USDT",
+            "basis": "jump",
+            "block": "crypto",
+            "channel": "push",
+            "check_utc": 1798059600,
+            "day_r": 0.043590696989402,
+            "event_start": 1797973200,
+            "found_utc": 1797973200,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1797969600,
+            "now_utc": 1797973634,
+            "overnight": false,
+            "r": 0.03484785572249472,
+            "reading": "hour",
+            "reading_id": "jump:binance:BTC/USDT:hour:1797969600",
+            "record_start": 1359680400,
+            "sigma": 0.004753575369333342,
+            "sigma_day": 0.025868939124574653,
+            "sigma_lt": 0.004753575369333342,
+            "since_utc": 1796558400,
+            "since_z": 7.3226653607651455,
+            "template": "crypto_24_7",
+            "ticker": "BTC/USDT",
+            "tier": "high",
+            "word": "high",
+            "young": false,
+            "z": 7.330872662145652
+          },
+          "seen": 1797973634,
+          "shown": [
+            "high",
+            7.3,
+            1797969600,
+            3.48
+          ],
+          "size": 7.330872662145652,
+          "start": 1797973200,
+          "tier": "high",
+          "was": null
+        },
         "yahoo:ZS=F|1797818400": {
           "asset": "yahoo:ZS=F",
           "body": "\u2b1c <b>Soybeans</b> \u00b7 CBOT +1.21% \u00b7 5.4\u00d7\u03c3",
@@ -40,7 +101,7 @@
             "gap_kind": null,
             "held": 1.1761645845340463,
             "hour_utc": 1797814800,
-            "now_utc": 1797970026,
+            "now_utc": 1797973634,
             "overnight": false,
             "r": 0.012078853264776361,
             "reading": "hour",
@@ -58,7 +119,7 @@
             "young": false,
             "z": 5.4330734502891715
           },
-          "seen": 1797970026,
+          "seen": 1797973634,
           "shown": [
             "noticeable",
             5.4,
@@ -100,9 +161,9 @@
             "event_start": 1797955200,
             "found_utc": 1797955200,
             "gap_kind": null,
-            "held": null,
+            "held": 1.3991130060681907,
             "hour_utc": 1797951600,
-            "now_utc": 1797970026,
+            "now_utc": 1797973634,
             "overnight": false,
             "r": -0.010370898157923194,
             "reading": "hour",
@@ -120,7 +181,7 @@
             "young": false,
             "z": -4.675803421808962
           },
-          "seen": 1797970026,
+          "seen": 1797973634,
           "shown": [
             "noticeable",
             4.7,
@@ -137,18 +198,22 @@
         "246": {
           "first": "\u2b1c <b>Soybeans</b> \u00b7 CBOT -1.04% \u00b7 4.7\u00d7\u03c3",
           "hash": "3b156c19cf2d9d0b"
+        },
+        "247": {
+          "first": "\ud83d\udfe8 <b>Bitcoin</b> \u00b7 BTC/USDT +3.48% \u00b7 7.3\u00d7\u03c3",
+          "hash": "e24fefec60d5d9e6"
         }
       },
       "note": {
         "hashes": [
-          "1bfdbf91dd41797e"
+          "a1f2fcd6c51b4f16"
         ],
         "ids": [
           244
         ]
       },
       "orphans": [],
-      "ran_at": 1797970026,
+      "ran_at": 1797973634,
       "since": 1797627900,
       "slot": 1797627900
     }
@@ -156,12 +221,13 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      246
+      246,
+      247
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797970026
+    "saved_at": 1797973634
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-22",
