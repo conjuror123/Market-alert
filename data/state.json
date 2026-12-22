@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1797966414
+    "last_run_utc": 1797970024
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 1.1761645845340463,
             "hour_utc": 1797814800,
-            "now_utc": 1797966414,
+            "now_utc": 1797970026,
             "overnight": false,
             "r": 0.012078853264776361,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": 5.4330734502891715
           },
-          "seen": 1797966414,
+          "seen": 1797970026,
           "shown": [
             "noticeable",
             5.4,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1797951600,
-            "now_utc": 1797966414,
+            "now_utc": 1797970026,
             "overnight": false,
             "r": -0.010370898157923194,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -4.675803421808962
           },
-          "seen": 1797966414,
+          "seen": 1797970026,
           "shown": [
             "noticeable",
             4.7,
@@ -141,14 +141,14 @@
       },
       "note": {
         "hashes": [
-          "44c44b907709fdc4"
+          "1bfdbf91dd41797e"
         ],
         "ids": [
           244
         ]
       },
       "orphans": [],
-      "ran_at": 1797966414,
+      "ran_at": 1797970026,
       "since": 1797627900,
       "slot": 1797627900
     }
@@ -161,7 +161,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1797966414
+    "saved_at": 1797970026
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-22",
