@@ -19,7 +19,6 @@ binance:ATOM/USDT,1791590400,close,real,binance,"coinbase,kraken","coinbase,krak
 binance:ATOM/USDT,1791612000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046286,"-0.047267,-0.045336",1791853608
 binance:ATOM/USDT,1791666000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.035127,"-0.033020,-0.036961",1791853608
 binance:ATOM/USDT,1791723600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.031637,"0.032330,0.032224",1791853608
-binance:AVAX/USDT,1790287200,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.033872,"-0.033489,-0.032939",1791850009
 binance:AVAX/USDT,1790661600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.033227,"0.033519,0.033804",1791850009
 binance:AVAX/USDT,1790665200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.041983,"0.041645,0.041561",1791850009
 binance:AVAX/USDT,1790964000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.042328,"-0.042328,-0.042048",1791850009
@@ -914,7 +913,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796853983
-yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1797977191
+yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1798063592
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZC=F,1797814800,close,real,yahoo,"marketwatch,ft",marketwatch,0.011775,"0.011775,",1798056391
