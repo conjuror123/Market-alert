@@ -801,7 +801,6 @@ twelvedata:USD/TRY,1788501600,close,not_real,sifting,yahoo,,-0.000913,0.000058,1
 twelvedata:USD/TRY,1788523200,close,not_real,sifting,dukascopy,,0.001762,-0.000000,1791362566
 twelvedata:USD/TRY,1789675200,close,not_real,sifting,yahoo,,0.001225,-0.003718,1791114096
 twelvedata:USD/TRY,1790276400,close,not_real,sifting,yahoo,,0.000945,0.000008,1791114096
-twelvedata:USD/TRY,1790283600,close,real,sifting,yahoo,,0.001226,0.001525,1791114096
 twelvedata:USD/TRY,1790884800,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",0.001313,"0.000542,0.000901",1791590777
 twelvedata:USD/TRY,1791489600,close,real,sifting,"yahoo,marketwatch,wallstreetcn","yahoo,marketwatch,wallstreetcn",0.000987,"0.000880,0.000758,0.000668",1791850009
 twelvedata:USD/TRY,1791493200,close,real,sifting,"yahoo,marketwatch,wallstreetcn","yahoo,marketwatch,wallstreetcn",0.001528,"0.000260,0.001396,0.000408",1791850009
