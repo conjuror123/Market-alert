@@ -155,7 +155,6 @@ binance:LTC/USDT,1490886000,close,not_real,binance,coinbase,,0.054905,-0.028352,
 binance:LTC/USDT,1497261600,close,not_real,binance,coinbase,,-0.231494,-0.075308,1791349334
 binance:LTC/USDT,1497265200,close,not_real,binance,coinbase,,0.129114,-0.000343,1791349334
 binance:LTC/USDT,1584021600,close,not_real,binance,coinbase,,0.051859,0.016311,1791349334
-binance:LTC/USDT,1790269200,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.035245,"-0.034789,-0.035948",1791850009
 binance:LTC/USDT,1790373600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029076,"0.028869,0.029209",1791850009
 binance:LTC/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036304,"-0.036166,-0.037620",1791850009
 binance:LTC/USDT,1791849600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.023028,"-0.022858,-0.023226",1791853608
