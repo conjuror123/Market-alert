@@ -93157,6 +93157,7 @@
 {"actual": "", "country": "USD", "date": "2026-12-23T13:30:00+00:00", "forecast": "-0.7%", "impact": "Low", "previous": "0.2%", "title": "Durable Goods Orders m/m"}
 {"actual": "", "country": "USD", "date": "2026-12-23T13:30:00+00:00", "forecast": "0.3%", "impact": "Low", "previous": "0.7%", "title": "Personal Income m/m"}
 {"actual": "", "country": "USD", "date": "2026-12-23T13:30:00+00:00", "forecast": "0.3%", "impact": "Low", "previous": "0.3%", "title": "Personal Spending m/m"}
+{"actual": "", "country": "USD", "date": "2026-12-23T13:30:00+00:00", "forecast": "190K", "impact": "Low", "previous": "181K", "title": "Unemployment Claims"}
 {"actual": "", "country": "USD", "date": "2026-12-23T15:00:00+00:00", "forecast": "655K", "impact": "Low", "previous": "701K", "title": "New Home Sales"}
 {"actual": "", "country": "USD", "date": "2026-12-23T15:30:00+00:00", "forecast": "-0.9M", "impact": "Low", "previous": "-2.1M", "title": "Crude Oil Inventories"}
 {"actual": "", "country": "USD", "date": "2026-12-23T17:00:00+00:00", "forecast": "-100B", "impact": "Low", "previous": "-55B", "title": "Natural Gas Storage"}
@@ -93164,6 +93165,7 @@
 {"actual": "", "country": "JPY", "date": "2026-12-23T23:50:00+00:00", "forecast": "4.0%", "impact": "Low", "previous": "4.2%", "title": "SPPI y/y"}
 {"actual": "", "country": "JPY", "date": "2026-12-24T01:05:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "BOJ Gov Ueda Speaks"}
 {"actual": "", "country": "EUR", "date": "2026-12-24T07:02:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "German Bank Holiday"}
+{"actual": "", "country": "CNY", "date": "2026-12-24T07:02:00+00:00", "forecast": "", "impact": "Low", "previous": "-2.4%", "title": "Foreign Direct Investment ytd/y"}
 {"actual": "", "country": "USD", "date": "2026-12-24T13:30:00+00:00", "forecast": "190K", "impact": "Low", "previous": "181K", "title": "Unemployment Claims"}
 {"actual": "", "country": "USD", "date": "2026-12-24T15:30:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Natural Gas Storage"}
 {"actual": "", "country": "NZD", "date": "2026-12-24T20:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Bank Holiday"}
