@@ -141,7 +141,6 @@ binance:FIL/USDT,1791223200,close,real,binance,"coinbase,kraken","coinbase,krake
 binance:FIL/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.088199,"-0.087568,-0.089755",1791853608
 binance:FIL/USDT,1791597600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.064641,"0.065260,0.065568",1791853608
 binance:FIL/USDT,1791748800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.048666,"0.050119,0.045835",1791853608
-binance:LINK/USDT,1790323200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.030208,"0.030356,0.029880",1791850009
 binance:LINK/USDT,1790596800,close,real,binance,"coinbase,kraken","coinbase,kraken",0.047230,"0.047689,0.048442",1791850009
 binance:LINK/USDT,1790604000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036519,"-0.037633,-0.037292",1791850009
 binance:LINK/USDT,1790611200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.056246,"0.055626,0.057032",1791850009
