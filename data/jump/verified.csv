@@ -415,7 +415,6 @@ twelvedata:JMBS,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo
 twelvedata:JMBS,1790949600,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",-0.004356,"-0.004356,-0.004356,-0.004356",1791583607
 twelvedata:JMBS,1791295200,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.004027,"0.004028,0.004027,0.004027",1791839250
 twelvedata:JMBS,1791378000,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.004519,"0.004519,0.002614,0.004519",1791839250
-twelvedata:JNK,1790341200,close,real,tiingo,yahoo,,-0.002880,-0.001174,1791114096
 twelvedata:JNK,1790859600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.003421,"-0.002282,-0.002282,-0.002282,-0.002282",1791576441
 twelvedata:LEMB,1790686800,close,real,sina,yahoo,,0.003435,0.003435,1791114096
 twelvedata:LQD,1614780000,close,overnight,tiingo,alpaca,,-0.006086,-0.005242,1791362492
