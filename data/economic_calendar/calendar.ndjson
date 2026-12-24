@@ -93164,6 +93164,7 @@
 {"actual": "", "country": "CAD", "date": "2026-12-23T18:30:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "BOC Summary of Deliberations"}
 {"actual": "", "country": "JPY", "date": "2026-12-23T23:50:00+00:00", "forecast": "4.0%", "impact": "Low", "previous": "4.2%", "title": "SPPI y/y"}
 {"actual": "", "country": "JPY", "date": "2026-12-24T01:05:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "BOJ Gov Ueda Speaks"}
+{"actual": "", "country": "JPY", "date": "2026-12-24T03:44:00+00:00", "forecast": "", "impact": "High", "previous": "", "title": "BOJ Gov Ueda Speaks"}
 {"actual": "", "country": "EUR", "date": "2026-12-24T07:02:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "German Bank Holiday"}
 {"actual": "", "country": "CNY", "date": "2026-12-24T07:02:00+00:00", "forecast": "", "impact": "Low", "previous": "-2.4%", "title": "Foreign Direct Investment ytd/y"}
 {"actual": "", "country": "USD", "date": "2026-12-24T13:30:00+00:00", "forecast": "190K", "impact": "Low", "previous": "181K", "title": "Unemployment Claims"}
@@ -93176,6 +93177,7 @@
 {"actual": "", "country": "CHF", "date": "2026-12-25T07:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Bank Holiday"}
 {"actual": "", "country": "EUR", "date": "2026-12-25T07:01:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "French Bank Holiday"}
 {"actual": "", "country": "EUR", "date": "2026-12-25T07:02:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "German Bank Holiday"}
+{"actual": "", "country": "CNY", "date": "2026-12-25T07:02:00+00:00", "forecast": "", "impact": "Low", "previous": "-2.4%", "title": "Foreign Direct Investment ytd/y"}
 {"actual": "", "country": "EUR", "date": "2026-12-25T07:03:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Italian Bank Holiday"}
 {"actual": "", "country": "GBP", "date": "2026-12-25T08:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Bank Holiday"}
 {"actual": "", "country": "CAD", "date": "2026-12-25T13:00:00+00:00", "forecast": "", "impact": "Low", "previous": "", "title": "Bank Holiday"}
