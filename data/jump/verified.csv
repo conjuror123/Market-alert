@@ -152,7 +152,6 @@ binance:LTC/USDT,1490886000,close,not_real,binance,coinbase,,0.054905,-0.028352,
 binance:LTC/USDT,1497261600,close,not_real,binance,coinbase,,-0.231494,-0.075308,1791349334
 binance:LTC/USDT,1497265200,close,not_real,binance,coinbase,,0.129114,-0.000343,1791349334
 binance:LTC/USDT,1584021600,close,not_real,binance,coinbase,,0.051859,0.016311,1791349334
-binance:LTC/USDT,1790373600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.029076,"0.028869,0.029209",1791850009
 binance:LTC/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036304,"-0.036166,-0.037620",1791850009
 binance:LTC/USDT,1791849600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.023028,"-0.022858,-0.023226",1791853608
 binance:LTC/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.025645,"0.026051,0.026337",1791857220
@@ -910,7 +909,7 @@ yahoo:ZB=F,1794319200,close,real,yahoo,marketwatch,marketwatch,-0.004655,-0.0046
 yahoo:ZB=F,1794492000,close,real,yahoo,marketwatch,marketwatch,-0.004692,-0.004692,1795212380
 yahoo:ZB=F,1795186800,close,real,yahoo,"sina,marketwatch","sina,marketwatch",0.004957,"0.005495,0.004957",1795817178
 yahoo:ZB=F,1796137200,close,real,yahoo,"sina,marketwatch","sina,marketwatch",-0.005013,"-0.005422,-0.005013",1796853983
-yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1798063592
+yahoo:ZB=F,1797462000,open,real,yahoo,marketwatch,marketwatch,-0.002327,-0.002327,1798149985
 yahoo:ZC=F,1791561600,close,real,yahoo,"marketwatch,ft","marketwatch,ft",-0.065101,"-0.065101,-0.065631",1792177575
 yahoo:ZC=F,1794330000,close,real,yahoo,"marketwatch,ft","marketwatch,ft",0.024624,"0.024624,0.026131",1795032379
 yahoo:ZC=F,1797814800,close,real,yahoo,"marketwatch,ft",marketwatch,0.011775,"0.011775,",1798142786
