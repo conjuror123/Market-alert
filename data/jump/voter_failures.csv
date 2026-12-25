@@ -1,1 +1,2 @@
 source,ticker,since_utc,last_utc,error,told_utc
+sina,000300.SS,1798182385,1798182385,sh000300: Sina's answer is not JSON,
