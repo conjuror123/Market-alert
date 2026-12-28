@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798470423
+    "last_run_utc": 1798474015
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "yahoo:CT=F|1798466400": {
           "asset": "yahoo:CT=F",
-          "body": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.56% \u00b7 7.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 13 months (then 7.4\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 13:00 UTC</b> \u00b7 close in 6h\n\u270f\ufe0f 7.4\u00d7\u03c3 \ud83d\udfe8 \u2192 7.7\u00d7\u03c3 \ud83d\udfe8 corrected",
+          "body": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.56% \u00b7 7.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 13 months (then 7.4\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 13:00 UTC</b> \u00b7 close in 5h\n\u270f\ufe0f 7.4\u00d7\u03c3 \ud83d\udfe8 \u2192 7.7\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:CT=F:hour:1798462800"
@@ -21,7 +21,7 @@
           "members": {
             "jump:yahoo:CT=F:hour:1798462800": [
               -0.02561253986901696,
-              0.003342269505459075
+              0.0033422946208717125
             ]
           },
           "message": 252,
@@ -40,15 +40,15 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798462800,
-            "now_utc": 1798470424,
+            "now_utc": 1798474017,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
             "reading_id": "jump:yahoo:CT=F:hour:1798462800",
             "record_start": 1514858400,
-            "sigma": 0.003342269505459075,
-            "sigma_day": 0.012515563087955726,
-            "sigma_lt": 0.003342269505459075,
+            "sigma": 0.0033422946208717125,
+            "sigma_day": 0.012515563087955728,
+            "sigma_lt": 0.0033422946208717125,
             "since_utc": 1763139600,
             "since_z": -7.405713282043362,
             "template": "ice_cotton",
@@ -56,16 +56,16 @@
             "tier": "high",
             "word": "high",
             "young": false,
-            "z": -7.663218010152346
+            "z": -7.663160425497405
           },
-          "seen": 1798470424,
+          "seen": 1798474017,
           "shown": [
             "high",
             7.7,
             1798462800,
             -2.56
           ],
-          "size": 7.663218010152346,
+          "size": 7.663160425497405,
           "start": 1798466400,
           "struck": false,
           "tier": "high",
@@ -78,7 +78,7 @@
         },
         "yahoo:ZS=F|1798423200": {
           "asset": "yahoo:ZS=F",
-          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 6h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
+          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 5h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:ZS=F:hour:1798419600"
@@ -108,7 +108,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798419600,
-            "now_utc": 1798470424,
+            "now_utc": 1798474017,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -126,7 +126,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798470424,
+          "seen": 1798474017,
           "shown": [
             "high",
             8.6,
@@ -148,11 +148,11 @@
       "messages": {
         "251": {
           "first": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3",
-          "hash": "a9303134d02fc52f"
+          "hash": "f926b113fb7283bd"
         },
         "252": {
           "first": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.56% \u00b7 7.7\u00d7\u03c3",
-          "hash": "642dcc8f97c69d04"
+          "hash": "84826a70033d69a7"
         }
       },
       "note": {
@@ -164,7 +164,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798470424,
+      "ran_at": 1798474017,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -179,7 +179,7 @@
     "recheck": {
       "251": 1798546026
     },
-    "saved_at": 1798470424
+    "saved_at": 1798474017
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-28",
