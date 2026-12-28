@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798423609
+    "last_run_utc": 1798427221
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,16 +10,17 @@
       "events": {
         "yahoo:ZS=F|1798423200": {
           "asset": "yahoo:ZS=F",
-          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.88% \u00b7 8.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 19h",
+          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 18h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:ZS=F:hour:1798419600"
           ],
           "form": "push",
           "hour": 1798419600,
+          "kept": false,
           "members": {
             "jump:yahoo:ZS=F:hour:1798419600": [
-              -0.018784536519855427,
+              -0.01918381781883146,
               0.0022365547085633937
             ]
           },
@@ -33,15 +34,15 @@
             "block": "agriculture",
             "channel": "push",
             "check_utc": 1798491600,
-            "day_r": -0.018980403722518607,
+            "day_r": -0.01937968502149464,
             "event_start": 1798423200,
             "found_utc": 1798423200,
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798419600,
-            "now_utc": 1798423610,
+            "now_utc": 1798427222,
             "overnight": false,
-            "r": -0.018784536519855427,
+            "r": -0.01918381781883146,
             "reading": "hour",
             "reading_id": "jump:yahoo:ZS=F:hour:1798419600",
             "record_start": 1521676800,
@@ -55,25 +56,31 @@
             "tier": "high",
             "word": "high",
             "young": false,
-            "z": -8.398871911307413
+            "z": -8.57739707657489
           },
-          "seen": 1798423610,
+          "seen": 1798427222,
           "shown": [
+            "high",
+            8.6,
+            1798419600,
+            -1.92
+          ],
+          "size": 8.57739707657489,
+          "start": 1798423200,
+          "struck": false,
+          "tier": "high",
+          "was": [
             "high",
             8.4,
             1798419600,
             -1.88
-          ],
-          "size": 8.398871911307413,
-          "start": 1798423200,
-          "tier": "high",
-          "was": null
+          ]
         }
       },
       "messages": {
         "251": {
-          "first": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.88% \u00b7 8.4\u00d7\u03c3",
-          "hash": "38845180a5c82624"
+          "first": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3",
+          "hash": "a45488e31f45312b"
         }
       },
       "note": {
@@ -85,7 +92,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798423610,
+      "ran_at": 1798427222,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -93,13 +100,12 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      250,
       251
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1798423610
+    "saved_at": 1798427222
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-28",
