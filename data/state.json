@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798430798
+    "last_run_utc": 1798434413
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "yahoo:ZS=F|1798423200": {
           "asset": "yahoo:ZS=F",
-          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 17h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
+          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 16h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:ZS=F:hour:1798419600"
@@ -21,7 +21,7 @@
           "members": {
             "jump:yahoo:ZS=F:hour:1798419600": [
               -0.01918381781883146,
-              0.0022365547085633937
+              0.0022364254740956566
             ]
           },
           "message": 251,
@@ -40,15 +40,15 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798419600,
-            "now_utc": 1798430798,
+            "now_utc": 1798434414,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
             "reading_id": "jump:yahoo:ZS=F:hour:1798419600",
             "record_start": 1521676800,
-            "sigma": 0.0022365547085633937,
+            "sigma": 0.0022364254740956566,
             "sigma_day": 0.00936503321494264,
-            "sigma_lt": 0.0022365547085633937,
+            "sigma_lt": 0.0022364254740956566,
             "since_utc": 1791561600,
             "since_z": -8.340037840212887,
             "template": "cbot_grains",
@@ -56,16 +56,16 @@
             "tier": "high",
             "word": "high",
             "young": false,
-            "z": -8.57739707657489
+            "z": -8.57789273152007
           },
-          "seen": 1798430798,
+          "seen": 1798434414,
           "shown": [
             "high",
             8.6,
             1798419600,
             -1.92
           ],
-          "size": 8.57739707657489,
+          "size": 8.57789273152007,
           "start": 1798423200,
           "struck": false,
           "tier": "high",
@@ -80,7 +80,7 @@
       "messages": {
         "251": {
           "first": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3",
-          "hash": "df71c7e2ed6c7fab"
+          "hash": "cf0a28434dbf05c5"
         }
       },
       "note": {
@@ -92,7 +92,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798430798,
+      "ran_at": 1798434414,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -105,7 +105,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1798430798
+    "saved_at": 1798434414
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-28",
