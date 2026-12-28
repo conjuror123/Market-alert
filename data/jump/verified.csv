@@ -141,7 +141,6 @@ binance:LTC/USDT,1584021600,close,not_real,binance,coinbase,,0.051859,0.016311,1
 binance:LTC/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.036304,"-0.036166,-0.037620",1791850009
 binance:LTC/USDT,1791849600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.023028,"-0.022858,-0.023226",1791853608
 binance:LTC/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.025645,"0.026051,0.026337",1791857220
-binance:POL/USDT,1790683200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.038908,"0.039749,0.037210",1791853608
 binance:POL/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.053234,"-0.053568,-0.053234",1791853608
 binance:POL/USDT,1791853200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.032147,"0.030258,0.030261",1791857220
 binance:SOL/USDT,1791471600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.035736,"-0.035488,-0.035857,-0.035577,-0.036200,-0.036187,-0.035816",1793923585
@@ -677,7 +676,6 @@ twelvedata:USD/MXN,1583730000,close,not_real,sifting,dukascopy,,0.009221,0.00168
 twelvedata:USD/MXN,1606168800,close,not_real,sifting,dukascopy,,0.026904,-0.000241,1791362566
 twelvedata:USD/MXN,1606172400,close,not_real,sifting,dukascopy,,-0.030107,-0.002489,1791362566
 twelvedata:USD/MXN,1772402400,open,not_real,sifting,yahoo,,0.007080,0.003323,1791114096
-twelvedata:USD/MXN,1790683200,close,real,sifting,yahoo,,0.003550,0.003955,1791114096
 twelvedata:USD/MXN,1790694000,close,real,sifting,yahoo,,0.003703,0.003398,1791114096
 twelvedata:USD/MXN,1790697600,close,real,sifting,yahoo,,0.003894,0.003338,1791114096
 twelvedata:USD/MXN,1790766000,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",0.003945,"0.003773,0.003827",1791515214
