@@ -897,6 +897,7 @@ yahoo:ZS=F,1795100400,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010886,"-
 yahoo:ZS=F,1795788000,close,real,yahoo,"marketwatch,ft",marketwatch,0.010700,"0.010502,",1796414776
 yahoo:ZS=F,1797814800,close,real,yahoo,"marketwatch,ft",marketwatch,0.012079,"0.012079,",1798229188
 yahoo:ZS=F,1797951600,close,real,yahoo,"marketwatch,ft",marketwatch,-0.010371,"-0.010371,",1798229188
+yahoo:ZS=F,1798419600,close,uncertain,yahoo,"marketwatch,ft",,-0.018785,",",1798423588
 yahoo:ZT=F,1791979200,close,real,yahoo,marketwatch,marketwatch,-0.003072,-0.003072,1792703168
 yahoo:ZT=F,1791982800,close,real,yahoo,marketwatch,marketwatch,0.000884,0.000884,1792703168
 yahoo:ZT=F,1792069200,close,real,yahoo,marketwatch,marketwatch,0.000766,0.000728,1792789570
