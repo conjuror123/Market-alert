@@ -383,7 +383,6 @@ twelvedata:IHI,1626699600,open,not_real,alpaca,alpaca,,1.791049,-0.007237,179136
 twelvedata:ITB,1625749200,close,overnight,sina,alpaca,,-0.033545,-0.023517,1791362492
 twelvedata:IWM,1793890800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.016632,"-0.016722,-0.016722,-0.016722,-0.016722",1794603985
 twelvedata:IWM,1795442400,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.036170,"0.034513,0.034513,0.026912,0.034534",1796159193
-twelvedata:JMBS,1790704800,close,real,sina,yahoo,,0.004717,0.004717,1791114096
 twelvedata:JMBS,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.004256,"0.004256,0.004256,0.004256",1791583607
 twelvedata:JMBS,1790949600,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",-0.004356,"-0.004356,-0.004356,-0.004356",1791583607
 twelvedata:JMBS,1791295200,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.004027,"0.004028,0.004027,0.004027",1791839250
@@ -479,7 +478,6 @@ twelvedata:SOYB,1791561600,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo
 twelvedata:SOYB,1791565200,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.010260,"0.010260,0.010260,0.010260",1791839250
 twelvedata:SPIB,1790866800,close,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.002176,"0.002177,0.002177,0.002177,0.002177",1791587166
 twelvedata:SPIB,1791475200,close,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.002014,"0.001549,0.001549,0.001549,0.001549",1791839250
-twelvedata:SPMB,1790704800,close,real,yahoo,sina,,0.003319,0.003319,1791114096
 twelvedata:SPMB,1790866800,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",0.003794,"0.003794,0.003794,0.003794",1791583607
 twelvedata:SPMB,1790949600,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.004397,"-0.004397,-0.004397,-0.004397",1791583607
 twelvedata:SPMB,1791378000,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",0.003817,"0.003817,0.001907,0.003817",1791839250
@@ -772,7 +770,6 @@ twelvedata:VGIT,1790866800,close,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip"
 twelvedata:VGLT,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.005713,"0.005713,0.005713,0.005713",1791583607
 twelvedata:VGLT,1791475200,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.006013,"0.006013,0.006013,0.006013",1791839250
 twelvedata:VHT,1791550800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.013850,"0.013850,0.011937,0.013850",1791839250
-twelvedata:VMBS,1790704800,close,real,alpaca,yahoo,,0.003718,0.003718,1791114096
 twelvedata:VMBS,1790866800,close,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.004628,"0.004628,0.004741,0.004741,0.004741",1791583607
 twelvedata:VMBS,1790949600,close,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.003600,"-0.003938,-0.003938,-0.003938,-0.003938",1791583607
 twelvedata:VMBS,1791295200,close,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.003503,"0.003726,0.003726,0.003726,0.003726",1791839250
