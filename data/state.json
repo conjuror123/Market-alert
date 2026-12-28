@@ -1,16 +1,77 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798463199
+    "last_run_utc": 1798466829
   },
   "floor_pending_replies": [],
   "jump_delivery": {
     "week": {
       "detector": "a4f636895fc6",
       "events": {
+        "yahoo:CT=F|1798466400": {
+          "asset": "yahoo:CT=F",
+          "body": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.48% \u00b7 7.4\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 17 days (then 7.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 13:00 UTC</b> \u00b7 close in 7h",
+          "context": "",
+          "ever": [
+            "jump:yahoo:CT=F:hour:1798462800"
+          ],
+          "form": "push",
+          "hour": 1798462800,
+          "members": {
+            "jump:yahoo:CT=F:hour:1798462800": [
+              -0.024787412310773787,
+              0.003342269505459075
+            ]
+          },
+          "message": 252,
+          "peak": "jump:yahoo:CT=F:hour:1798462800",
+          "ping_at": 1798466830,
+          "placed_at": 1798466830,
+          "row": {
+            "asset_id": "yahoo:CT=F",
+            "basis": "jump",
+            "block": "agriculture",
+            "channel": "push",
+            "check_utc": 1798491600,
+            "day_r": -0.024787412310773787,
+            "event_start": 1798466400,
+            "found_utc": 1798466400,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1798462800,
+            "now_utc": 1798466830,
+            "overnight": false,
+            "r": -0.024787412310773787,
+            "reading": "hour",
+            "reading_id": "jump:yahoo:CT=F:hour:1798462800",
+            "record_start": 1514858400,
+            "sigma": 0.003342269505459075,
+            "sigma_day": 0.012515563087955726,
+            "sigma_lt": 0.003342269505459075,
+            "since_utc": 1796954400,
+            "since_z": -7.26435539390765,
+            "template": "ice_cotton",
+            "ticker": "CT=F",
+            "tier": "high",
+            "word": "high",
+            "young": false,
+            "z": -7.416341581756774
+          },
+          "seen": 1798466830,
+          "shown": [
+            "high",
+            7.4,
+            1798462800,
+            -2.48
+          ],
+          "size": 7.416341581756774,
+          "start": 1798466400,
+          "tier": "high",
+          "was": null
+        },
         "yahoo:ZS=F|1798423200": {
           "asset": "yahoo:ZS=F",
-          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 8h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
+          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 7h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:ZS=F:hour:1798419600"
@@ -40,7 +101,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798419600,
-            "now_utc": 1798463199,
+            "now_utc": 1798466830,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -58,7 +119,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798463199,
+          "seen": 1798466830,
           "shown": [
             "high",
             8.6,
@@ -80,7 +141,11 @@
       "messages": {
         "251": {
           "first": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3",
-          "hash": "0f217c6a785076ab"
+          "hash": "7d2e9993b4c36a27"
+        },
+        "252": {
+          "first": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.48% \u00b7 7.4\u00d7\u03c3",
+          "hash": "e29b0a9b14eb3d86"
         }
       },
       "note": {
@@ -92,7 +157,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798463199,
+      "ran_at": 1798466830,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -100,14 +165,15 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      251
+      251,
+      252
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {
       "251": 1798546026
     },
-    "saved_at": 1798463199
+    "saved_at": 1798466830
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-28",
