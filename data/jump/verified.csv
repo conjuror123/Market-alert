@@ -1,12 +1,10 @@
 asset_id,hour_utc,check,verdict,provider,verifier,seen,stored_move,verifier_move,checked_utc
 binance:AAVE/USDT,1790913600,close,real,binance,"coinbase,kraken","coinbase,kraken",0.053498,"0.053411,0.053596",1791853608
 binance:AAVE/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.046250,"-0.046115,-0.047397",1791853608
-binance:ADA/USDT,1790694000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.031032,"-0.031120,-0.032456",1791850009
 binance:ADA/USDT,1790964000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.043707,"-0.043841,-0.042919",1791850009
 binance:ADA/USDT,1791151200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.034152,"0.033886,0.034879",1791850009
 binance:ADA/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.066399,"-0.065831,-0.066476",1791850009
 binance:ADA/USDT,1791594000,close,real,binance,"coinbase,kraken","coinbase,kraken",0.035740,"0.035689,0.036780",1791850009
-binance:ATOM/USDT,1790694000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.027882,"-0.026826,-0.026895",1791853608
 binance:ATOM/USDT,1790964000,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.044319,"-0.042353,-0.043327",1791853608
 binance:ATOM/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.073811,"-0.071948,-0.073102",1791853608
 binance:ATOM/USDT,1791529200,close,real,binance,"coinbase,kraken","coinbase,kraken",0.048334,"0.048973,0.049325",1791853608
@@ -674,7 +672,6 @@ twelvedata:USD/MXN,1583730000,close,not_real,sifting,dukascopy,,0.009221,0.00168
 twelvedata:USD/MXN,1606168800,close,not_real,sifting,dukascopy,,0.026904,-0.000241,1791362566
 twelvedata:USD/MXN,1606172400,close,not_real,sifting,dukascopy,,-0.030107,-0.002489,1791362566
 twelvedata:USD/MXN,1772402400,open,not_real,sifting,yahoo,,0.007080,0.003323,1791114096
-twelvedata:USD/MXN,1790694000,close,real,sifting,yahoo,,0.003703,0.003398,1791114096
 twelvedata:USD/MXN,1790697600,close,real,sifting,yahoo,,0.003894,0.003338,1791114096
 twelvedata:USD/MXN,1790766000,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",0.003945,"0.003773,0.003827",1791515214
 twelvedata:USD/MXN,1790769600,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",-0.008564,"-0.007982,-0.007775",1791515214
