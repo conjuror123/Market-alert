@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798459625
+    "last_run_utc": 1798463199
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "yahoo:ZS=F|1798423200": {
           "asset": "yahoo:ZS=F",
-          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 9h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
+          "body": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 2 months (then 8.3\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 01:00 UTC</b> \u00b7 next close in 8h\n\u270f\ufe0f 8.4\u00d7\u03c3 \ud83d\udfe8 \u2192 8.6\u00d7\u03c3 \ud83d\udfe8 corrected",
           "context": "",
           "ever": [
             "jump:yahoo:ZS=F:hour:1798419600"
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798419600,
-            "now_utc": 1798459626,
+            "now_utc": 1798463199,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798459626,
+          "seen": 1798463199,
           "shown": [
             "high",
             8.6,
@@ -80,7 +80,7 @@
       "messages": {
         "251": {
           "first": "\ud83d\udfe8 <b>Soybeans</b> \u00b7 CBOT -1.92% \u00b7 8.6\u00d7\u03c3",
-          "hash": "92df76c860816ba5"
+          "hash": "0f217c6a785076ab"
         }
       },
       "note": {
@@ -92,7 +92,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798459626,
+      "ran_at": 1798463199,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -107,7 +107,7 @@
     "recheck": {
       "251": 1798546026
     },
-    "saved_at": 1798459626
+    "saved_at": 1798463199
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-28",
