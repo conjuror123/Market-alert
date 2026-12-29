@@ -358,6 +358,7 @@ twelvedata:GBP/USD,1791982800,close,real,sifting,"yahoo,marketwatch,wallstreetcn
 twelvedata:GBP/USD,1794322800,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.002995,"-0.002925,-0.003145,-0.002846,-0.003006,-0.002927",1795046806
 twelvedata:GBP/USD,1795622400,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",0.003310,"0.003349,0.003211,0.003593,0.003321,0.003004",1796342777
 twelvedata:GBP/USD,1796911200,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.003638,"-0.003751,-0.003545,-0.003622,-0.003611,-0.004037",1797638767
+twelvedata:GBP/USD,1798560000,close,real,sifting,"yahoo,marketwatch,wallstreetcn,tiingo,twelvedata","yahoo,marketwatch,wallstreetcn,tiingo,twelvedata",-0.002610,"-0.002603,-0.002587,-0.002587,-0.002618,-0.002508",1798564003
 twelvedata:GIGB,1790794800,close,not_real,yahoo,"sina,marketwatch,alpaca_sip",,-0.003234,"0.000920,0.000920,0.000920",1791515214
 twelvedata:GLD,1628254800,close,overnight,twelvedata,alpaca,,-0.022943,-0.017987,1791362492
 twelvedata:GLD,1631797200,close,overnight,twelvedata,alpaca,,-0.023451,-0.020711,1791362492
