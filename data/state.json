@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798582014
+    "last_run_utc": 1798585593
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": "weekend",
             "held": 1.8625969555658923,
             "hour_utc": 1798506000,
-            "now_utc": 1798582015,
+            "now_utc": 1798585594,
             "overnight": true,
             "r": -0.04159973496116368,
             "reading": "weekend",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -6.616850317824839
           },
-          "seen": 1798582015,
+          "seen": 1798585594,
           "shown": [
             "high",
             6.6,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798582015,
+            "now_utc": 1798585594,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -7.663137869638801
           },
-          "seen": 1798582015,
+          "seen": 1798585594,
           "shown": [
             "high",
             7.7,
@@ -170,7 +170,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798582015,
+            "now_utc": 1798585594,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -188,7 +188,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798582015,
+          "seen": 1798585594,
           "shown": [
             "high",
             8.6,
@@ -230,7 +230,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798582015,
+      "ran_at": 1798585594,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -243,7 +243,7 @@
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1798582015
+    "saved_at": 1798585594
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-29",
