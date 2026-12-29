@@ -672,7 +672,6 @@ twelvedata:USD/MXN,1583730000,close,not_real,sifting,dukascopy,,0.009221,0.00168
 twelvedata:USD/MXN,1606168800,close,not_real,sifting,dukascopy,,0.026904,-0.000241,1791362566
 twelvedata:USD/MXN,1606172400,close,not_real,sifting,dukascopy,,-0.030107,-0.002489,1791362566
 twelvedata:USD/MXN,1772402400,open,not_real,sifting,yahoo,,0.007080,0.003323,1791114096
-twelvedata:USD/MXN,1790766000,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",0.003945,"0.003773,0.003827",1791515214
 twelvedata:USD/MXN,1790769600,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",-0.008564,"-0.007982,-0.007775",1791515214
 twelvedata:USD/MXN,1790780400,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",0.004205,"0.003516,0.004009",1791515214
 twelvedata:USD/MXN,1790838000,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",0.007467,"0.007422,0.007535",1791590777
