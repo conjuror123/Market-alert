@@ -241,6 +241,7 @@ sina:AHD,1796907600,close,real,sina,wallstreetcn,wallstreetcn,-0.013263,-0.01318
 sina:AHD,1796997600,close,real,sina,wallstreetcn,wallstreetcn,-0.014609,-0.014154,1798484793
 sina:AHD,1797210000,close,real,sina,wallstreetcn,wallstreetcn,-0.011597,-0.010507,1798484793
 sina:AHD,1797469200,close,real,sina,wallstreetcn,wallstreetcn,0.011846,0.011467,1798484793
+sina:AHD,1798506000,close,real,sina,wallstreetcn,wallstreetcn,-0.014988,-0.014281,1798509989
 sina:CAD,1791421200,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.010761,"0.014238,0.010586",1798225589
 sina:CAD,1791507600,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009480,"0.009393,0.009642",1798225589
 sina:CAD,1793710800,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009686,"0.007702,0.009714",1798484793
@@ -297,6 +298,7 @@ sina:SND,1796864400,close,real,sina,wallstreetcn,wallstreetcn,-0.025836,-0.02531
 sina:SND,1796868000,close,real,sina,wallstreetcn,wallstreetcn,0.019998,0.018149,1798484793
 sina:SND,1796950800,close,real,sina,wallstreetcn,wallstreetcn,-0.022139,-0.021866,1798484793
 sina:SND,1796983200,close,real,sina,wallstreetcn,wallstreetcn,-0.024792,-0.024792,1798484793
+sina:SND,1798506000,open,real,sina,wallstreetcn,wallstreetcn,-0.041600,-0.059090,1798509989
 twelvedata:ANGL,1790874000,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.003285,"0.003285,0.003285,0.003285",1791587166
 twelvedata:AUD/USD,1357099200,close,not_real,sifting,dukascopy,,0.007104,-0.001270,1791362566
 twelvedata:AUD/USD,1790863200,close,real,sifting,"yahoo,marketwatch","yahoo,marketwatch",-0.003646,"-0.003679,-0.003603",1791590777

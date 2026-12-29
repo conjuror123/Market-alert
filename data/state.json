@@ -1,13 +1,74 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798506422
+    "last_run_utc": 1798510012
   },
   "floor_pending_replies": [],
   "jump_delivery": {
     "week": {
       "detector": "a4f636895fc6",
       "events": {
+        "sina:SND|1798506000": {
+          "asset": "sina:SND",
+          "body": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3\n\ud83d\udcc9 Rarest weekend in 8 months of record\n\ud83d\udd50 <b>29.12.2026 01:00 UTC</b> \u00b7 next close in 19h",
+          "context": "",
+          "ever": [
+            "jump:sina:SND:weekend:1798506000"
+          ],
+          "form": "push",
+          "hour": 1798506000,
+          "members": {
+            "jump:sina:SND:weekend:1798506000": [
+              -0.04159973496116368,
+              0.006286939096853983
+            ]
+          },
+          "message": 253,
+          "peak": "jump:sina:SND:weekend:1798506000",
+          "ping_at": 1798510013,
+          "placed_at": 1798510013,
+          "row": {
+            "asset_id": "sina:SND",
+            "basis": "jump",
+            "block": "industrial_metals",
+            "channel": "push",
+            "check_utc": 1798578000,
+            "day_r": -0.04159973496116368,
+            "event_start": 1798506000,
+            "found_utc": 1798506000,
+            "gap_kind": "weekend",
+            "held": null,
+            "hour_utc": 1798506000,
+            "now_utc": 1798510013,
+            "overnight": true,
+            "r": -0.04159973496116368,
+            "reading": "weekend",
+            "reading_id": "jump:sina:SND:weekend:1798506000",
+            "record_start": 1776834000,
+            "sigma": 0.006286939096853983,
+            "sigma_day": 0.02120416902534997,
+            "sigma_lt": 0.006286939096853983,
+            "since_utc": null,
+            "since_z": null,
+            "template": "lme",
+            "ticker": "SND",
+            "tier": "high",
+            "word": "high",
+            "young": false,
+            "z": -6.616850317824839
+          },
+          "seen": 1798510013,
+          "shown": [
+            "high",
+            6.6,
+            1798506000,
+            -4.16
+          ],
+          "size": 6.616850317824839,
+          "start": 1798506000,
+          "tier": "high",
+          "was": null
+        },
         "yahoo:CT=F|1798466400": {
           "asset": "yahoo:CT=F",
           "body": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.56% \u00b7 7.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 13 months (then 7.4\u00d7\u03c3)\n\ud83d\udd50 <b>28.12.2026 13:00 UTC</b> \u00b7 close 128%\n\u270f\ufe0f 7.4\u00d7\u03c3 \ud83d\udfe8 \u2192 7.7\u00d7\u03c3 \ud83d\udfe8 corrected",
@@ -21,7 +82,7 @@
           "members": {
             "jump:yahoo:CT=F:hour:1798462800": [
               -0.02561253986901696,
-              0.0033422946208717125
+              0.003342269505459075
             ]
           },
           "message": 252,
@@ -40,15 +101,15 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798506423,
+            "now_utc": 1798510013,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
             "reading_id": "jump:yahoo:CT=F:hour:1798462800",
             "record_start": 1514858400,
-            "sigma": 0.0033422946208717125,
-            "sigma_day": 0.012515563087955728,
-            "sigma_lt": 0.0033422946208717125,
+            "sigma": 0.003342269505459075,
+            "sigma_day": 0.012515563087955726,
+            "sigma_lt": 0.003342269505459075,
             "since_utc": 1763139600,
             "since_z": -7.405713282043362,
             "template": "ice_cotton",
@@ -56,16 +117,16 @@
             "tier": "high",
             "word": "high",
             "young": false,
-            "z": -7.663160425497405
+            "z": -7.663218010152346
           },
-          "seen": 1798506423,
+          "seen": 1798510013,
           "shown": [
             "high",
             7.7,
             1798462800,
             -2.56
           ],
-          "size": 7.663160425497405,
+          "size": 7.663218010152346,
           "start": 1798466400,
           "struck": false,
           "tier": "high",
@@ -108,7 +169,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798506423,
+            "now_utc": 1798510013,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -126,7 +187,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798506423,
+          "seen": 1798510013,
           "shown": [
             "high",
             8.6,
@@ -153,6 +214,10 @@
         "252": {
           "first": "\ud83d\udfe8 <b>Cotton</b> \u00b7 ICE -2.56% \u00b7 7.7\u00d7\u03c3",
           "hash": "1ce81c2b3041157c"
+        },
+        "253": {
+          "first": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3",
+          "hash": "760ceb4db51ebb9d"
         }
       },
       "note": {
@@ -164,7 +229,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798506423,
+      "ran_at": 1798510013,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -172,14 +237,15 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      252
+      252,
+      253
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {
       "251": 1798546026
     },
-    "saved_at": 1798506423
+    "saved_at": 1798510013
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-29",
