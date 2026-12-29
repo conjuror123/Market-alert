@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798535216
+    "last_run_utc": 1798538806
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "sina:SND|1798506000": {
           "asset": "sina:SND",
-          "body": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3\n\ud83d\udcc9 Rarest weekend in 8 months of record\n\ud83d\udd50 <b>29.12.2026 01:00 UTC</b> \u00b7 next close in 12h",
+          "body": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3\n\ud83d\udcc9 Rarest weekend in 8 months of record\n\ud83d\udd50 <b>29.12.2026 01:00 UTC</b> \u00b7 next close in 11h",
           "context": "",
           "ever": [
             "jump:sina:SND:weekend:1798506000"
@@ -40,7 +40,7 @@
             "gap_kind": "weekend",
             "held": null,
             "hour_utc": 1798506000,
-            "now_utc": 1798535216,
+            "now_utc": 1798538807,
             "overnight": true,
             "r": -0.04159973496116368,
             "reading": "weekend",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -6.616850317824839
           },
-          "seen": 1798535216,
+          "seen": 1798538807,
           "shown": [
             "high",
             6.6,
@@ -102,7 +102,7 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798535216,
+            "now_utc": 1798538807,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -7.663160425497405
           },
-          "seen": 1798535216,
+          "seen": 1798538807,
           "shown": [
             "high",
             7.7,
@@ -170,7 +170,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798535216,
+            "now_utc": 1798538807,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -188,7 +188,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798535216,
+          "seen": 1798538807,
           "shown": [
             "high",
             8.6,
@@ -218,7 +218,7 @@
         },
         "253": {
           "first": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3",
-          "hash": "01782c4ac1b713dc"
+          "hash": "153db18ad4767a61"
         }
       },
       "note": {
@@ -230,7 +230,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798535216,
+      "ran_at": 1798538807,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -245,7 +245,7 @@
     "recheck": {
       "251": 1798546026
     },
-    "saved_at": 1798535216
+    "saved_at": 1798538807
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-29",
