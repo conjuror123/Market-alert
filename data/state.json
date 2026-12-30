@@ -1,13 +1,74 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798592793
+    "last_run_utc": 1798596409
   },
   "floor_pending_replies": [],
   "jump_delivery": {
     "week": {
       "detector": "a4f636895fc6",
       "events": {
+        "sina:NID|1798596000": {
+          "asset": "sina:NID",
+          "body": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME -2.18% \u00b7 7.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 8 months of record\n\ud83d\udd50 <b>30.12.2026 01:00 UTC</b> \u00b7 next close in 19h",
+          "context": "",
+          "ever": [
+            "jump:sina:NID:hour:1798592400"
+          ],
+          "form": "push",
+          "hour": 1798592400,
+          "members": {
+            "jump:sina:NID:hour:1798592400": [
+              -0.021846869775557373,
+              0.002825045499767073
+            ]
+          },
+          "message": 254,
+          "peak": "jump:sina:NID:hour:1798592400",
+          "ping_at": 1798596411,
+          "placed_at": 1798596411,
+          "row": {
+            "asset_id": "sina:NID",
+            "basis": "jump",
+            "block": "industrial_metals",
+            "channel": "push",
+            "check_utc": 1798664400,
+            "day_r": -0.021819549610541843,
+            "event_start": 1798596000,
+            "found_utc": 1798596000,
+            "gap_kind": null,
+            "held": null,
+            "hour_utc": 1798592400,
+            "now_utc": 1798596411,
+            "overnight": false,
+            "r": -0.021846869775557373,
+            "reading": "hour",
+            "reading_id": "jump:sina:NID:hour:1798592400",
+            "record_start": 1776830400,
+            "sigma": 0.002825045499767073,
+            "sigma_day": 0.012393462447728033,
+            "sigma_lt": 0.002825045499767073,
+            "since_utc": null,
+            "since_z": null,
+            "template": "lme",
+            "ticker": "NID",
+            "tier": "high",
+            "word": "high",
+            "young": false,
+            "z": -7.733280677199239
+          },
+          "seen": 1798596411,
+          "shown": [
+            "high",
+            7.7,
+            1798592400,
+            -2.18
+          ],
+          "size": 7.733280677199239,
+          "start": 1798596000,
+          "tier": "high",
+          "was": null
+        },
         "sina:SND|1798506000": {
           "asset": "sina:SND",
           "body": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3\n\ud83d\udcc9 Rarest weekend in 8 months of record\n\ud83d\udd50 <b>29.12.2026 01:00 UTC</b> \u00b7 next close 186%",
@@ -40,7 +101,7 @@
             "gap_kind": "weekend",
             "held": 1.8625969555658923,
             "hour_utc": 1798506000,
-            "now_utc": 1798592794,
+            "now_utc": 1798596411,
             "overnight": true,
             "r": -0.04159973496116368,
             "reading": "weekend",
@@ -58,7 +119,7 @@
             "young": false,
             "z": -6.616850317824839
           },
-          "seen": 1798592794,
+          "seen": 1798596411,
           "shown": [
             "high",
             6.6,
@@ -102,7 +163,7 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798592794,
+            "now_utc": 1798596411,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
@@ -120,7 +181,7 @@
             "young": false,
             "z": -7.663137869638801
           },
-          "seen": 1798592794,
+          "seen": 1798596411,
           "shown": [
             "high",
             7.7,
@@ -170,7 +231,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798592794,
+            "now_utc": 1798596411,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -188,7 +249,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798592794,
+          "seen": 1798596411,
           "shown": [
             "high",
             8.6,
@@ -219,6 +280,10 @@
         "253": {
           "first": "\ud83d\udfe8 <b>Tin</b> \u00b7 LME -4.16% at the open after the weekend \u00b7 6.6\u00d7\u03c3",
           "hash": "54efa17a948fd441"
+        },
+        "254": {
+          "first": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME -2.18% \u00b7 7.7\u00d7\u03c3",
+          "hash": "cad816d42d0707ba"
         }
       },
       "note": {
@@ -230,7 +295,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798592794,
+      "ran_at": 1798596411,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -238,12 +303,13 @@
   "telegram_ledger": {
     "checked": [],
     "known": [
-      253
+      253,
+      254
     ],
     "pending": [],
     "read_ok": true,
     "recheck": {},
-    "saved_at": 1798592794
+    "saved_at": 1798596411
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-30",
