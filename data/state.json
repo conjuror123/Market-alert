@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798650417
+    "last_run_utc": 1798654018
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -10,7 +10,7 @@
       "events": {
         "sina:NID|1798596000": {
           "asset": "sina:NID",
-          "body": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME -2.18% \u00b7 7.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 8 months of record\n\ud83d\udd50 <b>30.12.2026 01:00 UTC</b> \u00b7 next close in 4h",
+          "body": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME -2.18% \u00b7 7.7\u00d7\u03c3\n\ud83d\udcc9 Rarest hour in 8 months of record\n\ud83d\udd50 <b>30.12.2026 01:00 UTC</b> \u00b7 next close in 3h",
           "context": "",
           "ever": [
             "jump:sina:NID:hour:1798592400"
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798592400,
-            "now_utc": 1798650418,
+            "now_utc": 1798654018,
             "overnight": false,
             "r": -0.021846869775557373,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -7.733280677199239
           },
-          "seen": 1798650418,
+          "seen": 1798654018,
           "shown": [
             "high",
             7.7,
@@ -102,7 +102,7 @@
             "gap_kind": "weekend",
             "held": 1.8625969555658923,
             "hour_utc": 1798506000,
-            "now_utc": 1798650418,
+            "now_utc": 1798654018,
             "overnight": true,
             "r": -0.04159973496116368,
             "reading": "weekend",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.616850317824839
           },
-          "seen": 1798650418,
+          "seen": 1798654018,
           "shown": [
             "high",
             6.6,
@@ -164,7 +164,7 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798650418,
+            "now_utc": 1798654018,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
@@ -182,7 +182,7 @@
             "young": false,
             "z": -7.663259245556895
           },
-          "seen": 1798650418,
+          "seen": 1798654018,
           "shown": [
             "high",
             7.7,
@@ -232,7 +232,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798650418,
+            "now_utc": 1798654018,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -250,7 +250,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798650418,
+          "seen": 1798654018,
           "shown": [
             "high",
             8.6,
@@ -284,7 +284,7 @@
         },
         "254": {
           "first": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME -2.18% \u00b7 7.7\u00d7\u03c3",
-          "hash": "8139addb45fe8eb5"
+          "hash": "b01e708f8a4866ef"
         }
       },
       "note": {
@@ -296,7 +296,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798650418,
+      "ran_at": 1798654018,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -311,7 +311,7 @@
     "recheck": {
       "254": 1798715216
     },
-    "saved_at": 1798650418
+    "saved_at": 1798654018
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-30",
