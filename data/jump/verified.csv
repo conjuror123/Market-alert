@@ -321,7 +321,6 @@ twelvedata:BWX,1472648400,close,overnight,yahoo,alpaca,,-0.006964,-0.001048,1791
 twelvedata:CORN,1791561600,close,real,twelvedata,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.050097,"-0.050097,-0.050097,-0.050097,-0.050097",1791835641
 twelvedata:DBA,1534424400,close,overnight,twelvedata,alpaca,,0.012489,0.012227,1791362492
 twelvedata:DBA,1791561600,close,real,twelvedata,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.010780,"-0.010780,-0.010780,-0.010780,-0.010780",1791835641
-twelvedata:EMB,1790859600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004275,"-0.002722,-0.002722,-0.002722,-0.002722",1791580037
 twelvedata:EMB,1792504800,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.003506,"0.003560,0.003560,0.003560,0.003560",1793217987
 twelvedata:EMB,1796047200,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.004495,"-0.002689,-0.002689,-0.002689,-0.002689",1796763984
 twelvedata:EMB,1796133600,open,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,alpaca_sip",-0.009170,"-0.009060,-0.009060,-0.003305,-0.009060",1796850383
@@ -348,7 +347,6 @@ twelvedata:EWY,1633525200,close,overnight,yahoo,alpaca,,-0.032203,-0.031413,1791
 twelvedata:EWY,1635944400,close,overnight,yahoo,alpaca,,-0.020723,-0.018568,1791362492
 twelvedata:EWY,1639404000,close,overnight,yahoo,alpaca,,-0.031070,-0.027726,1791362492
 twelvedata:EWZ,1791205200,open,real,alpaca,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",0.113324,"0.112973,0.112973,0.115775,0.112973",1791839250
-twelvedata:EZU,1790859600,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.011345,"-0.011345,-0.007776,-0.011345",1791580037
 twelvedata:FDN,1634914800,close,not_real,sina,alpaca,,-0.023433,-0.007002,1791362492
 twelvedata:FDN,1639681200,close,not_real,sina,alpaca,,0.023207,-0.007492,1791362492
 twelvedata:FDN,1639684800,close,not_real,sina,alpaca,,-0.025608,0.005092,1791362492
@@ -390,7 +388,6 @@ twelvedata:JMBS,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo
 twelvedata:JMBS,1790949600,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",-0.004356,"-0.004356,-0.004356,-0.004356",1791583607
 twelvedata:JMBS,1791295200,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.004027,"0.004028,0.004027,0.004027",1791839250
 twelvedata:JMBS,1791378000,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.004519,"0.004519,0.002614,0.004519",1791839250
-twelvedata:JNK,1790859600,close,real,tiingo,"yahoo,sina,marketwatch,alpaca_sip","yahoo,sina,marketwatch,alpaca_sip",-0.003421,"-0.002282,-0.002282,-0.002282,-0.002282",1791576441
 twelvedata:LQD,1614780000,close,overnight,tiingo,alpaca,,-0.006086,-0.005242,1791362492
 twelvedata:LQD,1642773600,close,overnight,tiingo,alpaca,,0.007158,0.004674,1791362492
 twelvedata:LQD,1643896800,close,overnight,tiingo,alpaca,,-0.008964,-0.007228,1791362492
@@ -421,9 +418,7 @@ twelvedata:PPLT,1612188000,close,not_real,yahoo,alpaca,,0.044287,0.000000,179136
 twelvedata:PPLT,1623934800,close,overnight,yahoo,alpaca,,-0.037639,-0.033673,1791362492
 twelvedata:PPLT,1632315600,close,overnight,yahoo,alpaca,,0.032773,0.032028,1791362492
 twelvedata:PPLT,1633698000,close,overnight,yahoo,alpaca,,0.044987,0.051457,1791362492
-twelvedata:QLTA,1790859600,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,alpaca_sip",0.005835,"0.005835,0.000000,0.005835",1791587166
 twelvedata:QLTA,1790866800,close,real,sina,"yahoo,marketwatch,alpaca_sip","yahoo,marketwatch,alpaca_sip",0.003148,"0.003148,0.003148,0.003148",1791587166
-twelvedata:REM,1790859600,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.021930,"-0.021930,-0.024124,-0.021930",1791580037
 twelvedata:REM,1790953200,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.018968,"-0.018968,-0.018968,-0.018968",1791580037
 twelvedata:REMX,1581429600,close,overnight,yahoo,alpaca,,0.019418,0.015589,1791362492
 twelvedata:REMX,1583758800,close,overnight,yahoo,alpaca,,-0.047837,-0.099801,1791362492
