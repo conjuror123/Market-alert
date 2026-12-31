@@ -412,7 +412,6 @@ twelvedata:PPLT,1612188000,close,not_real,yahoo,alpaca,,0.044287,0.000000,179136
 twelvedata:PPLT,1623934800,close,overnight,yahoo,alpaca,,-0.037639,-0.033673,1791362492
 twelvedata:PPLT,1632315600,close,overnight,yahoo,alpaca,,0.032773,0.032028,1791362492
 twelvedata:PPLT,1633698000,close,overnight,yahoo,alpaca,,0.044987,0.051457,1791362492
-twelvedata:REM,1790953200,close,real,yahoo,"sina,marketwatch,alpaca_sip","sina,marketwatch,alpaca_sip",-0.018968,"-0.018968,-0.018968,-0.018968",1791580037
 twelvedata:REMX,1581429600,close,overnight,yahoo,alpaca,,0.019418,0.015589,1791362492
 twelvedata:REMX,1583758800,close,overnight,yahoo,alpaca,,-0.047837,-0.099801,1791362492
 twelvedata:REMX,1584536400,close,overnight,yahoo,alpaca,,-0.039264,-0.081585,1791362492
