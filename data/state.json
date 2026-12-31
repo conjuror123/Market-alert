@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798700825
+    "last_run_utc": 1798704398
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798682400,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": 0.017845610796374468,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": 6.302159920834951
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "noticeable",
             6.3,
@@ -72,11 +72,12 @@
         },
         "sina:CAD|1798686000": {
           "asset": "sina:CAD",
-          "body": "\ud83d\udfe5 <b>Copper</b> \u00b7 LME +5.60% \u00b7 19.1\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 8 months of record\n\ud83d\udd50 <b>31.12.2026 02:00 UTC</b> \u00b7 next close in 14h",
+          "body": "\ud83d\udfe5 <b>Copper</b> \u00b7 LME +5.60% \u00b7 19.1\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 8 months of record\n\ud83d\udd50 <b>31.12.2026 02:00 UTC</b> \u00b7 next close in 13h",
           "context": "",
           "ever": [
             "jump:sina:CAD:hour:1798682400",
-            "jump:sina:CAD:hour:1798686000"
+            "jump:sina:CAD:hour:1798686000",
+            "jump:sina:CAD:hour:1798700400"
           ],
           "form": "push",
           "hour": 1798682400,
@@ -89,6 +90,10 @@
             "jump:sina:CAD:hour:1798686000": [
               0.016249970284316212,
               0.002950863172934405
+            ],
+            "jump:sina:CAD:hour:1798700400": [
+              -0.027405041328827026,
+              0.003063372046350427
             ]
           },
           "message": 255,
@@ -107,7 +112,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798682400,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": 0.055974629901546245,
             "reading": "hour",
@@ -125,7 +130,7 @@
             "young": false,
             "z": 19.13952817938981
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "extreme",
             19.1,
@@ -169,7 +174,7 @@
             "gap_kind": null,
             "held": 0.2602196934607002,
             "hour_utc": 1798592400,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": -0.021846869775557373,
             "reading": "hour",
@@ -187,7 +192,7 @@
             "young": false,
             "z": -7.733280677199239
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "high",
             7.7,
@@ -201,7 +206,7 @@
         },
         "sina:NID|1798686000": {
           "asset": "sina:NID",
-          "body": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME +2.40% \u00b7 8.4\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 8 months of record\n\ud83d\udd50 <b>31.12.2026 02:00 UTC</b> \u00b7 next close in 14h",
+          "body": "\ud83d\udfe8 <b>Nickel</b> \u00b7 LME +2.40% \u00b7 8.4\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 8 months of record\n\ud83d\udd50 <b>31.12.2026 02:00 UTC</b> \u00b7 next close in 13h",
           "context": "",
           "ever": [
             "jump:sina:NID:hour:1798682400"
@@ -231,7 +236,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798682400,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": 0.02403975023700225,
             "reading": "hour",
@@ -249,7 +254,7 @@
             "young": false,
             "z": 8.38218806180625
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "high",
             8.4,
@@ -293,7 +298,7 @@
             "gap_kind": "weekend",
             "held": 1.8625969555658923,
             "hour_utc": 1798506000,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": true,
             "r": -0.04159973496116368,
             "reading": "weekend",
@@ -311,7 +316,7 @@
             "young": false,
             "z": -6.616850317824839
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "high",
             6.6,
@@ -325,7 +330,7 @@
         },
         "sina:SND|1798686000": {
           "asset": "sina:SND",
-          "body": "\ud83d\udfe7 <b>Tin</b> \u00b7 LME +5.89% \u00b7 11.5\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 8 months of record\n\ud83d\udd50 <b>31.12.2026 02:00 UTC</b> \u00b7 next close in 14h",
+          "body": "\ud83d\udfe7 <b>Tin</b> \u00b7 LME +5.89% \u00b7 11.5\u00d7\u03c3\n\ud83d\udcc8 Rarest hour in 8 months of record\n\ud83d\udd50 <b>31.12.2026 02:00 UTC</b> \u00b7 next close in 13h",
           "context": "",
           "ever": [
             "jump:sina:SND:hour:1798682400"
@@ -355,7 +360,7 @@
             "gap_kind": null,
             "held": null,
             "hour_utc": 1798682400,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": 0.058854816112574294,
             "reading": "hour",
@@ -373,7 +378,7 @@
             "young": false,
             "z": 11.472358631352188
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "major",
             11.5,
@@ -417,7 +422,7 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
@@ -435,7 +440,7 @@
             "young": false,
             "z": -7.663259245556895
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "high",
             7.7,
@@ -485,7 +490,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798700826,
+            "now_utc": 1798704399,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -503,7 +508,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798700826,
+          "seen": 1798704399,
           "shown": [
             "high",
             8.6,
@@ -541,7 +546,7 @@
         },
         "255": {
           "first": "\ud83d\udfe5 <b>Copper</b> \u00b7 LME +5.60% \u00b7 19.1\u00d7\u03c3",
-          "hash": "98a8817273c172aa"
+          "hash": "6b8d000bb467bfdb"
         },
         "256": {
           "first": "\u2b1c <b>Aluminium</b> \u00b7 LME +1.78% \u00b7 6.3\u00d7\u03c3",
@@ -550,14 +555,14 @@
       },
       "note": {
         "hashes": [
-          "9a605dd69f3ffe7c"
+          "6e5ddc6d252d7338"
         ],
         "ids": [
           250
         ]
       },
       "orphans": [],
-      "ran_at": 1798700826,
+      "ran_at": 1798704399,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -572,7 +577,7 @@
     "recheck": {
       "254": 1798715216
     },
-    "saved_at": 1798700826
+    "saved_at": 1798704399
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-31",
