@@ -243,6 +243,7 @@ sina:AHD,1797210000,close,real,sina,wallstreetcn,wallstreetcn,-0.011597,-0.01050
 sina:AHD,1797469200,close,real,sina,wallstreetcn,wallstreetcn,0.011846,0.011467,1798657587
 sina:AHD,1798506000,close,real,sina,wallstreetcn,wallstreetcn,-0.014988,-0.014281,1798657587
 sina:AHD,1798682400,close,real,sina,wallstreetcn,wallstreetcn,0.017846,0.018005,1798686385
+sina:AHD,1798704000,close,real,sina,wallstreetcn,wallstreetcn,-0.015917,-0.015793,1798707986
 sina:CAD,1791421200,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.010761,"0.014238,0.010586",1798225589
 sina:CAD,1791507600,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009480,"0.009393,0.009642",1798225589
 sina:CAD,1793710800,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.009686,"0.007702,0.009714",1798657587
@@ -272,6 +273,7 @@ sina:CAD,1797343200,close,real,sina,"yahoo,wallstreetcn","yahoo,wallstreetcn",0.
 sina:CAD,1798682400,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,0.055975,",0.054516",1798686385
 sina:CAD,1798686000,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,0.016250,",0.017709",1798689975
 sina:CAD,1798700400,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,-0.027405,",-0.026177",1798704380
+sina:CAD,1798704000,close,real,sina,"yahoo,wallstreetcn",wallstreetcn,-0.014496,",-0.014971",1798707986
 sina:NID,1793581200,close,real,sina,wallstreetcn,wallstreetcn,0.012689,0.011025,1798657587
 sina:NID,1794920400,close,real,sina,wallstreetcn,wallstreetcn,0.011730,0.010846,1798657587
 sina:NID,1794924000,close,real,sina,wallstreetcn,wallstreetcn,0.018170,0.017279,1798657587
