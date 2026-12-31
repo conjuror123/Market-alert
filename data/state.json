@@ -1,7 +1,7 @@
 {
   "_monitoring_health": {
     "consecutive_failures": 0,
-    "last_run_utc": 1798679206
+    "last_run_utc": 1798682808
   },
   "floor_pending_replies": [],
   "jump_delivery": {
@@ -40,7 +40,7 @@
             "gap_kind": null,
             "held": 0.2602196934607002,
             "hour_utc": 1798592400,
-            "now_utc": 1798679207,
+            "now_utc": 1798682809,
             "overnight": false,
             "r": -0.021846869775557373,
             "reading": "hour",
@@ -58,7 +58,7 @@
             "young": false,
             "z": -7.733280677199239
           },
-          "seen": 1798679207,
+          "seen": 1798682809,
           "shown": [
             "high",
             7.7,
@@ -102,7 +102,7 @@
             "gap_kind": "weekend",
             "held": 1.8625969555658923,
             "hour_utc": 1798506000,
-            "now_utc": 1798679207,
+            "now_utc": 1798682809,
             "overnight": true,
             "r": -0.04159973496116368,
             "reading": "weekend",
@@ -120,7 +120,7 @@
             "young": false,
             "z": -6.616850317824839
           },
-          "seen": 1798679207,
+          "seen": 1798682809,
           "shown": [
             "high",
             6.6,
@@ -164,7 +164,7 @@
             "gap_kind": null,
             "held": 1.2818697588816708,
             "hour_utc": 1798462800,
-            "now_utc": 1798679207,
+            "now_utc": 1798682809,
             "overnight": false,
             "r": -0.02561253986901696,
             "reading": "hour",
@@ -182,7 +182,7 @@
             "young": false,
             "z": -7.663259245556895
           },
-          "seen": 1798679207,
+          "seen": 1798682809,
           "shown": [
             "high",
             7.7,
@@ -232,7 +232,7 @@
             "gap_kind": null,
             "held": 0.8960157896998711,
             "hour_utc": 1798419600,
-            "now_utc": 1798679207,
+            "now_utc": 1798682809,
             "overnight": false,
             "r": -0.01918381781883146,
             "reading": "hour",
@@ -250,7 +250,7 @@
             "young": false,
             "z": -8.577689978150584
           },
-          "seen": 1798679207,
+          "seen": 1798682809,
           "shown": [
             "high",
             8.6,
@@ -296,7 +296,7 @@
         ]
       },
       "orphans": [],
-      "ran_at": 1798679207,
+      "ran_at": 1798682809,
       "since": 1798135500,
       "slot": 1798135500
     }
@@ -311,7 +311,7 @@
     "recheck": {
       "254": 1798715216
     },
-    "saved_at": 1798679207
+    "saved_at": 1798682809
   },
   "telegram_update_offset": 688283215,
   "weekly_digest:last_refreshed": "2026-12-31",
