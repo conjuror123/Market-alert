@@ -68,6 +68,7 @@ binance:BTC/USDT,1797969600,close,real,binance,"yahoo,coinbase,kraken,bitstamp,b
 binance:BTC/USDT,1797973200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.020780,"0.020610,0.020627,0.020499,0.020425,0.020546,0.020613",1798761981
 binance:BTC/USDT,1798675200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",0.020545,"0.020493,0.020483,0.020600,0.020594,0.020270,0.020607",1798761981
 binance:BTC/USDT,1798729200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.021641,"-0.021588,-0.021727,-0.021854,-0.021821,-0.022182,-0.021708",1798761981
+binance:BTC/USDT,1798837200,close,real,binance,"yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto","yahoo,coinbase,kraken,bitstamp,bitfinex,alpaca_crypto",-0.020993,"-0.021040,-0.021041,-0.020820,-0.020938,-0.020950,-0.021084",1798841159
 binance:DOGE/USDT,1760133600,close,not_real,binance,coinbase,,0.041977,-0.008741,1791316800
 binance:DOGE/USDT,1791471600,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.052551,"-0.052454,-0.052461",1791850009
 binance:DOT/USDT,1791334800,close,real,binance,"coinbase,kraken","coinbase,kraken",-0.034764,"-0.036065,-0.036716",1791853608
